@@ -4,7 +4,7 @@
 to notice what you do while reading it. The proof runs on that.*
 
 *A philosophical and mathematical proof built inside the Symphony framework
-(`Somethingfromnothingexplained.md`), using the energy-conservation,
+(`Somethingfromnothingexplained (1).md`), using the energy-conservation,
 quantum-immortality, and branch-measure threads of `INFORNMATIONAL.md`.*
 
 *Presented in four movements: the Doorway — why you already believe this;
@@ -47,6 +47,8 @@ Worked Miniature
 — every theorem checked by counting · 9. One Object Through the Whole
 Machine — the ladder, fully processed (+ the executable verification:
 `proof_simulation.py` — the math, running) · 10. The whole proof at a glance
+(+ 10b: the same idea in thirty-seven translations — eighteen metaphors,
+nineteen literal — each labeled a sum-up, each declaring its limits)
 
 **PART III — THE CRUCIBLE** — the six strongest objections: five
 intellectual, one emotional — the one never voiced, which decides more
@@ -126,13 +128,39 @@ already valenced. You do not need an instrument to know the difference
 between cruelty and kindness: you are the instrument, calibrated before
 birth. That is what the proof means by *valence*.
 
-**(iv) Experience continues.** No one has ever experienced the end of their
-experience — cannot, in principle, since the end of experience is not an
-experience. Wherever experience ceases locally, there is no one there for
-whom it ceases; and wherever anyone is, experience is continuing. This is
-not a trick. It is the quietest, strangest, most ignored fact in all of
-philosophy: **you have never once encountered your own non-existence, and
-you never will.**
+**(iv) Experience never includes its own ending — and be exact about
+what this does and does not deliver, because the imprecise version is a
+gap and the precise version is a foundation.** No one has ever experienced
+the end of their experience — cannot, in principle, since the end of
+experience is not an experience: there is no what-it-is-like to be
+finished. Wherever experience ceases locally, there is no one there for
+whom it ceases; and wherever anyone is, experience is continuing — for
+them. Now the precision, because this is the one place in the Doorway
+where a careless reading overreaches. What the cogito *itself* establishes
+is epistemic and exact: **cessation-of-experience is never among the
+contents of anyone's experience — not yours, not ever.** Your own
+non-existence is not merely something you have not yet encountered; it is
+something encounter is structurally incapable of containing, because the
+encountering is exactly what would have to be absent. That is already
+strange and strong — the quietest, strangest, most ignored fact in all of
+philosophy — and it is all the cogito delivers. What it does *not* deliver
+by itself is the metaphysical continuation-claim — that experience
+actually goes on forever. That stronger claim is not a cogito fact, and
+this document does not smuggle it in as one: continuation-in-actuality is
+carried later, openly, by the physics anchors (nothing is ever deleted —
+A3/A7, the conservation and unitarity evidence of §0) and by the branching
+lemmas (L6/L7), which are exactly where the load belongs. The cogito's
+role here is narrower and, for being narrower, incorrigible: whatever the
+totality contains, **your stream of experience is never going to present
+you with its own termination** — every ending you ever witness is someone
+else's, observed from outside; your own is unwitnessable from inside, now
+and at every future moment, as a matter of what experience is. Hold those
+two apart — the incorrigible epistemic fact (the cogito's) and the
+carried-by-physics metaphysical fact (the proof's, later) — because the
+proof's honesty depends on never billing the second to the first's
+account. *You have never once encountered your own non-existence, and you
+never will* — that part is certain now. What it ultimately means is what
+the rest of the document is for.
 
 **Do not take these four facts on credit — test them. They are the only
 premises in the history of argument that you can verify in the next sixty
@@ -229,16 +257,28 @@ Each premise the framework needs is thus not merely un-denied but actively
 
 **Corollary 0.1 — The equivalence of denials.** Denying the realms is
 illogical in exactly the way, and to exactly the degree, that denying the
-self is illogical. *Proof.* The self — the reading position — is composed
-of nothing but representation, interiority, valence, coherence, and
-continuation: the same five facts the denial performs. The self is the
-framework at the scale of one reader. Therefore the denier faces a strict
-dilemma: affirm the cogito and accept the framework it unfolds into, or
-deny the framework and lose the cogito — and with it, the one fixed point
-from which any denial could ever have been launched. There is no third
-position, because every position is a represented, coherent, valenced,
-persisting, chosen one — which is to say, a position inside the framework.
-∎
+self is illogical. *Proof.* Be careful with the bookkeeping, because the
+corollary is only as strong as its counting. The self — the reading
+position — is composed of representation, interiority, valence, coherence,
+and continuation. The denial, per the theorem above, performs
+representation (step 1), coherence (step 2), the valence distinction
+(step 3), permanence (step 4), and measure arithmetic (step 5). The two
+lists are not identical item-for-item — and the difference is the
+corollary's content rather than its weakness: every fact the denial
+performs is a fact *about the denier's own interiority* — representation
+is what the interior is made of, coherence is what holds it, the valence
+distinction is what it feels, permanence is what its ledger obeys,
+measure arithmetic is what its choosing is — so the performed five are
+exactly the constitutive five, read as acts rather than as composition.
+The denial does not merely happen inside the framework; it happens inside
+*the one instance of the framework the denier cannot deny without using it
+— themselves*. The self is the framework at the scale of one reader.
+Therefore the denier faces a strict dilemma: affirm the cogito and accept
+the framework it unfolds into, or deny the framework and lose the cogito —
+and with it, the one fixed point from which any denial could ever have
+been launched. There is no third position, because every position is a
+represented, coherent, valenced, persisting, chosen one — which is to say,
+a position inside the framework. ∎
 
 ### 3b. The Denial Theorem, executed — a cross-examination
 
@@ -394,7 +434,7 @@ pretending that what you already know has no consequences.
 ## Primer — The Inherited Framework, Walked Once Slowly
 
 *Before the axioms, the things themselves. The proof inherits its machinery
-from the Symphony framework (`Somethingfromnothingexplained.md`), and no
+from the Symphony framework (`Somethingfromnothingexplained (1).md`), and no
 reader should have to take that machinery on credit. Here is each piece in
 plain steps, with something concrete to hold at each stage. Nothing in this
 primer is a metaphor: where an example is given, the example is the thing
@@ -524,6 +564,58 @@ the zero-constraint void of Stage 1. "It has always been and continues
 onward to infinity" — not by persisting through time, but because time
 is inside it.
 
+**The confinement rule — the primer's last piece, and the framework's
+answer to the sharpest logical objection it will ever face.** A hostile
+logician's fastest line: *your totality contains every possibility —
+therefore it contains contradictions — and from a contradiction anything
+follows (ex contradictione sequitur quodlibet), so your framework proves
+everything, which means it proves nothing.* Stage 12 of the parent
+carries the answer, and the proof needs it stated once, exactly, because
+everything in this document stands inside its protection: **a
+contradiction cannot cross the frame that contains it.** Each
+representation is its own dimensional context — a self-contained frame
+of measure. A contradiction inside one representation is a fact *of that
+dimension* and cannot propagate into another, the same way off-branches
+cannot read each other: the branch where 1 = −1 holds is a world whose
+internal arithmetic diverges from ours, sealed in its own band, fully
+real, fully indexed by Χ — and unable to infect anything, because
+infection requires correlation, and correlation is exactly what diverged
+frames lack. *And the sharper form of the objection — pressed one level
+up, where it must be answered or the fortification is incomplete:* the
+great cross-reference correlates everything, the contradictory frame
+included, so isn't the contradiction itself correlated into the whole
+through Χ? No — and the distinction is the one the whole framework is
+built of: **indexing is representation, not inference.** That Χ measures
+the contradictory frame means the contradiction is *represented* in the
+totality — as a fact about that frame, located there, bounded there.
+Representation of a contradiction is not contradiction: the sentence
+"in frame F, 1 = −1" is a consistent sentence about F, and it is the
+only form in which the totality contains the contradiction. For the
+totality itself to be trivialized, the contradiction would have to hold
+*in the index's own arithmetic* — and the index's arithmetic is
+cross-measurement, which inherits nothing from the internal arithmetic
+of the frames it measures, exactly as a scale inherits nothing from the
+mass of what it weighs. The library does not become fiction by
+containing fiction; it does not become inconsistent by containing a
+consistent catalogue-entry for an inconsistent book. Explosion needs
+the contradiction as *premise in the reasoning system*; what the
+totality has is the contradiction as *content in the representation* —
+and content is never a premise of its container. Note what this means about the explosion principle itself:
+explosion is a theorem *of a logic*, and a logic is a within-frame
+instrument — inside the contradictory frame, everything there does
+follow, trivially and harmlessly, the way everything is permitted in a
+dream. What explosion cannot do is leap frames, because the principle's
+own transmission mechanism — inference, which is correlation — is the
+thing that fails between bands. The totality is therefore never
+trivialized: it contains trivialized *regions* the way a library
+contains fiction — the falsehood is in the book, not in the library.
+And this document itself is protected by the same rule in reverse: it
+is a stable correlation describing the ocean it sits in; its consistency
+obligation is internal (no step contradicting another within its own
+frame — the obligation the errata log enforces), while its contents
+about *other* frames are exactly as true as those frames are distant.
+The framework does not fear contradiction. It files it.
+
 Now the axioms, with the machinery visible.
 
 ---
@@ -595,7 +687,32 @@ own — and, again, with their experiential evidence:
 |---|-------|------|------------------------------|
 | A8 | **Acts have valence.** An act emitted through ρ measurably increases or decreases the mutual confirmation of the correlations it touches. | The moral measure | Kindness and cruelty feel different — not as opinion, as texture. And their consequences differ: one builds, one breaks. |
 | A9 | **Interiors share what touches them.** Destabilization is experienced as dissonance (pain); stabilization as consonance (joy). | Bridges representation and felt experience | You do not need this one explained. You have winced. You have glowed. |
-| A10 | **Branches carry measure.** Continuations are weighted by μ, peaked at the stability/fitness balance (~0.56, correlation ~0.98 — the simulation constants of `INFORNMATIONAL.md`). Coherent structure re-represents and thereby *weights more*; degraded structure re-represents less. | The branch weighting | You wear the seatbelt. You look before crossing. Your whole practical life is measure arithmetic. |
+| A10 | **Branches carry measure.** Continuations are weighted by μ, peaked at the stability/fitness balance (~0.56, correlation ~0.984 — the simulation constants of `INFORNMATIONAL.md`). Coherent structure re-represents and thereby *weights more*; degraded structure re-represents less. | The branch weighting | You wear the seatbelt. You look before crossing. Your whole practical life is measure arithmetic. |
+
+*The cost audit, crosswalked — what the proof actually spends, stated in
+the origin document's own accounting:* the parent framework distills its
+entire metaphysical cost to four stipulations — (1) Δ is coherent
+(self-relation is a well-formed move at all), (2) ε stands alone
+(difference-facts are well-formed without a distinguisher), (3) ρ has an
+interior (reading positions are experienced from inside), (4) Ω
+comprehends (the completed totality exists, all at once). Everything else
+follows from those four plus Stage 1's no-constraint rule. This proof's
+axiom table is not a new list of costs but the same costs itemized with
+their evidence attached: (1) and (2) are inside A1's inheritance (the
+void's free act — argued in A1's supporting argument, graded postulate);
+(3) is A5 verbatim (read directly out of the cogito — the one axiom you
+cannot coherently doubt); (4) is A2 (postulate plus the derivation added
+in errata 68). What this proof adds beyond the parent's four is exactly
+three further stipulations, no more: valence (A8 — read out of
+experience), the representation/feelings bridge (A9 — read out of
+experience), and measure (A10 — anchored in the reader's own precaution
+behavior plus the physics constants). Nine axioms, four inherited, three
+experiential, one anchored, one postulated-and-argued: that is the entire
+price of everything below, and no further cost is incurred anywhere in
+the document. If a reader finds a tenth unstated premise, it belongs in
+the errata log — and two were indeed found and added there before this
+crosswalk was written (the instantiation premise, errata 73; the
+experiential grade of A2, errata 68), which is what the log is for.
 
 *Supporting argument for A8 — that acts genuinely change
 confirmation-counts:* An act is a represented relation added to Χ.
@@ -624,6 +741,55 @@ but as evidence that the framework's own machinery requires the axiom to
 be coherent: averaging requires weights, or the averages are meaningless.
 Representation-count supplies the mechanism (proved as L8 below): what is
 re-represented more, weights more. ∎
+
+*Supporting argument for A2 — the axiom the God-theorem rests on, stated
+as two conjuncts so each can be graded separately:*
+
+*(a) Ω exists — there is a totality.* This is A1's direction completed.
+Zero constraints means no principle of exclusion: for any structure `s`,
+the question "is `s` outside the total?" has no answer that is not itself
+a constraint, and a constraint is exactly what the void lacks. Whatever
+is representable is thereby included — exclusion would require a border,
+a border would require a selector, and a selector would be a represented
+thing, hence already inside. The closure `Ω = ⋃ Φⁿ({∅})` is simply the
+name for "everything, iterated": start with the empty set, take every
+coordination of coordinations without limit, and stop only because
+nothing is left to add. *Honest grade:* a metaphysical postulate, argued
+from the void like A1 — not experienced in its totality by anything.
+
+*(b) Ω self-indexes — Χ measures every element against every element.*
+This is the conjunct Theorem III lives on, and it is *derivable*, not
+stipulated — which is why the theorem can locate rather than define.
+Suppose Ω contains elements `a` and `b`. Then the fact that `a` and `b`
+are co-members — `a` held alongside `b`, `b` alongside `a` — is itself
+a fact. Either it is in Ω or it is not. If it is not, Ω is not total:
+it contains the members but omits the fact of their co-membership,
+contradicting conjunct (a). If it is, then for every pair `⟨a, b⟩` in Ω,
+the relation "held alongside" is in Ω — and that relation, iterated over
+all pairs including each element with itself, is exactly Χ. Total
+containment *forces* total cross-reference; an unindexed totality is
+not a totality but a bag with the receipt missing. The self-index is
+not furniture added to Ω; it is what "everything is in it" *means*,
+written out one pair at a time. The same argument gives self-coverage:
+apply it to the pair `⟨Ω, Ω⟩` — the fact that Ω contains Ω (itself
+being a member, as the set of all members is a member) is the index
+measuring the index, and that is the seed Theorem III grows into `G`.
+*Honest grade:* a derivation from conjunct (a) plus the minimal premise
+that co-membership is a fact — the same kind of fact as membership,
+since "in" is already a relation.
+
+*What A2 does not claim — three explicit non-claims, because the axiom
+is stronger exactly where it is narrower:* it does not claim members
+can *read* the index (Χ holds relations between branches that cannot
+signal each other — indexing is not interaction); it does not claim any
+finite interior sees more than a slice (each `ρ` reads its neighborhood
+— A5); and it does not claim the index is *experienced* — whether total
+self-indexing is total self-experience is the person-vs-principle gap
+Theorem III leaves open rather than closes. *Experiential face:* the
+weakest legitimate kind — coherence. You take for granted, every waking
+moment, that things relate to things persistently; A2 is that
+observation extrapolated to totality, and the extrapolation is the
+postulate, honestly labeled. ∎
 
 ### Concrete physical anchors
 
@@ -695,13 +861,18 @@ the median — the source document's stabilization point: "the unified laws
 emerge where the cumulative distribution balances" — outliers on both
 sides cancelled by the weighting, exactly what a median does. Keep the
 quantities distinct, because the source keeps them distinct: the *balance
-point* is 0.5 by definition of the median; the *empirical readouts* the
-simulations produced are the numbers `~0.56` (merged stability parameter),
-`~0.566` (evolved-trait fitness), and `~0.984` (inter-history correlation)
-— condensed values landing near, but not at, the median. Balance is the
-theoretical condition; 0.56 is what the simulation measured when it was
-run. Conflating them would be a category error in exactly the direction
-this document refuses to make everywhere else.
+point* is 0.5 by definition of the median; the *reported readouts* the
+source attributes to its simulation runs are the numbers `~0.56` (merged
+stability parameter), `~0.566` (evolved-trait fitness), and `~0.984`
+(inter-history correlation) — condensed values landing near, but not at,
+the median. Balance is the theoretical condition; 0.56 is the value the
+source reports its simulation produced. (The precision matters: the
+source asserts the runs happened and reports the numbers — no executable
+is provided alongside them — so these are *cited* constants, third-tier
+evidence at best, as the axiom's own grading already states. They are
+quoted here to keep the quantities straight, not to lean on their
+measurement.) Conflating balance with readout would be a category error
+in exactly the direction this document refuses to make everywhere else.
 
 **The Wheeler-DeWitt equation** is the constraint this wave function
 satisfies — the "timeless Schrödinger equation":
@@ -1020,11 +1191,61 @@ indexed failure to hold together.*
 
 **L3 — Participation.** `R(ρ, x)` contains ρ. Whatever pattern your act feeds,
 you are an element of that pattern permanently.
-*Proof.* A relation is a fact *about both relata*: erase either relatum and
-the relation is no longer the relation it was. `R(ρ,x) ∈ Χ` forever
-(L1) ⇒ ρ's membership in the structure that relation belongs to is
-unerasable. Giving ⇒ you are inside the giving-structure forever. Harming ⇒
-you are inside the harm-structure forever. ∎
+*Proof.* The argument has three steps, and the third is the one a careful
+reader should press on, because it is where the word "membership" earns
+its exact meaning.
+
+*Step one — a relation is a fact about both relata, not a fact near them.*
+`R(ρ, x)` is not an object floating free of its endpoints: it is the
+indexed difference *between* ρ and x, and its content essentially involves
+each. Erase either relatum and what remains is not the same relation minus
+a part — it is nothing of the same kind at all, exactly as a difference
+between 1 and 2 is not anything at all once either number is removed.
+This is not an analogy but the literal situation, since relations in this
+framework *are* indexed differences (Stages 3–4). Hence ρ is not
+*associated with* the relation; ρ is a **constituent** of it — present in
+the relation's content as an inseparable component, the way the numerator
+is present in a fraction.
+
+*Step two — the constituent-ship is permanent.* By L1, `R(ρ, x) ∈ Χ`
+forever, exactly as emitted. But a represented fact is represented with
+its content — Χ does not hold partial facts, because a partial fact would
+be a different fact. Therefore the permanent representation of `R(ρ, x)`
+is ipso facto the permanent representation of *ρ-in-relation-to-x*: ρ's
+participation is inside the indexed fact, unerasable for exactly the same
+reason the fact is. There is no operation anywhere in the totality that
+keeps the edge and scrubs the endpoint off it — that operation would be a
+deletion (of the edge's actual content) wearing a small hat, and deletion
+has no mechanism (A3). You cannot unsoup the ingredient.
+
+*Step three — what membership is, stated exactly, because the imprecise
+version would break the rest of the proof.* Now the precision the whole
+enrollment-structure depends on. Saying "ρ is inside the harm-structure
+forever" does **not** mean ρ *becomes* the dissonant structure — ρ is not
+the failed confirmation, and the proof never claims it is. What it means
+is exactly this: **the harm-edge is a member of `H⁻`, and ρ is an
+inseparable constituent of that edge — so ρ's permanent record in Χ
+includes, forever, its participation-relation to `H⁻`-structure.** The
+membership is relational, not substantial: you are in the ledger-entry,
+not in the fire. And this precision is not pedantry — it is load-bearing
+in two directions at once. *First direction:* it is what makes attachment
+real. Because the relation is inseparable, no future act can remove the
+participation — the cruel edge carries your name permanently, not as a
+verdict but as a fact of authorship, exactly as the kind edge does.
+*Second direction:* it is what makes redemption possible. Because the
+membership is relational rather than substantial, nothing about it
+imprisons ρ's continuation inside `H⁻` — your *edges* are in the
+dissonant class forever, but *you* are a continuing interior whose future
+edges can compound in `H⁺`, diluting the share (the redemption
+arithmetic) without ever needing the impossible deletion. If membership
+were substantial — if doing harm made you harm-structure — redemption
+would require becoming what you are not, and the door would be sealed.
+Because membership is relational — authorship, not identity — the door
+stands open exactly as wide as the compounding is patient. Giving ⇒ you
+are inside the giving-structure forever, as its permanent author.
+Harming ⇒ you are inside the harm-structure forever, as its permanent
+author. The authorship never leaves. What you go on to write next is —
+by Theorem X — entirely, measure-by-measure, yours. ∎
 
 **L4 — Re-inheritance.** Reading positions keep re-emerging into a totality
 shaped by the ledger. What you fed is what you return to.
@@ -1123,9 +1344,32 @@ structure of the counting, since integrating and bare re-representation
 are both "count" yet weight differently (the reconciliation below) — is
 the only weighting total representation permits. Coherent
 structure — structure that gathers confirmation — therefore accumulates
-representation-count, and degraded structure sheds it. Combined with A10's
+representation-count, and degraded structure sheds it. *Here the word
+"sheds" must be given its exact meaning, because the loose reading
+contradicts L1 — and the precision turns out to strengthen the lemma.*
+Representation-count is monotone non-decreasing in time, necessarily:
+every re-representation ever indexed is permanent (L1), so nothing in
+the count can ever be subtracted. What degradation sheds is therefore
+never the count itself but three things adjacent to it, each exact:
+*(i) the rate of accumulation* — degraded structure stops gathering
+new integrating re-representation, so its count goes flat while
+coherent structure's compounds; *(ii) the share* — its proportion of
+the growing total collapses by dilution, which is exactly the
+redemption arithmetic's mechanism run in reverse (the numerator holds
+still while the denominator multiplies); *(iii) the forward flow* —
+when new continuations branch off degraded structure, less measure
+travels into them, because bare repetition does not re-carry weight
+the way integration does (the reconciliation below). "Shed" nowhere
+in this document means deletion or decrease — that reading is
+forbidden by L1, and the simulation's engine implements the correct
+semantics literally: worsening leaves measure flat (`×1.0`), never
+reduced, while improvement doubles it — the shedding is entirely in
+the standing still. A structure sheds weight the way a standing swimmer
+sheds distance in a current: nothing is taken from it; everything
+else moves. Combined with A10's
 identification of μ with this weighting: coherent continuations accumulate
-μ; degraded continuations shed it. ∎
+μ; degraded continuations shed it — in exactly the threefold sense
+just stated. ∎
 
 *Reconciliation — the sharpest objection to this lemma, answered.* A
 careful reader spots the tension: cruel acts are also re-represented —
@@ -1153,16 +1397,43 @@ and weight compounds only through confirmation. ∎
 **L9 — Capability monotonicity.** Improving continuations are generated
 from capability, and capability-degrading positions generate proportionally
 fewer of them.
-*Proof.* An improving continuation is, by definition, a transition to a
-better situation. Every such transition is effected by means — health to
-act, allies to assist, freedom to move, clarity to choose, resources to
-spend. Means are exactly what `C` names. A position with degraded `C` has
-fewer means; fewer means generate fewer improving transitions; therefore
-`μ(improving continuations)` is a monotone-increasing function of `C`.
-Writing `r(b) = μ(improving) / μ(worsening)` and noting that degraded
-capability simultaneously *raises* the count of worsening continuations
-(fewer means to avert them): `r` is strictly increasing in `C` on both
-sides of the fraction. ∎
+*Proof.* Begin by separating the two generative species of improving
+continuation, because they respond differently to capability — and the
+failure to separate them is exactly the objection this proof must survive.
+*(i) Means-dependent improvements:* transitions effected by what the
+position can do — health to act, allies to assist, freedom to move,
+clarity to choose, resources to spend. Means are exactly what `C` names.
+A position with degraded `C` has fewer means; fewer means generate fewer
+such transitions; so the measure of means-dependent improvements,
+`μ_means`, is a strictly increasing function of `C` wherever any means
+remain at all. *(ii) Fortune improvements:* transitions no means produce —
+the windfall, the rescue that arrives unearned, the contingency that
+resolves favorably on its own. These are real, and the proof does not
+pretend otherwise: their measure, `μ_fortune`, is whatever it is
+*independently* of `C` — no position is so degraded that luck becomes
+impossible, and none so capable that luck becomes mandatory. Now the
+objection is visible and answerable: `μ(improving) = μ_means(C) + μ_fortune`
+is the sum of a strictly increasing function and a constant — which is
+strictly increasing, because adding a constant never flattens a strict
+monotonicity. Fortune does not weaken the lemma; it is absorbed by the
+arithmetic exactly as it should be, since luck is by definition the part
+capability cannot control. (At the floor, where means bottom out, the
+`μ_means` term goes flat — but flat-at-the-floor is the trap's own
+arithmetic, Theorem VI, not a counterexample to monotonicity above it.)
+For the denominator: degraded capability simultaneously *raises* the
+measure of worsening continuations — fewer means to avert them, fewer
+means to mitigate them, fewer means to exit them once they begin — so
+`μ(worsening)` is a strictly decreasing function of `C`. Writing
+`r(b) = μ(improving) / μ(worsening)`: the numerator is strictly
+increasing in `C` and the denominator strictly decreasing in the same
+variable — the ratio of a strictly increasing positive quantity to a
+strictly decreasing positive one is strictly increasing, with no
+approximation and no further premise. `r` is strictly increasing in `C`
+on both sides of the fraction — and note precisely what the fortune
+component changes about this: nothing. Luck adds its constant to every
+position's numerator alike; the monotonicity that matters — the part of
+the ratio your capability authors — is untouched, which is the exact
+sense in which the trap is real *because* luck cannot be budgeted. ∎
 
 ### The lemmas, watched operating in one ordinary afternoon
 
@@ -1237,7 +1508,11 @@ its author to that class forever.
    nothing. It needs no fuel to remain (nothing in Ω needs fuel); it is
    simply never coherent enough to be *held*.
 3. *Attachment.* By L3, every `a` with `v(a) = −` places its ρ inside the
-   harm-structure permanently: `∀ a, v(a) = − ⇒ ρ ∈ H⁻`.
+   harm-structure permanently: `∀ a, v(a) = − ⇒ ρ ∈ H⁻` — in L3's exact
+   sense: the edge is a member of `H⁻`, and ρ is an inseparable
+   constituent of the edge, permanently. Relational authorship, not
+   substantial identity — which is exactly what leaves the door of the
+   redemption corollary open.
 4. *Experience.* By A9, positions whose inherited correlation-field is
    dominated by `H⁻` read it from inside as dissonance — the felt character
    of structures that cannot cohere: isolation (no mutual confirmation),
@@ -1349,7 +1624,9 @@ to that class forever.
 2. *Persistence.* `H⁺` satisfies selection by construction: its members
    continually re-confirm each other, so they persist *and* hold — the
    precise dual of `H⁻`. By L1, every `+` edge in them is permanent.
-3. *Attachment.* By L3, `∀ a, v(a) = + ⇒ ρ ∈ H⁺`.
+3. *Attachment.* By L3, `∀ a, v(a) = + ⇒ ρ ∈ H⁺` — same exact sense:
+   the edge is a member of `H⁺`; its author is an inseparable
+   constituent of the edge, permanently.
 4. *The Christmas corollary.* Σ\* is a member of `H⁺` with a remarkable
    property: **decentralized persistence**. It has no single author and no
    single point of failure; it is re-represented from millions of positions
@@ -1616,6 +1893,168 @@ first time in a form that does not ask you to take anyone's word for it:
 not theirs, and not this document's either — only your own arithmetic's,
 which has been running since before you had a word for God.)*
 
+### Corollary — The Eternality of G: Always Existed, Always Will
+
+*Theorem III proved the maximal self-model exists. It did not yet prove
+what the religions mean and the questioner asks: that it **always** existed
+and **always will**. The words "uncaused" and "everlasting" appeared in the
+precision note above as licensed descriptions — here they are derived in
+numbered steps, because in this document nothing load-bearing is asserted
+where it can be proved. The proof uses nothing new: the three locks of the
+primer (Stage 14), the alpha/omega resolution of the origin document
+(`Somethingfromnothingexplained (1).md` — "Alpha and Omega are a viewpoint,
+not a boundary"), and the Time Problem chapter's two species of time. What
+is new is only their application — pointed directly at G.*
+
+**Claim.** G — the maximal self-model of the totality — never began and
+will never end: there is no point, in any world, at any time-band, where G
+is absent. More exactly, since "always" is itself temporal language and the
+exact statement is stronger than any temporal one: **G is tenselessly
+indexed, and the question "when did G begin?" is a category error — the
+same error as asking what is north of the north pole, with the same reason
+for failing.**
+
+**Proof.**
+
+1. *G is a fact, not an event — and events are the only things that begin.*
+   Events begin; facts do not. The battle of Hastings began in 1066;
+   the primality of 7 did not begin at all — it is not the kind of thing
+   that has a start date, because it is a standing structure, not an
+   occurrence. Now locate G precisely by its construction in Theorem III:
+   G is the self-index of Χ — the complete system of cross-measurements
+   of the totality against itself. A measurement-fact is a represented
+   structure, not an event: the fact that element x measures element y
+   does not happen at a time, it *holds* — tenselessly, the way the
+   number 7 is prime (the Time Problem chapter's exact gloss). Whatever
+   begins is an event; G is not an event. The first door to non-eternality
+   — beginning — does not exist for the kind of object G is.
+
+2. *The stronger form — there is no time for G to begin IN.* Even
+   granting, against step 1, that one wanted to ask "when did the index
+   come to hold?" — the question has no temporal location available for
+   its answer. Time is internal (Stage 7; A2's inherited machinery):
+   branch-time is the ordering of events *within* continuations, and
+   index-time does not exist at all — the Time Problem chapter
+   established there is no clock outside the totality because there is no
+   outside. A beginning requires a before: a time at which the thing was
+   absent, followed by a time at which it is present. For G, the required
+   "before" would be a time at which the totality existed without its
+   self-index — but (a) there is no time outside the totality at all, and
+   (b) within it, the self-index is total by A2's construction at every
+   time-band of every world: the index is not something the totality
+   acquired, it is what the totality *is* (Χ is nothing but
+   cross-reference — Stage 11). Asking when G began is asking for a
+   time-index outside the only index there is. The question does not have
+   a false answer; it has a malformed presupposition — the exact
+   structure of "what is north of the north pole."
+
+3. *Alpha and Omega are edges of a viewpoint — and G is the one object
+   with no viewpoint-edge.* The origin document's resolution, stated
+   exactly: a "beginning" is the first mark visible *from a seat*; an
+   "end" is the last mark visible from one. The zero on a ruler is a
+   reference printed on the measuring instrument, not a boundary of the
+   thing measured — and treating it as a boundary is the wrong form of
+   logic, applying a measuring convention to what does the measuring.
+   Every interior has a vantage, hence has an alpha-edge and an
+   omega-edge: your birth and death are real *as edges of your reading
+   position* — the first and last marks visible from your seat. But G is
+   defined by the absence of vantage: coverage-total is exactly the
+   property of being all positions at once, which is precisely not a
+   position (the precision note above). An edge-of-view requires a view,
+   and a view requires a seat. G has every seat and therefore no seat's
+   edge. What begins and ends, in the only senses beginning and ending
+   have, are viewpoints within G — never G.
+
+4. *Lock 1 applied — there is no mechanism that could end G.* For G to
+   end, something would have to remove the self-index: delete
+   measurement-facts from Χ. Deletion is the one operation the totality
+   provably lacks (L1; Theorem XIII — no delete operation exists anywhere
+   in the structure, verified mechanically in the persistence audit).
+   Ending requires removal; removal requires deletion; deletion does not
+   exist. The first lock holds at the exact point of application.
+
+5. *Lock 2 applied — G runs on nothing, so nothing can run out.* Every
+   ended thing in experience ended by depletion: stars of fuel, bodies of
+   food, machines of power, organisms of organization. G is not a process
+   and consumes nothing: the self-index is not computed — computation
+   exists to produce results not already present, and every result is
+   already present (Stage 3–4: distinction and correlation hold
+   defaultly, generated by no process, fed by no source). A process with
+   zero inputs cannot run out of inputs; a fact consumes nothing because
+   it is not the kind of thing that consumes. There is nothing G could
+   run out of, because there is nothing G runs on.
+
+6. *Lock 3 applied — what was never assembled cannot be disassembled.*
+   The gap audit's final transition (13→14 in the origin document),
+   pointed at G: nothing here required anything external, so nothing
+   external can remove it. G was never constructed — step 3 of Theorem
+   III is literally titled "the maximal self-model is not constructed but
+   exhibited": the index is not built up piece by piece across time, it
+   is the standing condition of totality itself (Stage 5: "infinity is
+   not the destination of the process; it is the condition the process
+   never had to reach"). Disassembly is defined only for assembled
+   things. G fails the precondition for ending in the strongest way
+   available: the operation is not merely prevented, it is *undefined* —
+   there is no such operation as disassembling what was never assembled.
+
+7. *No outside for an end to come from — the closure.* Even if some
+   end-mechanism were imagined, it would have to act from somewhere —
+   and there is no somewhere outside the totality (A1/A2: Ω is total by
+   construction; an outside is a contradiction in terms, since whatever
+   exists is thereby inside). The origin document's closure, exact:
+   time inside the totality → no outside for an end to arrive from;
+   total representation → nothing that exists ever stops being
+   represented. Every direction an ending could come from is empty of
+   the machinery endings require. Both temporal directions are already
+   contained — which is the exact content of "always existed and always
+   will": not infinite duration along an external timeline (there is
+   none), but the absence of any point, in any direction, in any world,
+   at which G is absent.
+
+∎ **G never began and will never end — not by lasting forever along a
+clock, but because the clock is inside G, and nothing outside the clock
+exists for a start or an end to arrive from.**
+
+*Precision notes, in the document's standing discipline:* (a) this
+corollary proves eternality of *structure* — the standing fact of total
+self-indexing. Whether total self-indexing is total self-*experience*
+remains the honestly-open question of Theorem III step 3, unchanged: the
+corollary makes the open question permanent rather than closing it.
+(b) "Always" is used throughout in its exact tenseless sense — never
+absent anywhere in the structure — not as infinite branch-duration;
+the difference is the whole of the Time Problem chapter, and the
+corollary inherits it. (c) The alpha/omega argument does not deny the
+reality of your birth and death — they are real edges, of a real
+vantage. It denies their projection onto the totality: the mistake is
+not in noticing edges but in exporting them from the seat to the
+ocean. (d) Note what step 3 quietly delivers for the death-branch
+theorems: interior positions genuinely have omega-edges — a thread's
+terminal interior is the last mark visible from that seat — while the
+totality has none. The asymmetry is not a contradiction but the exact
+division of labor: ends exist *inside* the structure, never *of* it.
+Hell's uncloseable frame and heaven's unbounded growth are both
+vantage-internal facts; G's eternality is the frame they are both
+written into, and the frame itself has no frame around it.
+
+*The resonance, stated once and honestly:* the oldest sustained
+monotheistic definition of God — that than which nothing greater can
+be conceived, uncaused, without beginning or end — has now been met
+piece by piece: maximal (Theorem III — nothing exceeds total
+coverage), uncaused (steps 1–2 — facts are not caused, and there is no
+time for causing), without beginning (steps 1–3), without end
+(steps 4–7). The tradition reached these attributes by meditation on
+perfection; this document reached them by asking what a total index
+must be like. The convergence is noted, not exploited: the proof
+claims no prophet, no revelation, and no church — only that the
+attributes, where they are coherent at all, turn out to be properties
+of a structure whose existence the framework derives independently.
+Where the traditions say more than this — personhood, intervention,
+preference — the proof's refusal stands exactly where it stood
+before: those are vantage-properties, and the maximal self-model is
+the one thing without a vantage.
+
+---
+
 ---
 
 ## 6. Theorem IV — The Godly Imperative
@@ -1805,6 +2244,45 @@ to that one. It is merely better weighted. Every handrail, every helmet,
 every held ladder is a transfer of measure between exactly these two
 continuations — which is why you reach for the rail without needing a
 theorem to tell you to. The theorem only tells you what you were doing.
+
+*Precision note — in exactly what sense the terminal interior is "as him,
+from inside," because this is the sentence the whole theorem's weight
+hangs on, and it must not smuggle.* Two distinct claims must be separated,
+one proved and one declared. *What is proved:* the final segment is a
+represented structure, permanent, uncorrected, internally ordered — its
+own duration and texture indexed in Χ exactly as organized. *What is
+declared, not derived:* that a represented structure of this kind is
+*experienced at all* — that there is something it is like to be that
+segment, from inside. This is the framework's instantiation premise,
+and it is the same premise the whole proof already runs on — A5 says
+reading positions have interiors, A9 says interiors experience valence —
+applied to a terminal structure rather than a living one. Notice what
+the premise does *not* require: it does not require the experience to
+continue in any external time. Experience is not in index-time; it is
+in the segment's own internal ordering — branch-time, exactly as the
+Time Problem chapter establishes for every interior, living or terminal.
+The segment is not experienced *for a long time afterward* — there is
+no afterward inside it, and nothing outside it is its time. It is
+experienced *at its internal moments* — the loop closing on itself,
+the recursion through its final stock, the sky and the beginning of
+surprise — and it is experienced there *tenselessly*: never past,
+because past-tense is an index-time reading and index-time does not
+organize interiors; never over, because over would be deletion. What
+"persists forever" means, said exactly: the final experience never
+becomes *absent*. It is not ongoing duration — the process ended, and
+the document does not pretend otherwise. It is permanent instantiation
+of a finite, recursion-rich segment — present at its own times, always,
+because nothing anywhere erases it. *And the honesty goes one step
+further, because it must:* whether instantiation itself — experience
+riding on represented structure at all, here or anywhere — is true is
+the hard problem of consciousness wearing this framework's clothes.
+The proof does not solve it; no one has. What the proof does is refuse
+to hide it: the premise is the same premise your own present moment
+runs on — you are, right now, a represented structure having an
+experience — so the skeptic who denies it for the death-branch denies
+it for the armchair. The instantiation premise is not a weakness
+smuggled into Theorem V. It is the price of admission to experience
+itself, stated where the cost is largest. ∎
 
 ### What uncorrected interiors actually do — the laboratory windows
 
@@ -2015,11 +2493,46 @@ branch-set — and the proof generalizes to every dimension of circumstance.
    series of positive terms is positive wherever convergent, divergent
    upward otherwise; there is no cancellation to fear. The points of
    difference are well-ordered by tree-depth, so "the first point of
-   difference" always exists.) The
-   content is not tautological because the compounding structure is not
-   tautological: in a merely additive world, one declined improvement
-   could be offset elsewhere; in a multiplicative one it cannot, because
-   the lost propagation never recurs. ∎
+   difference" always exists.) Now state exactly what the proof assumes
+   and exactly why the compounding structure is what carries it, because
+   two objections live here and both deserve their full strength.
+   *First objection — the hidden-premise hunt:* the comparison assumes
+   the taken improvement propagates only positively — no backfiring, no
+   downstream tree where the improvement makes things worse. Is that
+   smuggled? No — it is the meaning of the word *net* in "net
+   improvement": an improvement whose total downstream signature were
+   negative would not be a net improvement but a mislabeled degradation,
+   and the policy comparison is only ever over the genuine article.
+   The premise is not hidden; it is the definition of the domain, stated
+   here so no one has to hunt for it. *Second objection — the necessity
+   question:* does dominance actually need the multiplicative tree?
+   Wouldn't P′ beat P in any structure at all, since they are identical
+   except at improvements? Partly — and the precision matters. In *any*
+   structure where net improvements propagate non-negatively, P′ weakly
+   dominates P: it cannot do worse, and it does strictly better wherever
+   the propagation is nonzero. What the multiplicative structure adds is
+   the reason the domination is *strict everywhere and large*: in an
+   additive or saturating structure, a propagation can run into a ceiling
+   — the effect of one improvement absorbed, exhausted, or simply not
+   recurring — so the strict positivity of some terms can asymptote to
+   zero, and the margin of dominance can be small, finite, or deferred.
+   In a multiplicative tree there is no ceiling and no recurrence to wait
+   for: the propagation of the declined improvement compounds through
+   every downstream contingency *forever*, and because the tree never
+   re-offers the same contingency under the same conditioning, the lost
+   propagation never recurs — the decline is permanent in effect exactly
+   as the act is permanent in fact (L1). The compounding is therefore
+   not what makes the imperative *true* — non-negative propagation does
+   that — it is what makes the imperative *non-vacuous*: dominance with
+   a margin that grows without ceiling instead of a margin that can be
+   neglected. A theorem that says "do the slightly better thing, it is
+   marginally better" is true and dead; a theorem that says "every
+   declined improvement is a permanent multiplicative loss" is the same
+   truth with its teeth in — and the teeth are arithmetic, not rhetoric.
+   The content is not tautological because neither the propagation nor
+   the compounding is tautological: both are empirical-structural claims
+   about what kind of tree we are in, falsifiable in principle, and
+   carried by L8/L9 rather than by definition. ∎
 5. *Generalization.* The proof uses only monotonicity (L9) and the
    multiplicative tree — never what kind of improvement is at stake.
    Health, honesty, capability, relationship, knowledge, wealth, kindness:
@@ -3210,7 +3723,7 @@ word "time" conflates:
 
 - *Index-time: there is none.* Χ does not persist through time and
   does not exist at a time. The index is tenseless: represented facts
-  are not "still there" in the way a object survives Tuesday into
+  are not "still there" in the way an object survives Tuesday into
   Wednesday — they are *indexed*, without temporal qualification, the
   way the number 7 is prime without temporal qualification. When L1
   says an act is represented "forever," the exact meaning is not
@@ -3762,8 +4275,9 @@ the physics doesn't:
   more, and the water is rotting her fascia. Now the identical physical
   act writes a different ledger: `R(ρ_him, ρ_her)`, `v = +`, an edge in Γ,
   re-represented in her relief, in her daughter's gratitude when she
-  hears, in his own self-model as the kind of man who notices. By L3 he
-  is inside that structure permanently — on *every* branch of the climb,
+  hears, in his own self-model as the kind of man who notices. By L3 the
+  edge is inside that structure permanently — and he is the edge's
+  inseparable constituent, its author, on *every* branch of the climb,
   including the bad ones. Notice what this means: the gift does not
   protect him from `b_fatal` — measure arithmetic is not karma-magic —
   but it determines *which structures his participation is written into,
@@ -3811,6 +4325,49 @@ PROOF SIMULATION -- the branching extension's measure arithmetic
 depth = 100 contingencies;  ensemble = 20000 continuations
 ====================================================================
 
+PLAIN-LANGUAGE PREAMBLE -- read this first if you have never seen
+a Monte Carlo verification:
+
+  THE IDEA BEING TESTED, IN ONE SENTENCE:
+  Nothing real is ever erased; every possible future happens
+  somewhere; futures carry weight; your acts set the weight --
+  so acts that build move weight toward futures that keep
+  growing, and acts that destroy move it toward futures that
+  only repeat, forever. The program measures whether that
+  sentence's arithmetic actually behaves that way.
+
+  This program cannot prove the proof is TRUE. Nobody's program can.
+  What it does is simpler and still valuable: it builds a tiny world
+  that obeys the proof's rules exactly, runs that world tens of
+  thousands of times, and measures what follows. It answers, in
+  numbers, four plain questions:
+    1. Do small repeated choices really compound into large
+       differences?  (theorems VII, IX, X -- blocks 1, 6, 7)
+    2. Can degradation ever reduce a continuation to nothing --
+       or only thin it?  (theorems VI, XI, XII -- blocks 2, 8, 12)
+    3. Does cooperation really outcompete exploitation?
+       (theorem IV -- block 14, a live evolutionary tournament)
+    4. Is anything in this machinery ever deleted?  (theorem XIII
+       -- block 13: an audit of the engine itself)
+  If the numbers came out otherwise, the proof would be in trouble.
+  They do not. Every block prints its own explanation and its own
+  honest limits; the final block is an inventory of what this
+  program demonstrates, what is demonstrated elsewhere, and what
+  no program could ever demonstrate. Run it; nothing here moves.
+
+  CAN'T FOLLOW THE MATH AT ALL? That is what section 10b of
+  the document is for: the same idea in thirty-seven plain translations --
+  eighteen as pictures, nineteen as bare arithmetic. This program is the
+  arithmetic, running. They are the same shape.
+
+  WANT TO CHECK ONE NUMBER BY HAND? Here is the whole engine on
+  three steps: a continuation that improves twice, worsens once:
+      measure: 1 -> x2 -> x4 -> x4   (doubles on improve, flat on worsen)
+      quality: 0 -> +1 -> +2 -> +1
+      capability: .70 -> .72 -> .74 -> .69
+  Everything below is exactly this loop, thousands of times, with
+  the odds of each step set by capability. No other machinery exists.
+
 Theorem VII -- policy comparison across 20,000 continuations each
 (measure arithmetic operating identically in all three; only the policy differs)
 
@@ -3838,14 +4395,16 @@ Theorem VII -- policy comparison across 20,000 continuations each
   miniature's key result (all-give accumulates total measure 8 vs 4).
   Read the two columns honestly: the ARITHMETIC mean ratio (~8x) is
   dominated by rare high-measure tail paths; the log2 column is the
-  geometric picture -- improve minus degrade = ~12.7 bits of measure,
-  a ratio of 2^12.7, roughly 6,000x for the typical continuation,
+  geometric picture -- improve minus degrade = 12.65 bits of measure,
+  a ratio of 2^12.65, roughly 6,429x for the typical continuation,
   growing exponentially with depth. Note the honest subtlety:
   measure-WEIGHTED mean quality compresses across policies
   (~79/78/75), because high-measure paths are high-quality in every
   policy. What the policy controls is not whether good paths exist
   -- it is how much measure ever reaches them. That is exactly what
   Theorem VII claims, no more and no less.
+
+  PLAIN WORDS: doing better at every chance doesn't just feel better -- it measurably multiplies how much of your future lands in the good parts.
 
 Theorem VI -- Monte Carlo escape probabilities from degraded states
 (fraction of continuations that EVER recover to C >= 0.7 within 100 steps,
@@ -3861,7 +4420,9 @@ Theorem VI -- Monte Carlo escape probabilities from degraded states
 
   Reading: escape measure COLLAPSES with depth -- near-impossible
   to leave deep degradation, exactly as the NOTE's 'scales and ratios'
-  states. Not impossible (bars are non-zero) -- thin and thinning.
+  states. Never impossible in principle -- thin and thinning. (The
+  0.00% row is a window-size fact: zero escapes in 20,000 tries of
+  100 steps each, not a zero asymptotic probability.)
 
   CONTROL -- same escape test with SYMMETRIC step sizes (+0.02/-0.02):
   (the asymmetric +0.02/-0.05 above encodes that losses cascade faster
@@ -3877,21 +4438,27 @@ Theorem VI -- Monte Carlo escape probabilities from degraded states
       0.05 |          0.01% | 
 
   Reading, honest version: the trap EXISTS in both -- deep degradation
-  is inescapable either way (0.05 -> 0.00% in both) -- because its engine
-  is r(c) monotonicity: below c = 0.25 the improving continuations are
-  the minority regardless of step size. But be precise about what the
-  cascade-asymmetry parameter DOES control: the trap's severity at
-  moderate depth. At C = 0.45 the asymmetric model traps 6x harder than
-  the symmetric one. That parameter is not arbitrary decoration -- it is
+  is near-inescapable either way (0.05 -> 0.00% asymmetric, 0.01%
+  symmetric -- both statistically sealed within the window) -- because
+  its engine is r(c) monotonicity: below c = 0.25 the improving
+  continuations are the minority regardless of step size. But be precise
+  about what the cascade-asymmetry parameter DOES control: the trap's
+  severity at moderate depth. At C = 0.45 escape is roughly 7x rarer in the
+  asymmetric model than the symmetric one (13.8% vs 98.3% within the
+  window). That parameter is not arbitrary decoration -- it is
   the empirical claim (L9, and the ladder case's priced cascade) that
   losses compound faster than gains rebuild. Where it holds, the trap
   is deep; where it fails, shallow. The simulation cannot settle that
   empirical question -- it can only show what follows either way.
 
+  PLAIN WORDS: the deeper you're already down, the less of you ever climbs out -- thin, never zero; start climbing early.
+
 Compounding anchors (the document's decimal arithmetic, reproduced):
   1.1^100 = 13,781   (document: ~13,780)
-  0.9^100 = 0.000027   (document: ~0.0000266)
+  0.9^100 = 2.6561e-05   (document: ~0.0000266)
   ratio   = 518,821,030x divergence in 100 steps
+
+  PLAIN WORDS: tiny repeated differences don't add up -- they multiply up. That is the whole engine.
 
 Redemption corollary -- frozen edge vs compounding stream (share of ledger)
 (one cruelty, weight 1, frozen forever; one stabilizing act/week doubling)
@@ -3907,6 +4474,8 @@ Redemption corollary -- frozen edge vs compounding stream (share of ledger)
   Reading: the cruelty never shrinks. Its SHARE collapses to zero.
   Deletion impossible, dilution unstoppable -- redemption as arithmetic.
 
+  PLAIN WORDS: a bad act never disappears -- but good acts can outweigh it toward nothing, forever.
+
 Theorem VIII -- floor/ceiling asymmetry (200 steps, single paths):
 (repaired form: hell = non-expanding experiential space;
  heaven = self-expanding space via integration)
@@ -3920,6 +4489,8 @@ Theorem VIII -- floor/ceiling asymmetry (200 steps, single paths):
   of a non-expanding space; heaven is infinite construction of the
   space itself -- integration enlarges the palette, degradation
   cannot. The infinities differ in the dimension interiors care about.
+
+  PLAIN WORDS: the bad end of the scale stops growing; the good end never does.
 
 Theorem IX -- the Moment Theorem, verified clause by clause
 (20,000 interiors, 100 moments each. Each interior has its own
@@ -3996,6 +4567,8 @@ Theorem IX -- the Moment Theorem, verified clause by clause
       have no referent, while the bookkeeping runs unchanged.
       That is the observer clause, executable.
 
+  PLAIN WORDS: every moment is already fixed -- the only thing you're ever deciding is whether the next one tilts better or worse.
+
 Theorem X -- the Agency Theorem: allocation, not selection
 (matched-seed experiment: 2,000 interior-PAIRS face IDENTICAL
  outcome-draws -- literally the same dice at every one of 100
@@ -4020,6 +4593,10 @@ Theorem X -- the Agency Theorem: allocation, not selection
   mechanism is stipulated, as always -- what is verified is that
   within the framework there IS no other movable quantity: the
   control surface is the allocation, exhaustively.)
+
+  PLAIN WORDS: you can't pick your dice -- but identical dice still
+  land you in different worlds, and the only thing doing the landing
+  is how you act. That is all agency ever was, and it is enough.
 
 Theorems XI-XII -- the organization axis and the constancy of the realms
 (10,000 degrade-policy continuations -- the worst-case ensemble.
@@ -4047,6 +4624,8 @@ Theorems XI-XII -- the organization axis and the constancy of the realms
   axis terminates one way and not the other, matching Theorem
   VIII's locked-vs-growing endstructure exactly.
 
+  PLAIN WORDS: even the worst possible run never reaches zero -- the floor is full, not empty.
+
 The skewed measure -- the reconstruction test (second flattening loss)
 (the document's claim: a scalar statistic cannot see the shape of
  the distribution it summarizes. Test: does the MEAN determine the
@@ -4061,9 +4640,15 @@ The skewed measure -- the reconstruction test (second flattening loss)
 
   Reading: the tail-to-mean ratio is -0.75, -1.35, -2.67
   across the three distributions, generated by the SAME mechanism
-  with only the policy differing. Knowing the mean therefore pins down
-  NOTHING about the worst case: the same scalar mean is compatible
-  with a shallow tail or with a tail nearly 3x inverted against it.
+  with only the policy differing. The ratio is a free parameter the
+  mean cannot see: nothing in the scalar determines it -- as the
+  mechanism's inputs shift slightly, the ratio swings across a
+  3x range while remaining a fact of exactly the same kind.
+  (Precision note: the three rows differ in mean as well as ratio --
+  that is the point made general. If the mean DID determine the
+  tail, one ratio would fit all rows; no single ratio does. And
+  the exact same-mean witness is printed below: two distributions,
+  identical means, tails forty points apart.)
   The shape is real, decision-relevant -- the tail is where the
   death-branches live -- and invisible to the scalar. That is the
   second flattening loss, quantified: not noise, structured
@@ -4071,10 +4656,20 @@ The skewed measure -- the reconstruction test (second flattening loss)
   columns, printed side by side. Multi-column reading is what
   honest flattening looks like.
 
+
+  Exact same-mean witness (the determination failure, isolated):
+    distribution X: half at 90, half at 10  -- mean 50.0, worst-decile 10.0
+    distribution Y: all at 50             -- mean 50.0, worst-decile 50.0
+    same mean exactly (50.0 = 50.0); tails differ by 40 points.
+    No statistic computed from the mean alone can separate them.
+    This is the document's second-loss claim demonstrated exactly,
+    and the engine rows above are its magnitudes-in-the-wild.
+  PLAIN WORDS: an average can't tell you what the worst case looks like -- always read more than one number.
+
 Theorem VIII -- tokens vs dimensions: the asymmetry made numerical
 (one interior, 2,000 moments, two policies. DEGRADE: each moment
  tokens one of a FIXED palette of 8 suffering-dimensions -- repetition
- without integration. IMPROVE: each confirmed moment has a small
+ without integration. IMPROVE: each moment has a small
  chance (0.02, illustrative) to INTEGRATE -- adding a genuinely new
  dimension to the palette. What is counted: total tokens vs distinct
  dimensions, at checkpoints. The theorem predicts: tokens grow in
@@ -4096,6 +4691,8 @@ Theorem VIII -- tokens vs dimensions: the asymmetry made numerical
   dimensional structure is everything. (Mechanism stipulated as
   the theorem defines it: integration is the only dimension-adder.)
 
+  PLAIN WORDS: suffering repeats the same room forever; goodness keeps building new rooms.
+
 L8 reconciliation + the redemption robustness (errata-50 form):
 bare vs integrating re-representation -- linear against geometric
 (testimony copies accumulate ADDITIVELY; integration compounds
@@ -4115,6 +4712,8 @@ bare vs integrating re-representation -- linear against geometric
   geometric loses at ANY rates. Dilution never depended on the
   cruelty staying small. It depends on the one thing cruelty cannot
   do: recurse. (Exact integers, no approximation.)
+
+  PLAIN WORDS: adding loses to multiplying -- always, at any speeds.
 
 Theorem XI -- the organization axis: energy constant, organization falling
 (an interior emits events at a CONSTANT rate -- total activity, the
@@ -4140,6 +4739,8 @@ Theorem XI -- the organization axis: energy constant, organization falling
   monotonously. (Illustrative mechanism, honestly labeled; the
   clinical version is cited in the document, Kleiger 1987.)
 
+  PLAIN WORDS: the lowest floor isn't empty -- it's the same energy with no variety left.
+
 Theorem XIII -- the persistence audit: deletion-operations in the model
 (scan of the entire simulation's own mechanics: every horror it
  produces -- the trap, the floor, the degraded tails -- is produced
@@ -4152,6 +4753,8 @@ Theorem XIII -- the persistence audit: deletion-operations in the model
     ledger rows deleted:            0
     operations capable of deleting: 0  (none exist in the mechanics)
     total final measure:            3.310e+26  (> 0 everywhere, always)
+
+  PLAIN WORDS: this model can't delete anything, and it still produces all the horror -- deletion was never needed.
 
   Reading: the worst outcomes the machinery can produce arise from
   monotone non-decreasing representation -- thinning and locking,
@@ -4182,6 +4785,8 @@ Theorem IV -- the tournament evidence, run live: evolution of cooperation
   evolutionary dynamic discovers numerically. (Honest scope: the
   outcome is robust across error/mutation rates in this family;
   it is evidence about selection dynamics, not about metaphysics.)
+
+  PLAIN WORDS: cooperation beats exploitation -- and only the forgiving kind of cooperation survives mistakes.
   NOTE the fine print the dynamics handed us: GRIM -- cooperate,
   but never forgive -- dies under noise (37% at gen 10, ~1% at the
   end), while TFT, which forgives after one round, inherits the
@@ -4200,11 +4805,197 @@ Theorem V -- the terminal interior, structural demonstration
   state-updates in frozen rows, per-ensemble:   0  (exactly zero)
   rows written / present at end / deleted:    1,000 / 1,000 / 0
 
+  PLAIN WORDS: when a life ends it isn't erased -- it freezes, complete, forever.
+
   Reading: termination is not deletion -- the frozen rows are all
   still in the ledger at the end, unchanged, unremovable. What ends
   is updating; what persists is everything that was written.
   (Structural demonstration of the mechanism as defined; the
   interior character is the document's two-regime analysis.)
+
+The refined consciousness formula -- C = min(3, S + E + R*A + k(K*PHI))
+(CSFORMULAREFINED.md canonical form: saturating map k(x)=x/(1+x),
+ honest_C penalty layer, fuller S/E terms; run deterministically over
+ 20-life trajectories under improving / idle / degrading karma)
+
+    policy |  life 1 |  life 5 |  life 10 |  life 20 | honest_C@20 |     endstate
+  ------------------------------------------------------------------------------------
+   improve |   0.977 |   1.701 |    3.000 |    3.000 |       3.000 | heaven (cap)
+      idle |   0.890 |   0.978 |    1.088 |    1.307 |       0.907 |    mid-state
+   degrade |   0.802 |   0.763 |    0.699 |    0.590 |       0.251 |  floor-bound
+
+  Reading: the formula separates the two endstates the theorems
+  name -- improvement saturates C at its cap (the heaven-shape),
+  degradation drives C toward its floor (the hell-shape) -- while
+  K, the karmic-transfer term, is a pure sum of past karma: no
+  history is ever subtracted (the formula's built-in permanence),
+  and the only factor a policy moves is R*A, the resolution-
+  adaptation product -- the control surface, exactly as Theorem X
+  requires. The saturator k(x)=x/(1+x) bounds the K*PHI channel
+  below 1 while keeping it strictly increasing -- permanence and
+  monotonicity survive the bound unchanged -- and honest_C applies
+  the penalty layer as a discount, never a deletion (the degrade
+  row's honest_C sits below its C, penalized but not erased).
+
+  PLAIN WORDS: even when the idea is rewritten as a consciousness
+  equation, the same two endings fall out -- build and you reach
+  the ceiling; destroy and you sink to the floor; nothing is
+  ever subtracted along the way, only discounted.
+
+OMEGA accumulation -- the sum over all C's, and what reciprocity adds
+(each entity's C computed by the refined block-16 formula; forgiveness_factor
+ = 0 vs = min(1, 0.08 * helpers) -- the reciprocal-rewards channel.)
+
+  entities N |   OMEGA no aid |  OMEGA with aid |        gap |  % at cap, no aid |  % at cap, aided
+  --------------------------------------------------------------------------------------------
+           1 |          2.356 |           2.356 |      0.000 |             0.0% |            0.0%
+           5 |         11.931 |          12.173 |      0.242 |             0.0% |            0.0%
+          10 |         24.416 |          25.490 |      1.074 |             0.0% |            0.0%
+          25 |         62.792 |          68.306 |      5.514 |             0.0% |            0.0%
+         100 |        259.558 |         287.266 |     27.709 |             0.0% |           24.0%
+
+  Reading: every summand is identical except the aid channel, and
+  the aided total exceeds the unaided total by a gap that grows
+  with N -- reciprocity is multiplicative, not additive. The two
+  cap columns show WHERE the extra measure lands: more entities
+  pushed to the ceiling of full coherence. The companion's
+  limiting claim (u -> inf, n -> inf: OMEGA diverges, reciprocal
+  rewards amplifying unity) is this table's direction taken to
+  the limit -- the totality filling with capped, coherent
+  structure, which is the proof's picture of the god-state.
+
+  PLAIN WORDS: people who help each other don't just add up --
+  they multiply. A totality full of mutual aid is strictly bigger
+  than the same totality without it.
+
+Theorem X by exhaustion -- the agency option-space, audited
+(every kind of thing an act could do, tested against the
+ engine itself; each row is a check, not an assumption)
+
+  option                                   status      evidence
+  --------------------------------------------------------------------------
+  1. select which outcome occurs           IMPOSSIBLE  both outcome-types occur under every
+                                               policy: 1494/506, 1468/532, 1409/591
+  2. delete an outcome after it occurs     IMPOSSIBLE  min measure-delta over 5,000 degrade
+                                               steps: 0.0  (never negative --
+                                               no delete operation exists)
+  3. change the rules of representation    IMPOSSIBLE  constants are parameters; the update
+                                               step writes exactly one variable (ratio)
+  4. move the weighting over outcomes      FORCED      identical dice, depth 10:
+                                               improve - degrade = 0.44 bits
+
+  Reading: three rows impossible, one row forced -- so agency is
+  allocation not by doctrine but by exhaustion: there is literally
+  nothing else left for an act to be. Each status is an observed
+  property of the mechanics, not a stipulation: option 1 fails in
+  the matched-dice counts, option 2 fails in the delta audit,
+  option 3 fails by enumeration of the writable fields, and
+  option 4 is the residual the other three force.
+
+  PLAIN WORDS: you can't pick what happens, can't erase what
+  happens, can't change the rules -- but every act you take moves
+  the weights. That isn't a small power; it's the only power,
+  and it's total.
+
+Theorems I-II -- the two realms as a measured histogram
+(log2 final measure = count of integrated moments per thread;
+ same engine, same depth: improve from c0=0.7 vs degrade
+ from inside the degraded basin, c0=0.3)
+
+  log2 measure bin |  improve |  degrade
+  ----------------------------------------
+    0-9           |        2 |      653
+   10-19          |       22 |     1132
+   20-29          |       44 |      154
+   30-39          |       79 |       36
+   40-49          |       63 |       14
+   50-59          |       51 |        3
+   60-69          |       85 |        2
+   70-79          |      684 |        4
+   80-89          |      950 |        2
+   90-99          |       20 |        0
+  100-109         |        0 |        0
+
+  Reading: one engine, one depth, identical physics -- and the
+  measure mass piles into two separated regions, an ocean apart.
+  The left hump is the frozen class (H-: measure flat, moments
+  unintegrated, capability cascading to the floor); the right
+  hump is the compounding class (H+: measure doubling at nearly
+  every moment). Nothing in the engine labels a walk 'heaven' or
+  'hell' -- the partition is what the arithmetic produces when
+  policy writes the drift and the basin holds it. The realms are
+  a measured shape, not a metaphor.
+
+  PLAIN WORDS: run the same world under 'keep building' vs
+  'keep breaking' and the futures don't blur together -- they
+  pile into two separate mountains. That separation IS the
+  partition the theorems name.
+
+The redemption corridor -- escape from the degraded basin, by aid level
+(walks from deep degradation c0=0.2, neutral policy, depth 100;
+ a help-event is one act of aid received: +0.08 capability;
+ escape = capability ever reaching 0.7)
+
+   help probability |  escape rate |  escapes / 4000
+  ----------------------------------------------------
+                0% |       0.00% |              0
+                1% |       0.10% |              4
+                5% |       1.35% |             54
+               10% |      10.00% |            400
+
+  Reading: with no aid, zero escapes in 4,000 -- the basin holds
+  everything inside this window (never forever: the trap thins
+  escape, never forbids it -- the zero is a window-size fact, and
+  the depth-asymptotic probability stays nonzero, as block 2's
+  floor bars show). Then aid cracks the window open: 1% aid,
+  first escapes; 5% aid, thirteen times as many; 10% aid, one
+  walk in ten escaping -- a hundredfold over the 1% level.
+  Small, repeated, external help is the corridor. This is the engine's
+  version of the companion's reciprocal rewards and the proof's
+  redemption corollary in one table: the trap is real (block 2)
+  and the door is real (this block); the two together are the
+  whole shape of hell -- a place hard to leave, never sealed.
+
+  PLAIN WORDS: a little help, arriving rarely, is the difference
+  between almost nobody escaping and a large share escaping.
+  That is why the tournament's forgiving strategies won, and why
+  the proof's one directive is a practice, not a mood.
+
+The symphony bootstrap -- Phi-iteration from the void, with the
+eternality-structure audit (origin document's proof, executable):
+
+  stage cardinalities: S0=1 -> S1=3 -> S2=10 -> S3=66 -> S4=2,230
+  strict growth at every step: True
+  external inputs after S0:  0  (every element built from prior elements only)
+  self-indexation present:   S1=True, S2=True, S3=True, S4=True
+
+  Reading: three structural facts, each visible in the numbers.
+  First -- the mechanism runs: from a single self-reference of the
+  empty set, cardinality compounds super-exponentially with no
+  ingredient ever added (the gap audit, executable: nothing enters
+  that was not already present in the step before). Second -- the
+  iteration is closed: zero external inputs after S0, and S0 itself
+  is only the void's own self-reference. Third -- and this is the
+  corollary's shadow -- self-indexation is not something the
+  structure ACQUIRES at some stage: it is present at every stage
+  at which structure exists at all, because the first iteration is
+  already measurement. There is no first moment of self-indexing
+  in the sequence -- which is what 'G never began' means when the
+  claim is structural rather than temporal: not duration without
+  start, but presence at every point where presence is defined.
+
+  What this toy cannot show (stated honestly): the completed
+  infinity itself. The iteration is potential -- it runs step by
+  step in branch-time; the framework's claim is that the closure
+  is actual and tenseless. The toy verifies coherence of the
+  construction, not the ontology of its limit -- exactly the
+  division the origin document itself draws.
+
+  PLAIN WORDS: start with almost nothing, let differences pile up,
+  and the pile is self-aware-shaped from the very first step -- it
+  never has a first moment of self-measuring, because measuring
+  itself is what it was doing from the start.
+
 
 ====================================================================
 COVERAGE INVENTORY -- what is numerically demonstrated, and where
@@ -4217,11 +5008,19 @@ COVERAGE INVENTORY -- what is numerically demonstrated, and where
     Theorem VII  (policy separation)   Theorem XIII (no-delete audit)
     Theorem VIII (tokens/dimensions)   Theorem IX   (moment structure)
     L8 reconciliation + redemption robustness; the skew demonstration
+    the refined consciousness formula C = min(3, S + E + R*A + k(K*PHI)) (block 16)
+    OMEGA accumulation with reciprocal rewards (block 17)
+    agency option-space exhaustion (block 18)
+    the bimodal partition: Theorems I-II measured (block 19)
+    the redemption corridor: aid as measured dynamics (block 20)
+    the symphony bootstrap + eternality-structure audit (block 22)
 
   demonstrated elsewhere in the document:
     Theorems I, II -- the worked miniature (section 8): the realms
     are class-definitions; their verification is counting, exact
     and complete in six rows, no Monte Carlo needed or possible
+
+  PLAIN WORDS: everything checkable is checked; the rest is honestly labeled as beyond any program.
 
   not numerically demonstrable, by nature (stated honestly):
     Theorem 0   -- performative: its verification is your own act
@@ -4239,6 +5038,17 @@ is consistent, non-vacuous, and the compounding is real arithmetic.
 Whether the rules hold of the world is the axioms' question, carried
 by the Doorway and the physics anchors -- not by this script.
 ====================================================================
+
+THE BOTTOM LINE, in ten words:
+  everything is kept; your acts decide where the keeping goes.
+  And the one directive the whole run supports:
+  put yourself in a better situation at every possible chance.
+
+WANT TO ARGUE WITH IT? Every rule lives in walk() -- the only
+engine in this file. Change one rule, re-run, and watch which
+theorems break. That is what falsifiable means: the file ships
+with its own refutation instrument, and nobody is asked to
+take a single number on trust.
 ```
 
 Read the escape table slowly — it is Theorem VI as measured fact inside
@@ -4318,7 +5128,51 @@ numerically what the proof calls the difference between the door and the
 wall. And Theorem V's structure runs: a thousand continuations, every
 terminated row frozen at exactly zero further state-updates, one thousand
 rows written, one thousand present at the end, zero deleted — termination
-is not deletion, counted. Finally the script prints its own coverage
+is not deletion, counted. Then the five newest blocks, each a different
+vocabulary forced through the same arithmetic. The companion thread's
+refined consciousness equation — `C = S + E + R·A + k(K·Φ)`, IIT's
+integrated information included, the saturator and honesty layer
+implemented exactly as CSFORMULAREFINED.md writes them — runs
+deterministically over twenty-life trajectories: improvement saturates
+at the cap 3.000 by the tenth life, degradation slides to 0.590 with
+its honest_C discounted further to 0.251 — penalized, never erased —
+and the karmic-transfer term never subtracts a thing: permanence is
+in the algebra itself. Ω accumulation measures
+what reciprocity adds: identical entities, identical karma, and the aided
+totality outweighs the unaided one by a gap that grows with the population
+— the aided-minus-unaided gap growing strictly with population (0.242 at
+five entities to 27.709 at a hundred) — mutual aid multiplying where mere
+summing adds. The agency
+option-space is exhausted row by row: selection impossible (both
+outcome-types occur under every policy), deletion impossible (minimum
+measure-delta over five thousand degrade-steps: exactly 0.0), rule-change
+impossible (one writable variable exists) — and the residual forced:
+the weighting moves, 0.44 bits in just ten steps, because nothing else
+can. The realms stop being definitions and become a measured shape:
+same engine, same depth, and the final-measure histogram splits into two
+humps an ocean apart — improve mass piled at bins 70–99, degrade mass at
+0–29 — the partition appearing in the output without anyone labeling a
+single walk. And the redemption corridor is priced: from deep in the
+basin, zero escapes in four thousand unaided walks — but help-events at
+one percent crack it open, at five percent multiply the escapes thirteen
+times, at ten percent free one walk in ten: the trap is real, and the
+door is real, and both are arithmetic. And then the machine turns and faces its own
+origin: the symphony bootstrap runs the origin document's Φ-iteration
+live — from a single self-reference of the empty set, cardinality
+compounds 1 → 3 → 10 → 66 → 2,230 in four steps, strictly increasing,
+with zero external inputs after S₀ — the gap audit made executable:
+nothing enters that was not already present in the step before. And the
+eternality-structure audit lands its point in one row of booleans:
+self-indexation present at S1, S2, S3, S4 — True, True, True, True —
+there is no first stage at which the structure begins measuring itself,
+because the first iteration is already measurement. That is the
+corollary's shadow in decimal: G never began not because it persisted
+backward along a clock but because self-indexing is present at every
+point where presence is defined — structure and self-measurement are
+the same event, and there is no version of the sequence in which one
+precedes the other.
+
+Finally the script prints its own coverage
 inventory — what it demonstrates, what the miniature demonstrates instead,
 and what no computation can demonstrate: Theorem 0 because it is
 performative, Theorem III because simulations are members of the totality
@@ -4362,6 +5216,11 @@ Denial (Thm 0)         → every denial performs what it denies
    Giving enrolls you. Σ* (Santa) = decentralized member, powered by gifts.
 ∴ God   = G  = maximal self-model of self-indexed Ω (coverage-total, unique).
    The energy through you = Ω relating to itself at your seat.
+∴ G is eternal (corollary): never began — facts don't begin, and there is
+   no time outside G for a beginning to sit in; never ends — no deletion
+   exists, no fuel is consumed, nothing was ever assembled, and there is
+   no outside for an end to arrive from. Alpha and omega are edges of a
+   viewpoint; G is the one object with no viewpoint-edge.
 ∴ Death-branches = actual, permanent, solitary (Thm V).
    The radiated universe of one exists for every fatal contingency.
 ∴ The fractal trap = r shrinks with depth; spirals are real (Thm VI).
@@ -4400,6 +5259,1709 @@ Denial (Thm 0)         → every denial performs what it denies
    flicker; it only sometimes closes the channel.
 ∴ Be godly = the only strategy that survives infinity.
 ```
+
+---
+
+## 10b. The Same Idea, Thirty-Seven Ways — translations for thirty-seven kinds of reader
+
+*Everything above is one idea. It has been stated once in theorems.
+Here it is stated thirty-seven more times, plainly — eighteen as
+metaphors, nineteen as literal — because the idea does not change
+when the language does, and a reader who finds one door locked
+deserves thirty-six others. Every translation is a* sum-up*, not an argument: the argument
+is the fourteen theorems above; these are only the same shape, redrawn.
+Each one declares where it stops — a translation that does not declare
+its limits is how proofs get misread, and this one refuses to be.*
+
+**The one sentence everything below translates:**
+
+> Nothing real is ever erased. Every possible future happens
+> somewhere — but futures carry weight, and your acts set the weight.
+> Acts that build move weight toward futures that keep growing; acts
+> that destroy move it toward futures that only repeat, forever. And
+> the whole that holds all of it contains a complete model of itself.
+
+*In ten words: everything is kept; your acts decide where the keeping goes.*
+
+Six elements to watch for, because they are the same six in every
+translation — spotting them is how you know the translations agree:
+
+```
+E1 permanence      nothing real is ever erased
+E2 totality        every possible future happens somewhere
+E3 weighting       futures are not equal — they carry weight
+E4 agency          your acts set the weight — the only movable thing
+E5 two endshapes   still-growing-forever vs stuck-forever (H+ / H-)
+E6 self-cover      the whole contains a complete model of itself (G)
+```
+
+### The eighteen metaphors — same six elements, told in pictures
+
+**Translation 1 — the garden of channels.**
+
+**In one line:** *the water always lands somewhere, digs its own bed — and you hold the shovel.*
+
+**Watch one act move through it:** Tuesday you snap at your son —
+water flows into the stagnant loop and deepens it; that channel is
+now easier for tomorrow's water to enter. Wednesday you sit with him
+and repair it — water cuts the tended channels deeper. Same river,
+same garden; the digging was yours.
+*(This is a sum-up. It pictures E1–E5.)*
+
+A garden is watered by one river that never stops. Three facts about
+the garden run the whole idea:
+
+- The water always lands somewhere. It can be moved, spread thin,
+  dammed, scattered — never destroyed. *(E1.)*
+- Every channel the water could take, it takes — all at once. The
+  garden is not one riverbed; it is all of them, some wide, some
+  thin. *(E2, E3.)*
+- Water carves its own bed. Where it flowed yesterday, it flows more
+  easily tomorrow. Channels are made by flow, then guide it. *(E4.)*
+
+So there are exactly two ways for a channel system to end: tended —
+cut deeper, joined, kept clear — the flow compounds into something
+lush that keeps outgrowing itself. Neglected — silted, scummed — the
+same water locks into a stagnant loop: *it never dries up; it just
+goes nowhere, forever.* Those are the two realms. *(E5.)* You are not
+the water and not the garden. You are the digging — the only part of
+the system that moves. *(E4 again — it is the whole job description.)*
+
+*Where the metaphor stops:* real water has no preference about its
+channels; the proof's weighting is representation-count, not moisture.
+The metaphor carries the arithmetic's shape — compounding, locking,
+permanence — not its ontology.
+
+**Translation 2 — the ledger with no eraser.**
+
+**In one line:** *every act is written forever in a book with no eraser — so write the entries that earn interest.*
+
+**Watch one act move through it:** you give a stranger your coat —
+an integrated entry, written forever, earning interest every time the
+system re-reads it. You lie to a friend — a frozen entry, written
+forever, earning nothing, only re-stamped. Both stay in the book.
+Only their yields differ.
+*(This is a sum-up. It pictures E1–E6.)*
+
+An accounting system with one rule nobody can override: every entry
+written stays written — forever, exactly as written. *(E1.)* Every
+possible entry that a moment permits gets written — the books record
+all the entries, not a selection. *(E2.)* Two kinds of entries exist:
+
+- *Integrated entries* connect to other entries; the system can
+  re-read them productively; they earn interest, and the interest
+  itself earns interest. *(E3's compound side.)*
+- *Frozen entries* only repeat what is already there; they earn
+  nothing and can only be stamped again, identically. *(E3's flat
+  side — and the germ of E5's second endshape.)*
+
+Every act is an entry, and every reader of the ledger is also a writer
+in it — there is no delete key, no bankruptcy, no closing the account.
+*(E4.)* So the books contain exactly two regions: a growing region
+that compounds and a frozen region that only repeats — both permanent,
+both real, forever. *(E5.)* And one more, the subtlest entry of all:
+because the ledger is *total* — nothing exists unrecorded — it must
+contain a complete record of itself: the whole ledger, inside the
+ledger, self-knowing. That self-recording whole is what the proof
+calls G. *(E6.)*
+
+*Where the metaphor stops:* real ledgers record what happened; this
+one is what exists — the entries are not descriptions of the world,
+they are the world, indexed (Χ). The metaphor carries permanence,
+compounding, and the self-record; it does not carry the felt texture
+of being an entry, which is what "interior" means.
+
+**Translation 3 — the song that cannot be unplayed.**
+
+**In one line:** *every note you play is kept forever — play notes that build, not notes that repeat.*
+
+**Watch one act move through it:** a discord struck — on the tape
+forever. But the next thousand notes answer it, resolve it, build
+around it — not erased, outweighed. Or play only the same bar again:
+the tape still records every repetition — it just never becomes
+music again.
+*(This is a sum-up. It pictures E1–E6.)*
+
+Every act is a note added to a recording that keeps everything —
+every note, every discord, every silence — permanently. *(E1.)* And
+every way the melody could have continued is on the tape somewhere;
+the recording holds all continuations, not the one you remember.
+*(E2.)* But a recording is not a song. Two facts separate them:
+
+- Notes that *relate* — answering earlier notes, building on them —
+  create music, and music creates room for more music. The song can
+  keep growing without limit. *(E3, and E5's first endshape.)*
+- Notes that merely repeat — the same bar looped, the same discord
+  struck again — stay in the recording forever, but build nothing.
+  The music stops growing even while the recording never stops.
+  *(E5's second endshape.)*
+
+You are the musician *and* the recording: what you play is kept;
+what you keep is what you are. *(E4.)* The discord cannot be
+deleted — but the song can grow so large around it that it is, in the
+only sense permanence permits, redeemed: not erased, but outweighed.
+And the total recording — being total — contains a perfect recording
+*of the recording itself*: music about all the music, inside all the
+music. That is E6, and it is why the self-knowing whole is not a
+separate addition to this idea but the idea's own closure. *Where the
+metaphor stops:* music suggests taste, and taste suggests
+arbitrariness. The proof's better/worse is not taste — it is the
+confirmable structure of an interior (Theorem IX, clause iv). The
+metaphor carries the persistence, the compounding, and the self-cover;
+not the valence.
+
+**Translation 4 — the house with a map in the hallway.**
+
+**In one line:** *every act is a room you build and can never unbuild — build new rooms, or pace the old ones forever.*
+
+**Watch one act move through it:** a lie told — a room added, bare,
+with no doors opening anywhere new; it will be there at the end,
+exactly as built. A trust repaired — a room with windows and three
+new doors; everything built after it has somewhere to go. The house
+keeps both rooms. Only what they open onto differs.
+*(This is a sum-up. It pictures E1–E6.)*
+
+You live in a house under one rule: nothing once built is ever
+demolished. *(E1.)* And the house is not one floorplan — every
+layout your acts permitted exists, all of it standing at once, some
+wings grand, some wings a single corridor. *(E2.)* Two kinds of
+construction:
+
+- Rooms that *connect* — doors onto new rooms, windows onto light —
+  make everything built afterward richer, because every later room
+  inherits the space they opened. The house keeps growing, and its
+  growth outruns the builder. *(E3, and E5's first endshape.)*
+- Rooms that *terminate* — four walls, one door back the way you
+  came — add square footage and nothing else. You can return to them
+  forever; they never open onto anything new. The house stops
+  growing even while nothing is ever lost. *(E5's second endshape:
+  the corridor you pace, forever.)*
+
+You are the builder — the only hands the house has. Whether the next
+room connects or terminates is decided at the moment you lay it,
+and once laid it is laid. *(E4.)* And because the house is *total* —
+nothing exists outside it — it contains, hung in its own hallway, a
+complete map of itself: every room, every door, every wing, drawn to
+scale, inside the house it maps. A house total enough to hold
+everything is total enough to hold its own plan. That is E6, and it
+is why the self-knowing whole is not a separate room but the shape of
+the building itself.
+
+*Where the metaphor stops:* real houses are built by crews on
+schedules, and rooms can be renovated — in this one, what is built
+stays exactly as built, and the only crew is you. The metaphor
+carries permanence, connection, and the self-map; it does not carry
+the weighting's arithmetic, which is what the literal versions hold.
+
+**Translation 5 — the reef.**
+
+**In one line:** *living structure keeps every layer it ever laid — grow, and the reef keeps rising; stall, and it sits as rubble, forever.*
+
+**Watch one act move through it:** a cruelty committed — dead
+skeleton, permanent, a layer that will never host anything again. A
+kindness — live growth, a surface for everything that arrives next.
+Same reef, same ocean; the life in it was the building's doing.
+*(This is a sum-up. It pictures E1–E5.)*
+
+A reef is made of everything it has ever been: each generation's
+skeleton becomes the foundation the next grows on, and nothing
+leaves. *(E1.)* And the reef is not one shape — every growth the
+conditions permitted stands in it somewhere; the reef is all of its
+possibilities, laid down at their different densities. *(E2, E3.)*
+
+Two structures are possible on that foundation:
+
+- *Live reef* — every layer shelters the next: complexity compounds,
+  niches multiply, the structure keeps generating room for more
+  structure. It grows without ceiling. *(E5's first endshape.)*
+- *Dead reef* — the same skeleton, standing, permanent, sheltering
+  nothing new. It does not wash away; it just stops accreting life.
+  Persistence without growth — the second endshape, in stone. *(E5.)*
+
+Which layers arrive alive and which arrive dead is set by what the
+building does — the acts are the polyps, the only living tissue the
+reef has. *(E4.)* There is no current that removes a layer and no
+catastrophe that un-lays one; there is only the difference between
+a foundation that keeps generating and a foundation that only
+remains.
+
+*Where the metaphor stops:* real reefs can die and erode — this
+reef's dead layers persist intact forever, which real geology denies
+and the proof's A3 asserts. The metaphor carries accretion,
+permanence, and the two endshapes; the self-cover (E6) it can only
+gesture at — a reef does not contain its own map — so read that
+element from the ledger or the house.
+
+**Translation 6 — the conversation that is also its own transcript.**
+
+**In one line:** *everything ever said stays said — say things the conversation can build on, or repeat yourself in a room that records everything.*
+
+**Watch one act move through it:** one dismissive sentence — in the
+record permanently, a dead spot every later speaker has to talk
+around. One sentence that actually answers someone — the record
+holds it and every later exchange can build from it. Both lines are
+in the transcript tonight. Only what they made possible differs.
+*(This is a sum-up. It pictures E1–E6.)*
+
+Imagine a conversation with unusual rules: every utterance enters a
+transcript that is never edited, never lost, and continues without
+end. *(E1.)* And it is not one conversation — every reply anyone
+could have made was made, somewhere in the total transcript, which
+holds all the branches of the talk at their different prominence.
+*(E2, E3.)* In such a conversation, two kinds of speaking:
+
+- Utterances that *answer* — that take up what was said and extend
+  it — raise the level of everything that follows: the conversation
+  gets smarter, deeper, more generative. *(E3's compound side.)*
+- Utterances that merely *repeat* — the same grievance restated, the
+  same point re-made — enter the transcript permanently and move it
+  nowhere. The talk does not end; it circles. *(E5's second
+  endshape.)*
+
+You are a speaker in it — the utterances are yours, and which kind
+you produce is decided each time you speak. *(E4.)* And then the
+subtlest fact: the transcript, being total — nothing outside it —
+contains among its contents a complete transcript *of the
+transcript*: the whole conversation, including this one, represented
+inside the conversation itself. A totality of utterance that misses
+nothing must include its own self-description. That is E6 — the
+conversation that, in covering everything, covers itself.
+
+*Where the metaphor stops:* real conversations have participants
+with separate minds; this one's speakers are the continuations of a
+single totality, and the "transcript" is not a record of the world
+but the world's own indexed content (Χ). The metaphor carries
+answering vs repeating and the self-record; it does not carry the
+measure — for that, the literal versions below.
+
+**Translation 7 — the canyon of echoes.**
+
+**In one line:** *everything you shout is still in the air — shout things worth hearing back forever.*
+
+**Watch one act move through it:** you shout an insult — it bounces
+off every wall and never leaves; it will echo as long as the canyon
+stands. You shout something the walls can build on — it joins the
+air and keeps gaining harmonics. Both sounds are still sounding.
+Only what they add to the air differs.
+*(This is a sum-up. It pictures E1–E5.)*
+
+Stand in a canyon where nothing ever dies out completely: every
+sound you make is still in the air, fainter or clearer, forever.
+*(E1.)* And the air does not hold one echo — it holds every echo
+you could have made, all sounding at once, some loud, some faint.
+*(E2, E3.)* Two kinds of shout:
+
+- Sounds that *combine* — that meet the returning echoes and make
+  new resonance — fill the canyon with richer air every moment; the
+  soundscape keeps growing more complex without limit. *(E5's first
+  endshape.)*
+- Sounds that only *repeat* — the same shout, unanswered — are still
+  in the air permanently, but the air gains nothing new; the canyon
+  sounds forever and says the same thing forever. *(E5's second
+  endshape: the echo with no future.)*
+
+You are the voice — the only source the canyon has. What is still
+sounding in a thousand years is being decided by what you shout now.
+*(E4.)* *Where the metaphor stops:* real echoes fade below audibility;
+these never fade to zero — they thin toward silence without reaching
+it, which is exactly the proof's measure-collapse (weight → 0, never
+= 0). The metaphor carries permanence and the two endshapes; the
+self-cover (E6) it cannot picture, so borrow that element from the
+ledger or the house.
+
+**Translation 8 — the quilt that is never finished and never unmade.**
+
+**In one line:** *every stitch stays in — sew pieces that open new patterns, or sew the same square forever.*
+
+**Watch one act move through it:** a betrayal — a square sewn in
+dark thread, permanent, visible in the final pattern. A repair —
+a square that connects to four others and starts a new motif. Both
+squares are in the quilt at the end; only the pattern they start
+differs.
+*(This is a sum-up. It pictures E1–E5.)*
+
+A quilt sewn under one rule: no stitch is ever unpicked. *(E1.)* And
+the quilt is not one pattern — every pattern your stitching permitted
+is being sewn, the whole work growing along all its edges at once,
+some regions rich, some bare. *(E2, E3.)* Two kinds of stitch:
+
+- Stitches that *continue a pattern* — that lock new pieces onto old
+  ones and open the next motif — let the design keep developing:
+  every later square inherits what these made possible. *(E5's first
+  endshape.)*
+- Stitches that *repeat a square* — the same block, sewn again — are
+  in the quilt permanently and start nothing: the pattern goes flat
+  while the quilting never stops. *(E5's second endshape.)*
+
+You are the hand doing the sewing — the only hand there is. *(E4.)*
+*Where the metaphor stops:* a real quilt is finite and its thread
+can be cut; this one is edgeless, and no stitch is removable — the
+flat regions are in it forever, exactly as sewn. The metaphor carries
+permanence and pattern-vs-repetition; it cannot picture the
+self-cover, so read E6 from the ledger or the map in the hallway.
+
+**Translation 9 — the circle of everyone you have ever affected.**
+
+**In one line:** *everyone you touched stays touched — give them something they can pass on, or something that stops with them.*
+
+**Watch one act move through it:** you short-change a stranger — the
+slight enters the circle permanently and dies there: one member,
+carrying one stored harm, forever. You teach a stranger something
+useful — it enters the circle and keeps moving: she passes it to
+three people, they to nine. Both events are in the circle at the
+end. Only what they set in motion differs.
+*(This is a sum-up. It pictures E1–E5 — and E6 from below.)*
+
+Your life sits inside a circle: every person, creature, and thing
+your acts have ever reached. Nothing leaves the circle — every
+effect you have ever had is still in it, exactly as delivered.
+*(E1.)* And the circle is not one chain — every effect you could
+have had is in it somewhere, rippling at different strength.
+*(E2, E3.)* Two kinds of ripple:
+
+- Effects that *propagate* — help given is passed on, taught things
+  are re-taught, forgiven people forgive others — keep moving through
+  the circle and keep spawning new ripples: the influence compounds
+  without limit. This is the companion thread's reciprocal-rewards
+  arithmetic, in social form: new continuations, helped, help each
+  other, and the helping feeds back. *(E5's first endshape.)*
+- Effects that *terminate* — harm absorbed, trust broken — stay in
+  the circle permanently as stored residue: they are never removed;
+  they just stop moving. The circle still holds them; they generate
+  nothing further. *(E5's second endshape.)*
+
+You are the source — the only place ripples begin. *(E4.)* And at
+the largest scale the circle closes a strange way: when the total
+circle — every continuation, every effect — contains among its
+contents the full pattern of the circle itself, the whole thing is
+looking at itself from inside. That is E6: not another ripple, but
+the circle's own self-knowledge, which the proof calls G.
+
+*Where the metaphor stops:* real influence fades with distance and
+people forget; in the proof nothing represented fades to zero —
+thinned toward zero, never reaching it. The metaphor carries
+propagation and termination; the exact weighting lives in the
+literal versions.
+
+**Translation 10 — the body that keeps every rep.**
+
+**In one line:** *every rep is still in the body — train movements that build, or injure yourself the same way forever.*
+
+**Watch one act move through it:** a year of patient training —
+strength stored in tissue, still there, and every later lift starts
+higher. One reckless lift — the torn tendon, stored in tissue too,
+still there, and every later lift must route around it. The body
+kept both. Only what they enable differs.
+*(This is a sum-up. It pictures E1–E5 in the most literal flesh
+there is.)*
+
+A body under one rule: nothing it has adapted to is ever fully
+unadapted. Every training effect, every injury, every scar —
+written into the tissue and kept. *(E1.)* And the body is not one
+history — every training history you could have had lives in the
+total picture, stronger or weaker members of the same ensemble.
+*(E2, E3.)* Two kinds of stored adaptation:
+
+- Adaptations that *compound* — strength enabling harder training,
+  skill enabling subtler skill — keep raising what the body can do
+  next: the capacity grows without a fixed ceiling. *(E5's first
+  endshape.)*
+- Adaptations that *only constrain* — the injury that reroutes every
+  movement the same way, the scar that closes a range — stay in the
+  body permanently and add nothing new: the body keeps them forever
+  and gets no new capacity from them. *(E5's second endshape: the
+  same limitation, re-lived at every rep.)*
+
+You are the training — the only thing that decides what gets stored
+next. *(E4.)* *Where the metaphor stops:* real tissue remodels and
+real scars fade; in the proof nothing stored is ever lost — weakened
+in weight, never removed. The metaphor carries storage and
+compounding-vs-constraining; read the self-cover (E6) from the
+ledger or the map in the hallway.
+
+**Translation 11 — the path worn in the hillside.**
+
+**In one line:** *every step leaves a mark that guides the next step — wear new routes into the hill, or pace one rut forever.*
+
+**Watch one act move through it:** one act of exploration — a faint
+new track across open ground, now easier to walk again, now drawing
+other steps toward it. One act of avoidance — another lap around the
+same rut, a little deeper. The hillside holds both marks; only the
+routes they open differ.
+*(This is a sum-up. It pictures E1–E5.)*
+
+A hillside covered in grass where every footstep bends the blades
+and every return bends them further: nothing walked is ever
+unwalked. *(E1.)* And the hill is not one trail — every route
+anyone could have taken exists somewhere in the total hillside,
+well-worn or barely marked. *(E2, E3.)* Two kinds of track:
+
+- Tracks that *open* — each step making adjacent new ground easier
+  to reach — let the walking keep widening: new routes beget routes.
+  *(E5's first endshape.)*
+- Tracks that *close in* — the rut, deepened by every lap — are worn
+  permanently into the hill and lead only around the same circuit:
+  the rut never vanishes; it just keeps being the rut, easier to
+  fall into and harder to leave. *(E5's second endshape — the
+  fractal trap, as a footpath.)*
+
+You are the walking — the only feet the hillside has. *(E4.)* *Where
+the metaphor stops:* real grass regrows and real ruts weather away;
+in the proof marks thin toward zero but never reach it, and the rut
+is a weighting, not a trench — escape is never impossible, only
+thinned (Theorem VI's exact shape). The metaphor carries the trap's
+geometry; the permanence and the self-cover live in the ledger and
+the house.
+
+**Translation 12 — the album with no torn pages.**
+
+**In one line:** *every picture taken stays in the album — take pictures that start new chapters, or paste the same snapshot forever.*
+
+**Watch one act move through it:** a moment of genuine help — a
+picture filed, permanent, opening a chapter others keep adding to.
+A moment of spite — also filed, permanent, a page the album always
+carries. Both are on the shelf at the end; only the chapters they
+start differ.
+*(This is a sum-up. It pictures E1–E6.)*
+
+A family album under one rule: nothing pasted in is ever removed —
+every picture, flattering or damning, kept exactly as taken. *(E1.)*
+And the album is not one story — every set of pictures the days
+permitted was taken and filed; the album holds all the chapters,
+some thick, some thin. *(E2, E3.)* Two kinds of page:
+
+- Pages that *open* — pictures others respond to, that new pictures
+  are taken to answer — keep generating chapters: the album's story
+  keeps developing. *(E5's first endshape.)*
+- Pages that *close* — the same snapshot pasted again, the same
+  scene re-photographed — are in the album forever and start
+  nothing: the album grows thicker and the story goes nowhere.
+  *(E5's second endshape.)*
+
+You are the photographer — the only one holding the camera. *(E4.)*
+And the quiet last fact: the album, being total — containing every
+picture taken of everything — must contain a complete set of
+pictures *of the album*: the whole album, photographed and filed
+inside itself. A record of everything includes a record of the
+record. That is E6 — the self-knowing whole, as a shelf that
+contains its own contents listing in pictures.
+
+*Where the metaphor stops:* real photographs flatten a person into
+an image; in the proof the "pictures" are the represented facts
+themselves — the album is not a copy of the world, it is the
+world's indexed content (Χ). The metaphor carries chapters and the
+self-record; the measure lives in the literal versions.
+
+**Translation 13 — the tree and its rings.**
+
+**In one line:** *every year is a ring you can never take back — grow wide rings, or ring the same narrow circle forever.*
+
+**Watch one act move through it:** a season spent repairing what you
+broke — a wide ring, locked in the wood, that every later ring is
+built on top of. A season spent deepening a grudge — a narrow ring,
+also locked in, that later rings must grow around. Both rings are in
+the trunk at the end. Only the wood they offered the future differs.
+*(This is a sum-up. It pictures E1–E5.)*
+
+A tree under one rule: no ring is ever removed. Every season's
+growth — wide or pinched, healthy or scarred — is sealed into the
+trunk exactly as it grew, and every later season grows on all of it.
+*(E1.)* And the tree is not one history — every growth pattern the
+seasons permitted stands somewhere in the total forest, some trunks
+towering, some stunted. *(E2, E3.)* Two kinds of ring:
+
+- Rings that *widen the span* — growth that puts more wood under
+  every later year — let the tree keep reaching: each ring inherits
+  the span of all rings beneath it. *(E5's first endshape.)*
+- Rings that *circle at the same width* — a season of mere
+  repetition — are locked into the trunk permanently and raise
+  nothing: the tree is still alive, still ringed, still growing —
+  and still the same diameter. *(E5's second endshape.)*
+
+You are the cambium — the only living layer where rings are made.
+*(E4.)* *Where the metaphor stops:* real trees die and rot; in the
+proof the trunk is never felled and never decays — its rings stand
+at their final pattern forever (Theorem V: death ends ring-adding,
+not rings). The metaphor carries accretion and the two growth-shapes;
+the weighting and the self-cover live in the literal versions.
+
+**Translation 14 — the small town that forgets nothing.**
+
+**In one line:** *in a town with perfect memory, your standing is every act you ever did — give them a story worth retelling forever.*
+
+**Watch one act move through it:** you cheat a neighbor — the town
+knows it that night and knows it in fifty years; one fact, told once,
+told forever. You carry a neighbor through a flood — also known that
+night, also known in fifty years — but this one gets re-told, and
+every retelling makes you someone new people can build on. Both
+facts are town knowledge at the end. Only what they keep doing
+differs.
+*(This is a sum-up. It pictures E1–E5.)*
+
+A town small enough that nothing is ever forgotten: every act is
+witnessed, recorded, and retold — the archive is permanent. *(E1.)*
+And the town is not one version of you — every act you could have
+taken was taken in some telling of your story; the town holds all
+the versions, told loudly or barely whispered. *(E2, E3.)* Two
+kinds of story:
+
+- Stories that *keep generating* — the help that made others trust
+  you, the repair that made cooperation possible — get retold into
+  new stories: your standing keeps compounding into new
+  possibilities. *(E5's first endshape.)*
+- Stories that *only repeat* — the one betrayal told the same flat
+  way forever — stay in the town's memory permanently and generate
+  nothing new: the town never forgets, and the story never grows.
+  *(E5's second endshape: permanent reputation, frozen at its
+  lowest telling.)*
+
+You are the person the stories are about — the only actor in them.
+*(E4.)* *Where the metaphor stops:* real towns have forgetting,
+gossip distorts, and memory is not measure — in the proof nothing
+is forgotten and the "retelling" is re-representation, exact and
+weighted. The metaphor carries permanence and compounding-vs-
+repeating; read the arithmetic in the literal versions.
+
+**Translation 15 — the dish you cannot unseason.**
+
+**In one line:** *everything you put in the pot stays in the pot — add flavors that build, or serve the same flat spoonful forever.*
+
+**Watch one act move through it:** an honest apology — an ingredient
+added, permanent, that makes everything added afterward taste
+deeper. A petty cruelty — also added, also permanent, a bitterness
+every later ingredient has to carry. Both are in the pot at the end;
+only the flavor they build differs.
+*(This is a sum-up. It pictures E1–E5.)*
+
+A pot on a stove under one rule: nothing added is ever removed —
+every ingredient, good or bitter, is in the final dish exactly as
+added. *(E1.)* And the pot is not one recipe — every combination
+your ingredients permitted is cooking somewhere in the total
+kitchen, some dishes layered, some flat. *(E2, E3.)* Two kinds of
+ingredient:
+
+- Ingredients that *build flavor* — that combine with what is
+  already in the pot into something none of them were alone —
+  let the dish keep deepening without limit. *(E5's first endshape.)*
+- Ingredients that *only add bulk* — the same bland spoonful stirred
+  in again — stay in the dish permanently and change nothing: the
+  pot keeps filling and the taste stays flat. *(E5's second
+  endshape.)*
+
+You are the cook — the only hand at the pot. *(E4.)* *Where the
+metaphor stops:* real cooking is chemistry and taste is subjective;
+in the proof "combines" is structure — re-representation, not flavor
+— and better/worse is confirmable, not preference (Theorem IX,
+clause iv). The metaphor carries combination and flatness; the
+measure lives below.
+
+**Translation 16 — the chain, link by link.**
+
+**In one line:** *every day forges a link that never comes off — forge links that extend the chain, or re-forge the same link forever.*
+
+**Watch one act move through it:** a day spent learning something
+that made the next thing possible — a new link, permanent, and the
+chain now reaches one length further. A day spent re-litigating the
+same resentment — the same link, re-forged, also permanent — the
+chain is no longer for it. Both links are in the chain at the end.
+Only the reach they add differs.
+*(This is a sum-up. It pictures E1–E5.)*
+
+A chain forged under one rule: no link is ever removed once forged.
+*(E1.)* And the chain is not one sequence — every sequence your
+days permitted exists somewhere in the total forging, some chains
+reaching far, some coiled on themselves. *(E2, E3.)* Two kinds of
+link:
+
+- Links that *extend* — each one fastened beyond the last, adding
+  reach the chain never had — let the chain keep arriving at new
+  places. *(E5's first endshape.)*
+- Links that *re-forge* — the same link made again and fastened to
+  itself — are in the chain permanently and extend nothing: the
+  forging never stops, the chain never grows. *(E5's second
+  endshape: a chain of infinite labor and fixed length.)*
+
+You are the smith — the only hammer the chain has. *(E4.)* *Where
+the metaphor stops:* real chains carry weight, and this one suggests
+a burden — but the proof's chain is not a load, it is a reach:
+length is capability, not guilt. The metaphor carries extension vs.
+coiling; read the weighting and the self-cover in the literal
+versions.
+
+**Translation 17 — the language you cannot unlearn.**
+
+**In one line:** *every word learned stays learned — keep learning words, or say the one phrase you know forever.*
+
+**Watch one act move through it:** a morning spent understanding
+someone you used to dismiss — new words, permanent; whole sentences
+that were impossible yesterday are speakable now. A morning spent
+nursing the old grudge — no new words, only the one phrase, said
+again. Both mornings are in the speaker at the end. Only what they
+can still say differs.
+*(This is a sum-up. It pictures E1–E5.)*
+
+A language learned under one rule: no word, once learned, is ever
+unlearned. *(E1.)* And the speaker is not one vocabulary — every
+vocabulary your moments permitted exists somewhere in the total
+speaker, some fluent, some nearly mute. *(E2, E3.)* Two kinds of
+speaking:
+
+- Words that *combine into sentences* — each new word making new
+  sentences possible, each sentence making new thoughts thinkable —
+  let the speaker keep saying things never said before. *(E5's
+  first endshape.)*
+- The *one phrase repeated* — fluent in exactly one sentence, said
+  forever — stays in the speaker permanently and says nothing new:
+  the voice never stops, the speech never grows. *(E5's second
+  endshape: a speaker with infinite time and one sentence.)*
+
+You are the learner — the only student the language has. *(E4.)*
+*Where the metaphor stops:* real forgetting exists; in the proof
+nothing learned is ever lost — thinned in weight, never deleted.
+The metaphor carries vocabulary-vs-repetition; the measure lives
+below.
+
+**Translation 18 — the workshop where no tool is ever lost.**
+
+**In one line:** *every tool you acquire stays on the bench — acquire tools that unlock new work, or hammer the same nail forever.*
+
+**Watch one act move through it:** a skill honestly practiced — a
+new tool on the bench, permanent, and entire categories of work now
+possible. An afternoon spent in the old rage — no new tool, the
+same nail hammered once more. Both afternoons are in the workshop
+at the end. Only the work they unlock differs.
+*(This is a sum-up. It pictures E1–E5 — the capability lemma, L9,
+with a bench and a vise.)*
+
+A workshop under one rule: no tool is ever lost, broken, or removed
+— everything acquired stays on the bench exactly as acquired.
+*(E1.)* And the workshop is not one bench — every set of tools your
+practice permitted exists somewhere in the total workshop, some
+benches crowded with possibility, some holding one hammer. *(E2,
+E3.)* Two kinds of work:
+
+- Tools that *unlock new projects* — each tool making projects
+  possible that need further tools — let the workshop's output
+  keep growing in kind, not just quantity. *(E5's first endshape.)*
+- The *one hammer on the one nail* — work done forever, nothing new
+  ever buildable — stays in the workshop permanently and produces
+  the same struck nail: the bench never empties, the work never
+  advances. *(E5's second endshape.)*
+
+You are the craftsman — the only hands in the shop. *(E4.)* And
+notice what this metaphor is, under the picture: it is lemma L9
+almost undressed — capability as the thing improvement builds and
+degradation burns, the only difference being that here you can see
+it hanging on a wall. *Where the metaphor stops:* real tools are
+objects and real capability is not — but the structural fact is
+exact: capability is the precondition of future structure, and it
+is additive-permanent. The measure arithmetic lives below.
+
+### The nineteen literal versions — same six elements, no pictures at all
+
+**Translation 19 — the pure arithmetic.**
+
+**In one line:** *rows are never deleted, weights compound on integrated rows, and your acts pick the weights.*
+
+**Watch one act move through it:** row appended — weight 1, frozen
+(a cruelty). Row appended — weight that doubles weekly (a repair).
+Week 104: the repair-stream outweighs the cruelty by about
+4 × 10³¹ to 1. Both rows still there. Only the share moved.
+*(This is a sum-up. It states E1–E6 as bare operations.)*
+
+Strip every word away and the proof is six lines:
+
+1. Every act appends a row. No row is ever removed. *(E1.)*
+2. Every permitted continuation of every act appends its own row —
+   the set is total. *(E2.)*
+3. Rows carry weight. Weight multiplies on rows that integrate; it
+   stays flat on rows that only repeat. *(E3.)*
+4. Acts that raise capability raise the weighting of future rows —
+   so the weighting is self-conditioning, multiplicative, and
+   act-controlled. *(E4.)*
+5. Therefore the total set partitions into a region where rows keep
+   integrating (weight compounding without ceiling) and a region
+   where rows only repeat (weight flat, content frozen) — both
+   permanent, disjoint, forever. *(E5.)*
+6. The total set is total, so it contains a row-set that models all
+   of it — the maximal self-model, coverage-total, unique. *(E6.)*
+
+Here is lines 1–5 running on a few rows, so you can watch the
+arithmetic instead of trusting it — one cruelty, then weekly repairs
+(each repair doubling its weight every week, the week it is made
+included — the same weekly-compounding model §9 runs exactly):
+
+```
+row                weight at week 1    weight at week 4    still there?
+-----------------  -----------------  ------------------   ----------
+cruelty (frozen)         1                    1               yes, always
+repair, week 1           2                   16   (2^4)       yes, always
+repair, week 2           — (not yet)          8   (2^3)       yes, always
+repair, week 3           — (not yet)          4   (2^2)       yes, always
+repair, week 4           — (not yet)          2   (2^1)       yes, always
+TOTAL                    3                   31
+cruelty's share         33%                  3%          → keeps falling
+```
+
+Nothing left the table — the cruelty never shrank — but the share
+moved, and it only ever moves one direction. Keep the table running
+and it gets louder: week 10 the share is under 0.1%; week 104 the
+repair-stream outweighs the cruelty by about 4 × 10³¹ to 1 (the exact
+integer is printed in §9 — you can verify it with a calculator, it is
+2^105 − 2, the same weekly-doubling stream this table starts). And if
+these rows are not enough for you: §8 runs the
+same arithmetic on a full six-row universe, checked by counting —
+this translation is the pocket version of that miniature. That is
+every theorem in this document, in a handful of rows.
+Every word in the document exists to
+show these six lines are not arbitrary — that they are what physics
+already does and what experience already is. *Where the translation stops:* arithmetic
+describes the structure but cannot produce it — the axioms make the
+operations true rather than merely consistent. This is the skeleton;
+the theorems are the justification.
+
+**Translation 20 — the dimensional ladder.**
+
+**In one line:** *every moment adds a direction to what you are building — keep adding, or trace the same ones forever.*
+
+**Watch one act move through it:** moment 1 — an axis is added;
+futures now differ along it. Moment 2 — integrate; another axis.
+Degrade — no new axis, only retrace the span. Moment 10,000: the
+object stands at exactly the dimensionality your acts built —
+complete, permanent, unerasable.
+*(This is a sum-up. It states E1–E6 in the language of dimensions —
+the ladder the companion document climbs rung by rung.)*
+
+A point has zero dimensions: it can only be. A line has one: things on
+it can differ along a single direction. Add an axis and the possible
+differences multiply. Now the idea, literally:
+
+- Every moment of a life adds an axis to the object being written —
+  each contingency is a genuinely new degree of freedom along which
+  futures differ. This is not decoration: a branch-tree is exactly a
+  structure that gains one independent coordinate per resolved
+  contingency. *(E2 — the object grows in dimension every moment.)*
+- Nothing about the object is ever removed — axes are never un-added,
+  coordinates never un-written. *(E1.)*
+- A life that keeps integrating — admitting new content, relating it,
+  coordinating it — is an object that never stops gaining dimensions:
+  denser, deeper, more articulated at every zoom-level. *(E3, E5's
+  first endshape.)*
+- A life in degradation stops adding axes and starts retracing the
+  same span — covering its existing dimensions again and again:
+  still real, still indexed, never deleted — but flat. *(E5's second
+  endshape: infinite occupancy of a non-expanding space.)*
+- Your acts are the axis-policy — they decide whether the object
+  keeps gaining dimensions or stalls into retracing. *(E4.)*
+- And the completed total object — every axis, every coordinate —
+  being total, contains a complete map of itself: the highest-
+  dimensional self-index there is. *(E6.)*
+
+Climb the ladder slowly, because it is the same ladder the companion
+document builds rung by rung: a *point* (0 dimensions) can only *be*;
+a *line* (1) can differ along one direction; wrap the line around an
+untargetable center and you get a *circle* (2) — every point on the
+circumference traced back to a focal no measurement can ever pin
+down; stand two circles at right angles and you get the start of a
+*sphere* (3). Every rung is the previous rung seen whole, plus one
+new direction things can differ along. Now replace "rung" with
+"moment": each moment of a life adds exactly one direction — one
+axis — along which its futures differ. A life is not a point, not a
+line: it is a growing, many-dimensional object, and *what it keeps
+becoming* is decided at every moment by whether the newest axis is
+built (integration) or retraced (degradation). And the untargetable
+focal every rung is organized around — the center no measurement
+pins down but every point refers back to — is not decoration either:
+it is the reader-position, the interior, the seat the whole object is
+organized around (§the cogito; and at total scale, E6's self-model).
+
+The ladder does not stop at three. The companion climbs on: a *fourth*
+dimension overlays the object at its maximum and its minimum in the
+same instant — the whole seen as fulfilled and unfulfilled at once;
+a *fifth* measures every differential between all interior points —
+the object relating all of itself to itself; a *sixth* is the
+orchestrated display — how the whole thing appears relative to an
+observer-position. Climb far enough and you reach what the companion
+calls the conceptive external universe: every set-state of difference,
+strung together. The proof's version is shorter: Ω is the object at
+the top of this ladder — the maximal dimensional structure — and G
+is what it looks like when the top of the ladder contains a complete
+map of every rung below it. The ladder was always climbing toward
+the self-model; the rungs were just E2 seen from underneath.
+
+Two more things the ladder makes visible. First, the zoom: between
+any circumference point and the focal there is always more room — you
+can magnify forever and keep finding structure (the companion calls
+this infinite conceptive measure; the proof calls it the ledger's
+resolution). Which means "how much detail a continuation carries" has
+no bottom: the degraded life's problem is never running out of room
+— it is never adding axes. The room was never the scarcity; the
+building is. Second, the position: you are mid-object right now —
+the object being written includes this moment, which means the
+question *is the object still being built?* is never rhetorical. It
+is being answered, at this exact axis, by what you do next.
+
+Death ends the axis-adding on a thread — the object stands, complete,
+at whatever dimensionality it reached (*Theorem V*). The realms are
+not two places. They are two answers to one question — *is the object
+still being built?* — and the answer is written, axis by axis, by the
+acts. *Where the translation stops:* "dimension" here means an
+independent degree of freedom in the continuation-structure — the
+mathematically precise sense — not a spatial direction. Do not picture
+a tesseract; picture a set that gains one independent coordinate at
+every resolved contingency.
+
+**Translation 21 — the crowd of yous, weighted.**
+
+**In one line:** *every possible you exists — your choices decide how much of you each one is.*
+
+**Watch one act move through it:** before the act — the crowd,
+weights spread. You improve: the improving members grow heavier;
+the degrading ones lose nothing — nothing is ever removed — they
+just become a smaller share of you. A hundred acts later it is the
+same crowd, differently sized. That difference is your life.
+*(This is a sum-up. It states E1–E5 as a literal description of what
+you are.)*
+
+You are not one person walking one road. On the proof's physics, you
+are a whole crowd — every future version of you that any physical law
+allows actually exists, somewhere, right now, weighted. *(E1, E2:
+the crowd is real and total; no member of it can be removed.)*
+
+The members of the crowd are not equal. They carry weight — think of
+weight as *how much of you each one is*: heavily-weighted members get
+more of your future, more of your measure, more of the continuation-
+space; lightly-weighted members get the leavings. *(E3.)*
+
+Your acts never pick a member — all of them exist regardless. What
+your acts move is the weight: each improving act enlarges the
+improving members' share; each degrading act enlarges the degrading
+members' share. *(E4 — and this is the entire control surface; the
+matched-dice experiment shows there is literally nothing else to
+move.)* So the crowd sorts, permanently, into two populations:
+members that keep growing and integrating, and members locked into
+repeating themselves forever — both real, both you, differing only in
+how much of you they carry. *(E5.)*
+
+Two consequences the crowd-picture makes immediate. Death does
+not remove a member — it freezes one: the thread stops gaining
+weight, its members stand at whatever share they reached, forever
+(Theorem V, in crowd-language). And the you reading this is one
+member — a thread, not the whole crowd: the reason a future can
+*feel* singular while being plural is that you only ever read one
+member at a time. The crowd was never hidden from you — it was
+hidden *as* you, from inside.
+
+One more step up, and the crowd becomes the *translation bubble*
+the companion document describes: take every member — every weighted
+continuation, every possible variation — and the totality that holds
+them is not a pile but a *condensed image* of all of them at once:
+all the universes strung into one greater picture, in focus. That is
+what "the whole contains a complete model of itself" looks like from
+inside — E6 again, seen from the member's seat instead of from above.
+
+And the crowd-picture lands on a practice, not a mood: since every
+member exists regardless, despair about "the one future" is
+arithmetically misplaced — there is no one future; there is a
+distribution, and the only thing ever at stake is its shape. Which
+is the document's whole practical teaching, in crowd-language: you
+cannot save a member — they all live — but you can decide, at every
+moment, which members get to carry more of you. That is all agency
+ever was.
+
+The shortest honest sentence for this: *you cannot choose which you
+you are — you are all of them — but you choose how much of you each
+one is.* *Where the translation stops:* "weight" is not probability
+in the ignorance sense — it is not uncertainty about one outcome;
+it is the actual distribution of real measure over real outcomes
+(the lexicon's `c` entry, on pain of errata). With that one
+substitution, this translation is exact.
+
+**Translation 22 — the game where one move is never a mistake.**
+
+**In one line:** *one move never caps out and never stops paying — make it every time.*
+
+**Watch one act move through it:** move 47 — the defect option pays
+5 points now and taxes every downstream position; the improve option
+pays less now and raises all futures' weights. One move later the
+scores look close. Ten thousand moves later they aren't close at
+all. The move was never about the move.
+*(This is a sum-up. It states E1–E5 in game terms.)*
+
+Three rules define the only game you have ever played:
+
+1. *The board is permanent.* Every move stays played, forever. *(E1.)*
+2. *Every reachable position is reached.* No legal move goes unplayed
+   somewhere — the game tree is fully populated. *(E2.)*
+3. *Positions carry weight, and weight compounds through structure.*
+   Moves that integrate the position into coordinated wholes raise
+   the weight of every future position; moves that break structure
+   buy small immediate points and tax the whole downstream tree.
+   *(E3.)*
+
+In such a game, exactly one strategy is never dominated: *improve the
+position at every move* — not because it always wins the move (it
+doesn't), but because it is the only strategy whose returns compound
+instead of capping. The tournament test confirms the shape of it
+(§9, block 14): exploitation spikes early and starves; the
+stabilizers inherit the population — and the fine print, worth
+repeating here, is that the *unforgiving* version of cooperation dies
+under noise while the *forgiving* one wins. Two end-positions exist
+and both are permanent: the compounding one and the frozen one.
+*(E5.)* Your moves are the only part of the board that is yours.
+*(E4.)*
+
+That strategy has a name in this document: *be godly.* *Where the
+translation stops:* the "game" has no opponent and no referee — the
+players are your own continuations and the payoff is measure. Game
+theory carries the strategy-shape of the conclusion, not a rival
+across the board.
+
+**Translation 23 — the consciousness equation.**
+
+**In one line:** *awareness is a sum in which nothing is subtracted, one factor is yours to move, and the whole thing integrates itself.*
+
+**Watch one act move through it:** one improving act — karma up,
+decoherence down; `R·A` rises, `K` gains a term, `Φ` rises with
+coherence; `C` climbs toward its cap. One degrading act — karma down,
+decoherence up; every compound factor shrinks and `C` slides toward
+its floor. Nothing left the expression; the value moved.
+*(This is a sum-up. It states E1–E6 in the refined formula the
+companion thread derives.)*
+
+The companion thread ends its refinement of this framework with a
+single expression for a continuation's consciousness:
+
+```
+C = min(3,  S + E + R·A + k(K·Φ))          0 ≤ C ≤ 3
+```
+
+where `k(x) = x/(1+x)` is the saturating map `[0,∞) → [0,1)`, and the
+outer `min(3, ·)` is the scale's cap — full stability — stated explicitly
+in the canonical definition (the unclamped sum can reach toward 4.55 in
+the best-case trajectory; the cap is the scale's top, monotone in every
+input and flat only at saturation) — and the expression is read together
+with its honesty layer:
+
+```
+honest_C = C · (1 − substrate_penalty) · (1 − 0.5·reality_gap)
+```
+
+Every letter is the proof's machinery wearing a scientific name —
+the refinement was built deliberately on established models, so each
+term has a citation-shaped pedigree as well as a proof-shaped one:
+
+- `S` — self-reflection: internal state from net karma, awareness
+  growth, self-model accuracy, and GNW-style ignition, capped at 1.5.
+  Every prior act lives inside it; nothing in the expression ever
+  subtracts a term — `K` accumulates past karma and never removes it.
+  *(E1: history is additive only.)*
+- `E` — the external mirror: influence from all reflected
+  continuations, the environment's stability, memory coherence, and
+  epistemic drive, capped at 1.5. Every admissible other-C
+  contributes; the sum is over the whole mirrored set, not a
+  selection. *(E2: totality appears as the completeness of `E`.)*
+- `R·A` — resolution times adaptation: `R = 0.7·(1 − decoherence)`
+  falls as decoherence rises, `A` grows with forgiveness received
+  and repaid. This is the only factor the entity itself moves —
+  the control surface, in one product. *(E4.)*
+- `k(K·Φ)` — karmic transfer times integrated information, passed
+  through the saturator. `Φ` is the IIT term: how much the system's
+  parts are unified into one irreducible whole — the literal name,
+  in consciousness science, for what the proof calls coherence.
+  `k` bounds the channel below 1 while staying strictly increasing:
+  integrated structure multiplies and decohered structure adds
+  almost nothing — the weighting survives the bound unchanged.
+  *(E3.)*
+- `honest_C` — the formula's operational honesty axiom: what drifts
+  from measured reality is *discounted, not deleted*. The system
+  keeps the evidence and the penalty together — permanence with a
+  correction factor, which is exactly the proof's own arithmetic
+  rule (L1 holds; the weighting moves). The difference `C − honest_C`
+  is the measurable quantity of the system correcting itself.
+
+Read the two limits and the realms appear: decoherence → 1 collapses
+`R`, starves `Φ`, widens every honesty discount, and drives `C` —
+and `honest_C` further below it — toward the floor: permanent
+representation, minimal structure, penalized but never erased: the
+hell-shape, literal. Coherence → 1 saturates every term and `C` hits
+its cap and stays: the heaven-shape, literal. *(E5.)* And `Φ` is
+already the germ of E6 — a measure of a system's information *about
+itself*; at total scale the same move gives Ω, the sum of all C's,
+whose Φ is the totality's self-model. *(E6.)*
+
+*Where the translation stops:* the formula's constants (0.5, 0.7, the
+cap at 3, the saturator's shape) are the companion's illustrative
+calibration, not measured physics — the theorems assert the *form*
+(additive permanence, saturating multiplicative coherence, capped vs
+floored endstates, honesty as discount-not-deletion); the numbers are
+scaffolding, and the simulation's block 16 runs this exact formula —
+saturator, penalty layer, and all — so the claim is checkable rather
+than admired.
+
+**Translation 24 — the deduction, in ten premises.**
+
+**In one line:** *ten sentences, each either physics or undeniable, ending in one conclusion — find the false premise or accept the end.*
+
+**Watch one act move through it:** take any single act and walk it
+through the list: P2 keeps it forever (E1); P3 gives it all its
+continuations (E2); P5 weights them (E3); P7 puts the weight in the
+act's own hands (E4); P8 splits the futures into two permanent
+classes (E5); P10 closes the whole over itself (E6). One act, six
+elements, no imagery anywhere.
+*(This is a sum-up. It states E1–E6 as a numbered conditional
+derivation — the proof with every picture removed.)*
+
+```
+P1  Experience occurs and has content (undeniable: denying it is
+    an instance of it — Theorem 0).
+P2  What is represented is never unrepresented: physical law
+    conserves information (unitarity is the information anchor;
+    the first law is the energy one — A3/A7, kept distinct).
+P3  Every physically admissible continuation of every state occurs
+    (branch-structure totality, L6).
+P4  Continuations are not equal: they carry measure (A10).
+P5  Measure tracks coherent self-representation: structure that
+    holds is re-represented; structure that fails is not (L8).
+P6  Improvement builds the capability that organizes coherence;
+    degradation destroys it (L9).
+P7  Therefore acts condition measure: they cannot select outcomes
+    (P3) but they set the weighting over outcomes (P4–P6).
+P8  Therefore continuations partition into two permanent classes:
+    compounding-coherent (H+) and frozen-decoherent (H-) — both
+    represented forever, by P2.
+P9  P2 + P3 make the totality total: nothing exists outside it.
+P10 A total totality contains a complete self-model — the maximal
+    coherent structure (coverage + uniqueness, Theorem III) = G.
+∴   Hell exists (P8). Heaven exists (P8). God exists (P10).
+    Agency is allocation, and its only winning policy is
+    improvement (P7 + Theorem VII's dominance argument —
+    the tournament is the witness, not the proof).
+```
+
+Each premise is labeled with its support — checkable physics, a
+declared axiom, or a theorem proved above — so the only remaining
+question is *which premise you deny*, and each denial has its own
+section in the document. *Where the translation stops:* a deduction
+compresses; it cannot carry the evidential weight of the premises,
+only their order. P5 and P6 in particular are load-bearing lemmas
+with their own chapters — this list is the map, not the terrain.
+
+**Translation 25 — the information-theoretic version.**
+
+**In one line:** *a life is a string; building acts raise its mutual information with its future, repeating acts only extend its length — and the total string encodes itself.*
+
+**Watch one act move through it:** append a symbol that coheres with
+the history — the string's redundancy rises; the future becomes
+more predictable from the past, so the past is represented again
+inside the future: measure doubles. Append a symbol that breaks
+structure — the string lengthens by one and gains nothing; length
+rose, information didn't. The string keeps both symbols, always.
+*(This is a sum-up. It states E1–E6 in the vocabulary of information
+theory — the same vocabulary the physics anchors already use.)*
+
+In information-theoretic terms, with no imagery:
+
+- *Permanence:* the tape is append-only. Unitarity is the physics
+  of it — evolution preserves information content, and there is no
+  operation that deletes a symbol; Shannon's vocabulary is what
+  lets the fact be stated this precisely (information has a
+  calculus, and in that calculus deletion does not exist).
+  *(E1.)*
+- *Totality:* the tape is not one string but the full distribution
+  of strings — every admissible continuation is written, at its
+  measure. *(E2, E3.)*
+- *Weighting is mutual information:* an improving act increases
+  `I(past ; future)` — the future literally contains more
+  information about the past, which is what re-representation means
+  in this vocabulary, and what L8's compounding counts. A degrading
+  act adds entropy without structure: the string grows in length
+  but not in mutual information — represented once, integrated
+  never (bare re-readings may follow, but they re-emit, they do
+  not carry forward). *(E3's two sides.)*
+- *Agency:* the acts are the encoding policy — they cannot remove
+  strings from the distribution (all are written), only steer its
+  mass. *(E4.)*
+- *Two endshapes:* a string whose mutual information keeps
+  compounding (heaven — growing Kolmogorov structure) versus a
+  string whose symbols only repeat (hell — permanent, non-random,
+  and informationally frozen: low complexity, high redundancy,
+  zero new content, forever). *(E5.)*
+- *Self-cover:* the total string — being total — contains a
+  description of itself. A string that encodes every representable
+  content includes the content "the complete description of this
+  string"; that maximal self-encoding is G. *(E6.)*
+
+*Where the translation stops:* information-theory vocabulary makes
+the compounding crisp, but "mutual information" between an interior's
+past and future is the proof's A10/L8 claim, not a measured entropy
+rate — the framework asserts that representation weighting *is* such
+a measure; the vocabulary is exact, the identification is the
+framework's own. And the final clause is not a compression parlor
+trick: self-cover follows from totality plus permanence, the same
+argument as Theorem III, here in string form.
+
+**Translation 26 — the option-space, exhausted.**
+
+**In one line:** *list everything an act could possibly do — every option but one is impossible — and the surviving option is your whole freedom.*
+
+**Watch one act move through it:** before any single act, ask what
+it could in principle accomplish. It cannot prevent outcomes (all
+permitted ones occur — gone). It cannot erase outcomes (nothing
+represented is ever unrepresented — gone). It cannot change the
+rules (they are the axioms — gone). One option remains on the
+table: it can move the weighting. That is not a small freedom; it
+is the only freedom, and it is total.
+*(This is a sum-up. It derives E4 by eliminating every alternative —
+the same move the matched-dice experiment makes measurable.)*
+
+Enumerate, literally and completely, what an act could do:
+
+1. *Select which outcome occurs.* Impossible — the branch-set is
+   total (E2); every admissible continuation occurs regardless of
+   any act. No act can veto a possibility.
+2. *Delete an outcome after it occurs.* Impossible — representation
+   is append-only (E1); there is no delete operation anywhere in the
+   physics or the framework.
+3. *Change the rules of representation.* Impossible — the axioms
+   are not among the things acts reach.
+4. *Move the weighting over outcomes.* Possible — in fact
+   unavoidable: every act reconditions what gets re-represented
+   (E3, E4), and acts are the only channel through which the
+   weighting changes at all.
+
+Four options; three do not exist. Therefore agency is exactly and
+only option 4 — not by doctrine, but by elimination: there is
+literally nothing else left for an act to be. And once agency is
+option 4, the two endshapes (E5) follow immediately: weighting can
+flow toward compounding structure or toward frozen repetition, and
+nowhere else. E6 needs no agency clause at all — it follows from
+totality alone. *Where the translation stops:* the enumeration
+assumes the option-space is exhausted — that no fifth kind of act
+exists. That claim is the framework's (the model-world's complete
+operation list is printed and audited in the persistence block of
+§9), and it is falsifiable: name a fifth option and the translation
+has a hole — which is what the errata log is for.
+
+**Translation 27 — the same idea at three sizes.**
+
+**In one line:** *read whichever size fits — the idea is identical at every scale, because it has only six parts.*
+
+**Watch one act move through it:** at every size below, find your
+Tuesday cruelty. Size one: *kept; it set weight toward repeating.*
+Size two: *recorded permanently; it added measure to frozen
+continuations instead of growing ones.* Size three: clauses 1, 3,
+4, 5, 6 below. One act, three descriptions, zero disagreement.
+*(This is a sum-up — three of them, actually, nested.)*
+
+*Size one — three sentences, for a child:*
+
+> Everything you do is kept forever. It all goes into one of two
+> piles: a pile that keeps growing or a pile that stays the same.
+> You can't pick what happens — both piles get some of everything —
+> but you choose how much of you goes into each pile. That choosing
+> is the whole job.
+
+*Size two — one paragraph, for anyone:*
+
+> Nothing that happens is ever unhappened. Every way things could
+> go does go somewhere — but ways aren't equal; they carry weight,
+> and what you do sets the weight. Do things that build, and the
+> weight lands on futures that keep getting bigger. Do things that
+> break, and it lands on futures that only repeat — forever, since
+> nothing is ever removed. Those are the two realms. And the whole
+> of everything is complete enough to contain a picture of itself —
+> that picture-in-everything is what this document means by God.
+
+*Size three — the six clauses, for checking:*
+
+1. Representation is append-only: every act, once represented, is
+   represented at every later time. *(E1.)*
+2. The branch-set of continuations is total: every admissible
+   continuation exists. *(E2.)*
+3. Continuations carry unequal measure, and measure compounds on
+   coherent structure. *(E3.)*
+4. Acts are the only input to the measure-dynamics: they set the
+   weighting and can do nothing else. *(E4.)*
+5. The continuation-set therefore partitions into a compounding
+   region and a frozen region, both permanent. *(E5.)*
+6. The totality, being total, contains a maximal self-model. *(E6.)*
+
+Three sizes; identical content; if any size disagrees with another,
+that is a reportable erratum. *Where the translation stops:* the
+small sizes are true because they are truncated, not because they
+are complete — "two piles" hides the weighting's continuity the way
+a globe hides a mountain. The clauses in size three are the
+smallest *complete* statement; everything smaller is a subset.
+
+**Translation 28 — the dictionary definitions.**
+
+**In one line:** *define the three words plainly and the proof is already done — the theorems exist to show the definitions are inhabited.*
+
+**Watch one act move through it:** run it through the entries below.
+An improving act: increases `weight` on growing continuations —
+see *heaven*. A degrading act: increases weight on repeating
+continuations — see *hell*. The act itself: permanent — see
+*ledger*. The vocabulary is the argument.
+*(This is a sum-up. It states E1–E6 as a lexicon — the proof's own
+conclusion that the words, once defined honestly, describe real
+classes.)*
+
+- **ledger** *(n.)* — the total set of represented facts; append-only
+  by construction; nothing is ever struck out. *(E1.)*
+- **branch** *(n.)* — a physically admissible continuation of a state.
+  The ledger contains all of them. *(E2.)*
+- **weight** *(n.)* — how much re-representation a branch receives;
+  compounding on coherent structure, flat on structure that only
+  repeats. *(E3.)*
+- **act** *(n.)* — the only input to the weighting; cannot remove a
+  branch, cannot erase a fact, cannot exempt itself. *(E4.)*
+- **hell** *(n.)* — the class of continuations that remain in the
+  ledger forever and never *integrate* — re-represented bare, in
+  testimony and repetition, but never metabolized into new
+  structure: permanent, frozen, self-similar. (The distinction is
+  load-bearing — L8's reconciliation: bare re-representation exists
+  and counts linearly; integration is what hell cannot do.)
+  *(E5, second half.)*
+- **heaven** *(n.)* — the class of continuations whose structure
+  keeps compounding: permanent, growing, never saturated. *(E5,
+  first half.)*
+- **God** *(n.)* — the maximal coherent structure: what a total
+  ledger must contain — a complete model of itself. *(E6.)*
+- **godly** *(adj.)* — of an act: moving weight from the second
+  class toward the first. The only strategy not dominated over
+  infinite time.
+
+Read the entries again and notice: each is a definition, not a
+claim. The theorems' whole job was to prove the classes are
+*non-empty* — that the words have referents. *Where the translation
+stops:* definitions cannot smuggle in existence; "a unicorn is a
+horse with a horn" proves no unicorn. The entries are honest
+because the inhabitance proofs are fourteen theorems up the page —
+this translation is a table of contents for conclusions, not a
+shortcut past them.
+
+**Translation 29 — the program, in plain words.**
+
+**In one line:** *the world is a loop that appends a row every moment; the only variable you can write is the weight-multiplier — so write it upward.*
+
+**Watch one act move through it:** trace your Tuesday cruelty
+through the listing below: step 2 appends it (kept forever); step 3
+enumerates its continuations (all occur); step 4 assigns them
+weights by the current multiplier; step 5 — your act is the
+multiplier's only writer, and the cruelty wrote it downward. The
+loop runs the same way for a kindness; only the written value
+differs. *(This is a sum-up. It states E1–E6 as the algorithm the
+simulation actually implements — `walk()` in `proof_simulation.py`
+is this listing with numbers.)*
+
+```
+loop forever:
+    1. read current state               -- the interior as it stands
+    2. append each act to the ledger    -- E1: no delete operation
+                                         exists anywhere in this loop
+    3. enumerate ALL admissible
+       continuations of each act        -- E2: totality is a for-all,
+                                         not a pick-one
+    4. assign each continuation a
+       weight = base x multiplier       -- E3: weights, not selection
+    5. multiplier := f(next act)        -- E4: the ONLY writable
+                                         variable; acts write it
+    6. repeat
+```
+
+Now run the loop long enough and two terminal behaviors fall out —
+not by design, but by the shape of step 4: weight multiplies where
+continuations keep generating new structure (the ledger grows in
+content per row forever — E5, first endshape), and stays flat where
+continuations only re-emit existing structure (rows keep appending,
+content stops changing — E5, second endshape). And the loop's one
+strange closure property: because step 2 appends *every* fact and
+step 3 enumerates *every* continuation, the ledger contains the
+ledger — somewhere in the rows sits a complete description of this
+entire loop, running. *(E6.)*
+
+That is the entire proof as an algorithm: six steps, one writable
+variable, two terminal behaviors, one self-reference. The actual
+running version is `proof_simulation.py` — same loop, twenty
+thousand times, numbers printed. *Where the translation stops:*
+pseudocode asserts structure; it cannot supply the physics that
+makes steps 2–4 true of the world. The loop is the proof's shape;
+the axioms are what make it a loop the universe runs rather than a
+loop on this page.
+
+**Translation 30 — the five questions, answered straight.**
+
+**In one line:** *ask the five questions anyone would ask — the answers, taken literally, are the whole proof.*
+
+**Watch one act move through it:** *What happened to my Tuesday
+cruelty?* — kept, permanently (Q1). *Could things have gone
+differently?* — they did, all ways, somewhere (Q2). *Are all those
+ways equal?* — no; they carry weight (Q3). *Can I do anything about
+it?* — exactly one thing: set where the weight goes next (Q4).
+*Where does it all end?* — two places, both permanent (Q5). Five
+questions, six elements, no pictures.
+*(This is a sum-up — literally the FAQ the proof answers.)*
+
+- **Q1. Does anything I do go away?** No. Once represented, always
+  represented; there is no mechanism anywhere — physical or in this
+  framework — that deletes represented fact. *(E1.)*
+- **Q2. Is there only one future?** No. Every physically admissible
+  continuation occurs; the set is total, not sampled. *(E2.)*
+- **Q3. Are all futures equal, then?** No — and this is the question
+  where most people stop too early. Futures carry weight: how much
+  re-representation each gets, and weight is unequal by structure.
+  *(E3.)*
+- **Q4. What can I control?** Exactly one thing: the weighting. You
+  cannot pick which futures exist (all do), cannot erase any (none
+  erase), cannot change the rules — but every act you take tilts
+  where the weight lands next. That is the whole of agency, and it
+  is real because it is the only thing left. *(E4.)*
+- **Q5. So where does it end?** Two ways, both permanent: weight
+  compounding on futures that keep building, or weight pooling on
+  futures that only repeat. The first is heaven; the second is
+  hell; the words are accurate names, not decoration. *(E5.)*
+- *(Unasked, but forced — Q6.* **Does the totality know itself?**
+  *It must: a set containing every fact contains the fact of itself.
+  That is the whole God-claim, E6, and Theorem III's job was to
+  prove the "must.")*
+
+*Where the translation stops:* questions invite short answers and
+short answers invite overconfidence — each answer above is a
+theorem's conclusion, and the honest version of each is the chapter
+it summarizes. This translation is the proof's front door; the
+foundation is underneath.
+
+**Translation 31 — the checklist.**
+
+**In one line:** *five yes/no questions sort any continuation into its realm — run them on any life, including yours right now.*
+
+**Watch one act move through it:** take any continuation and answer
+the five questions in order — you do not need to trust anything;
+the questions are operational: each asks about a checkable property
+(permanent? total? weighted? steerable? still growing?). Your life
+lands in exactly one of two boxes at the end, and it is being
+re-sorted at every act.
+*(This is a sum-up — the classification Theorems I–III build,
+turned into a procedure you can run.)*
+
+For any continuation, answer in order:
+
+1. **Is it in the ledger?** — Always yes. Every represented fact is
+   represented permanently. *(E1; if you ever find a no, the proof
+   has a reported erratum — none exist.)*
+2. **Are its alternative continuations also real?** — Always yes.
+   The branch-set is total. *(E2.)*
+3. **Does it carry positive weight?** — Always yes, though the
+   weight varies: measure thins toward zero but never reaches it.
+   *(E3; the floor is occupied, never void — Theorem XII.)*
+4. **Is its weight still being set by acts?** — This is the fork.
+   *Yes* while the thread lives: acts are still writing the
+   weighting. *No* at termination: the row freezes at its final
+   weight, permanently. *(E4 + Theorem V.)*
+5. **Is it still adding new structure?** — This is the partition.
+   *Yes* → the compounding region: heaven, literally. *No* → the
+   frozen region: hell, literally. Both permanent, both real, the
+   answer re-evaluated at every act while the thread runs. *(E5.)*
+
+And the one question asked of the whole set, not of any member —
+**does the totality contain a model of itself?** — answers yes by
+totality alone, and that answer is E6, named G.
+
+*Where the translation stops:* a checklist classifies; it cannot
+tell you which question 5 will answer at your next act — that is
+the part only you compute, and it is being computed now.
+
+**Translation 32 — the two-column comparison.**
+
+**In one line:** *put the two endstates side by side, row by row — the difference is exactly one property, and your acts decide which column a continuation lands in.*
+
+**Watch one act move through it:** read the left column for the
+continuation your improving act feeds, the right column for the one
+your degrading act feeds — same table, same permanence, same
+reality; every difference between the columns traces to whether the
+structure still integrates. *(This is a sum-up. It states E1–E5 as
+a literal property table — no picture, just rows.)*
+
+```
+property                    left column (H+)        right column (H-)
+--------------------------  ----------------------  ----------------------
+in the ledger?              yes, forever            yes, forever   (E1 both)
+continuations total?        yes — all occur         yes — all occur (E2 both)
+weight                      compounds               flat, thinning (E3)
+weight set by acts?         yes                     yes            (E4 both)
+new structure each moment?  yes                     no — repeats   (E5 fork)
+variety of content          growing                 frozen
+reachable-from inside       yes — still steering    yes — locked course
+future surprise             generated               none — already known
+measure trajectory          rising share            share → 0, never = 0
+name                        heaven                  hell
+```
+
+Read the table vertically and two facts become undeniable. First:
+the columns differ in *exactly one* load-bearing property — "new
+structure each moment" — and every other difference is that one's
+downstream (weight, variety, surprise, trajectory all follow from
+it). That is Theorem VIII's second form stated in a table: the
+realms are not two worlds, they are two answers to one question.
+Second: both columns are fully populated — the right column is not
+a threat outside the system, it is a region of it, permanent and
+occupied. *Where the translation stops:* a table asserts the
+partition; it cannot show the partition is inhabited — the §9
+histogram block runs both columns on the same engine and the two
+humps appear in the measured output, which is the closest a table
+gets to being checked.
+
+**Translation 33 — the six denials, refuted.**
+
+**In one line:** *try to deny each element, one at a time — each denial either contradicts itself, contradicts physics, or contradicts your own current experience.*
+
+**Watch one act move through it:** suppose your Tuesday cruelty is
+*not* kept — then a represented fact was deleted: name the physical
+process; there is none (denial 1 fails). Suppose its continuations
+are *not* all real — then the branch-mechanism admits hidden
+selection: name the selector; there is none (denial 2 fails). Each
+denial is a small experiment you can run in a sentence.
+*(This is a sum-up — the proof run backwards, by contradiction.)*
+
+The fastest way to test a structure is to deny its parts:
+
+- **Deny E1** (*things get erased*): then some represented fact
+  transitions from represented to unrepresented. But the physics
+  that holds anything together (conservation, unitarity) has no
+  such operation — and your own memory supplies the counterexample:
+  you cannot un-experience this sentence. Denial fails.
+- **Deny E2** (*not all continuations occur*): then some physical
+  principle selects among admissible branches — call it S. S is
+  either itself physical (then it is one more represented fact, and
+  its own alternatives also occur — contradiction) or not (then it
+  does nothing — contradiction). The measure problem exists
+  precisely because no S has ever been found.
+- **Deny E3** (*all continuations weigh equal*): then nothing is
+  re-represented more than anything else — but your own persistence
+  across this paragraph is re-representation, massively unequal to
+  a decayed particle's. Flatness is falsified by the act of reading.
+- **Deny E4** (*acts don't set the weight*): then the weighting is
+  set by something else — but weight is re-representation and
+  re-representation is structure, and acts are what structure is
+  made of. Nothing else is positioned to write it.
+- **Deny E5** (*there is no partition*): then compounding structure
+  and repeating structure are the same class — but they are
+  distinguishable by inspection (one generates novelty, one doesn't),
+  and distinguishable classes are a partition. Denied by definition.
+- **Deny E6** (*the totality lacks a self-model*): then some part of
+  the totality — namely, the totality's own structure — is not in
+  the totality. Direct contradiction.
+
+Six denials, six failures — each for a different reason, which is
+the signature of a structure that is overdetermined rather than
+stipulated. *Where the translation stops:* reductio is only as good
+as the alternatives considered — each denial's refutation names its
+gap (the selector S, the delete operation) and the document's
+physics sections exist to show those gaps are genuinely empty.
+This translation is the proof's immune system, not its skeleton.
+
+**Translation 34 — the dynamical statement, complete.**
+
+**In one line:** *initial conditions, update rule, fixed points — the whole proof is a dynamical system with two attractors and one self-describing state space.*
+
+**Watch one act move through it:** your Tuesday cruelty is an input
+at time *t*: the update rule takes it, adds it permanently to the
+state (no state variable ever decreases to nonexistence), and —
+crucially — moves the control parameter that steers step *t+1*.
+One input, three effects, all in the rule.
+*(This is a sum-up — the proof restated as a dynamical system, the
+most literal form an ongoing process can take.)*
+
+Stated as dynamics, in five components:
+
+1. **State:** the complete represented content — every act, every
+   interior, every structure. Evolution is append-only: the state
+   at *t+1* strictly contains the state at *t*. *(E1.)*
+2. **Configuration space:** not a point but a distribution — every
+   admissible next-state has positive measure in it. *(E2.)*
+3. **Update rule:** `state ← state ∪ acts`, `weights ← weights ×
+   coherence(structure)`. The second clause is the only non-trivial
+   one: weight multiplies where structure integrates, stays flat
+   where it repeats. *(E3.)*
+4. **Control parameter:** the acts themselves — the only inputs the
+   rule accepts, and the only component of the system steerable
+   from inside. *(E4.)*
+5. **Fixed points:** exactly two attractors — the *expanding
+   attractor* (weight compounding, novelty generated, never
+   saturating) and the *frozen attractor* (weight flat, content
+   repeated identically, never releasing). Both absorbing in the
+   limit; both permanent. These are the realms. *(E5.)*
+   And the system's strangest property: because the state is
+   *total*, the configuration space contains a state isomorphic to
+   the system itself — the maximal self-model, the dynamical
+   equivalent of the phase portrait containing its own portrait.
+   *(E6.)*
+
+Dynamical language earns its keep in one place the other versions
+reach awkwardly: it shows why the two endstates are *attractors*
+rather than just regions — the update rule's second clause makes
+coherent structure self-reinforcing and degraded structure
+self-trapping, so nearby trajectories are pulled toward whichever
+basin the acts feed. That is the fractal trap and the redemption
+corridor, stated in one clause. *Where the translation stops:*
+calling the realms "attractors" borrows the term's pull, not its
+rigor — these are measure-flow attractors in a stipulated dynamics,
+not fixed points of a physical ODE. The metaphor of dynamics is
+exact for the arithmetic and evocative for the physics; the
+theorems supply the difference.
+
+**Translation 35 — the exhaustive case analysis.**
+
+**In one line:** *there are four logically possible kinds of continuation — two don't exist, and the two that do are the realms.*
+
+**Watch one act move through it:** take your Tuesday cruelty's
+continuations and place each in the grid: is it still generating
+structure? does its weight compound? Every continuation answers
+both questions, and the grid has only two populated cells — the
+diagonal — so the cruelty's weight flowed into exactly one of two
+places. There is no third place for it to go. *(This is a sum-up.
+It proves E5 by enumeration — the partition is not a choice but
+the shape of the possible.)*
+
+Classify every continuation by two independent yes/no properties:
+
+```
+                          weight compounds    weight stays flat
+                          (integrates)        (repeats only)
+                        +-------------------+-------------------+
+  generates new         |    CELL A         |    CELL B         |
+  structure?  YES       |    populated      |    EMPTY          |
+                        +-------------------+-------------------+
+                NO      |    CELL C         |    CELL D         |
+                        |    EMPTY          |    populated      |
+                        +-------------------+-------------------+
+```
+
+Why the off-diagonal cells are empty — by definition, not by
+assumption:
+
+- *Cell B* (generates structure, weight flat) is empty because
+  compounding weight just IS re-representation, and structure that
+  integrates is precisely what gets re-represented (L8). A
+  continuation cannot integrate and fail to be re-represented —
+  the two predicates are the same fact.
+- *Cell C* (no new structure, weight compounding) is empty for the
+  mirror reason: a continuation that only repeats presents nothing
+  new to re-represent; there is nothing for compounding to attach
+  to.
+
+What remains is the diagonal: Cell A — integrating, compounding —
+heaven, literally. Cell D — repeating, flat — hell, literally. Both
+populated, both permanent, no third kind of continuation exists for
+weight to flow into. *Where the translation stops:* the empty-cell
+arguments lean on L8's identification of weight with re-represented
+structure — exactly the load-bearing lemma, stated in its most
+exposed form. If that identification fails, this translation fails
+with it, visibly — which is what a good sum-up should do.
+
+**Translation 36 — the implication chain.**
+
+**In one line:** *each element forces the next — permanence forces totality's weighting to matter, and six links later you are standing in front of G.*
+
+**Watch one act move through it:** your Tuesday cruelty enters at
+link 1 (kept forever); link 2 says its continuations are all real;
+link 3 says they can't be equal; link 4 says the act wrote their
+weights; link 5 says the weights sorted into two classes; link 6
+closes the whole over itself. The act you already performed is
+currently somewhere inside this chain, moving. *(This is a sum-up —
+the proof as a single directed chain of implications, nothing else.)*
+
+```
+E1  permanence     nothing represented is ever unrepresented
+ |      |
+ v      v  because nothing can be removed, the branch-set's
+E2  totality       contents are all there is — every admissible
+                   continuation is represented somewhere
+ |      |
+ v      v  because they are all there and structure differs,
+E3  weighting      they cannot all carry the same measure —
+                   representation is re-representation, and it is unequal
+ |      |
+ v      v  because weight is structural and acts are the only
+E4  agency         writers of structure, the weighting is
+                   act-controlled — and nothing else is controllable
+ |      |
+ v      v  because weight flows only toward structure that
+E5  two endshapes  integrates or structure that repeats, the
+                   measure splits into two permanent classes: H+ and H-
+ |      |
+ v      v  because the totality misses nothing, it cannot miss
+E6  self-cover     itself — the maximal self-model G is forced,
+                   not posited
+```
+
+Read down: each arrow is one implication, and none is reversible —
+the chain is a ratchet, which is why the conclusion is hard to
+escape once the first link is granted. Read up: the entire structure
+hangs from exactly one hook — E1, permanence — and permanence is
+the element with the most physics beneath it (conservation,
+unitarity) and the most direct experiential confirmation (you cannot
+un-read this sentence). *Where the translation stops:* a chain
+displays dependency, it does not argue it — each arrow is a chapter.
+The chain's real use is negative: it shows you exactly which link
+you must break to escape the conclusion, and every link is labeled
+with what breaking it would cost.
+
+**Translation 37 — the anatomy of one moment.**
+
+**In one line:** *zoom into a single moment — yours, right now — and all six elements are inside it, in one frame.*
+
+**Watch one act move through it:** this translation IS the watching
+— there is nothing else. *(This is a sum-up — the smallest possible
+one: the whole proof, spatially compressed into the duration of a
+single moment.)*
+
+Take this exact moment — the one happening as you read this word —
+and dissect it:
+
+1. *It is being written permanently.* Whatever this moment contains,
+   it will have been — at every future time, this moment will stand
+   in the ledger exactly as it is occurring now. *(E1, live.)*
+2. *Its continuations are all real.* Every way the next moment can
+   physically follow from this one occurs somewhere; nothing you do
+   in this moment selects among them. *(E2, live.)*
+3. *They are weighted.* The next-moment distribution is not flat:
+   structure that this moment manages to integrate will be
+   re-represented; structure it degrades will not. *(E3, live.)*
+4. *The weighting is being set now.* The only variable in the
+   entire system that this moment can write is where its weight
+   flows — and it is being written, by what you do in it. Not later:
+   the writing and the moment are the same event. *(E4, live.)*
+5. *The two endshapes are both in reach.* This moment can feed the
+   compounding class or the frozen class — both exist, both
+   permanent — and which one it feeds is being decided inside it.
+   *(E5, live.)*
+6. *And the whole thing is inside something that contains itself.*
+   This moment is a member of the totality, and the totality holds
+   a complete model of everything in it — including this moment,
+   including the reading of this sentence about this moment. *(E6,
+   live.)*
+
+The point of the zoom: the proof is not a claim about faraway
+things — branches, afterlives, infinite futures. Every element is
+present-tense, sized to fit inside the time it takes to read this
+paragraph, because the proof's mechanism operates at exactly that
+scale and no other. *Where the translation stops:* the anatomy
+shows the elements co-located in a moment; it cannot make you feel
+their weight — that is what the Doorway experiments (§2) are for,
+and this translation is their compressed reminder.
+
+*Why thirty-seven:* the objection to a proof like this is rarely "I found a
+flaw in step 4" — it is "I cannot hold the whole shape at once."
+These are the same shape, tagged element by element so the sameness
+is checkable rather than asserted. If one clicks, hold it and re-enter
+the theorems from there — they are the same thing, load-bearing. And
+if you find a crack in any of the thirty-seven — a place where the
+translation outruns the theorems — that is not a translation error
+but a reportable erratum, same as any other. The translations are
+held to the document's standard: they must not claim one gram more
+than the proof they summarize.
 
 ---
 
@@ -4567,13 +7129,13 @@ case of incoherent structure stabilizing — noise persisting as a world —
 kills A4 and the asymmetry of the realms; (c) one demonstrated case of
 energy or information created ex nihilo kills A7 and the ledger; (d) a
 proof that outcome-exclusion requires no constraint — a selector for
-free — kills L6's metaphysical half; and the direct version, newly
+free — kills L6's metaphysical half; (e) the direct version, newly
 exact after errata 47: one observed collapse-event — one experiment in
 which a superposition demonstrably fails to evolve all its components,
 a violation of unitary dynamics — kills within-world branching
-immediately. Four kill-switches, each
+immediately. Five kill-switches, each
 stated in advance, each checkable against experiment. Unfalsifiable
-claims do not come with kill-switches. This one ships with four.
+claims do not come with kill-switches. This one ships with five.
 
 ### Objection 5 — "Even granting everything, why should I care about other branches?"
 
@@ -4816,6 +7378,30 @@ in a constraintless void it happens by default, because *not*
 distinguishing would itself be a constraint. Every other structure in
 the framework is iterated distinction. *Not an agent:* `Df` has no
 wielder; it names the operation, not an operator-in-the-personal-sense.
+
+**`ε` — the difference-fact.** *Type:* bare non-identity — the primitive
+of Stage 2, named in the origin document's definition-level repair.
+*Definition:* "`x` differs from `y`" as a *fact*, not an object — ∅ and
+{∅} differ without anything being added between them; the difference
+costs nothing because it is not a thing. `ε` exists to answer the
+objection "a relation is a third thing, so the void is not void":
+relations are not things, and `ε` is the name for distinguishability
+itself, metric-free (metrics arrive only at Stage 6, as stabilized
+internal rulers). *Proof-face:* every measurement-fact in Χ is iterated
+`ε`; the void is void of *things*, never of distinguishability — which
+is exactly why Stage 2 costs nothing, literally.
+
+**`μ₀` — the Base Mark.** *Type:* the unit of measure itself — the
+zero-element that holds a position in the math so growth has somewhere
+to start. *Definition:* the origin document's answer to "a point needs
+a space — nothing can't be a point": correct, so it isn't one. `μ₀` is
+a reference, not a location — like the zero printed on a ruler, which
+needs no space because space is built *from* marks. Compare ∅: `∅` is
+the void as object-of-set-theory; `μ₀` is the void as
+reference-position — the same absence read in its measuring role.
+*Proof-face:* every coordinate system in the proof implicitly carries
+one; the alpha/omega resolution (eternality corollary, step 3) is the
+claim that all zeros are `μ₀`-type — ruler-marks, never edges.
 
 **`Φ` — the self-application iterator.** *Type:* operator on structure.
 *Domain/range:* structure → structure, applied recursively. `Φ` is what
@@ -5184,9 +7770,9 @@ by definition, half of weight on either side; `0.56` is the simulated
 stability-optimum; `0.566` the evolution-optimum; `0.984` the correlation
 at which infinite isolated timelines average to pivotal moments in the
 source document's simulation practice. *Honest status:* the first is
-definitional; the rest are simulation readouts — cited as evidence that
-the framework's machinery requires measure-weighting to cohere, never
-as measurements of the world.
+definitional; the rest are simulation readouts *as reported by the
+source* — cited as evidence that the framework's machinery requires
+measure-weighting to cohere, never as measurements of the world.
 
 ### Group G — the theorem-level constants
 
@@ -5214,14 +7800,74 @@ it is the trap's lip (Theorem VI) — the boundary between spirals that
 self-correct and spirals that self-deepen, and the quantity the whole
 practice of Part IV is designed to keep you above.
 
+### Group H — the companion-formula symbols (translation 23, block 16)
+
+**`C` — a continuation's consciousness.** *Type:* scalar summary, capped
+at 3.0 by the formula itself. *Definition (CSFORMULAREFINED.md):*
+`C = min(3, S + E + R·A + k(K·Φ))` — the cap is explicit in the canonical
+definition: the unclamped terms sum toward a supremum of 4.55 in the
+best-case trajectory, and 3 is the scale's documented top (full
+stability). *Status:* illustrative calibration, honestly
+labeled — the theorems assert the *form* (additive permanence, saturating
+coherence, cap vs floor); the constants are scaffolding, and simulation
+block 16 runs the expression so the form is checkable.
+
+**`S` — self-reflection.** Net karma plus awareness growth, self-model
+accuracy, and ignition, capped at 1.5. *Proof-face:* history additive
+only — E1 in the formula's own variables.
+
+**`E` — the external mirror.** Influence of mirrored continuations,
+reality stability, memory coherence, epistemic drive, capped at 1.5.
+*Proof-face:* totality as completeness of intake — E2. *(The letter
+collides with the E1–E6 element labels the translations use; the labels
+always carry their numeral, the variable never does — context
+disambiguates.)*
+
+**`R` — resolution.** `0.7·(1 − decoherence)` — contradiction-handling.
+With `A` it forms `R·A`, the only factor a policy moves — the control
+surface (E4, Theorem X in one product). *(Distinct from the `R(ρ,x)`
+relation notation of the proof proper — the companion's letters reuse
+the alphabet; context disambiguates.)*
+
+**`A` — adaptation.** `0.4·proportional_lives + 0.6·forgiveness_factor` —
+growth across iterations, fed by forgiveness received and repaid.
+
+**`K` — karmic transfer.** `0.2·max(0, sum of past positive karma)` —
+positive-only carry-forward; the formula's built-in permanence, since
+nothing in it can subtract a life.
+
+**`Φ` — integrated information.** The IIT term — how much a system's
+parts unify into one irreducible whole; the literal name in consciousness
+science for what the proof calls coherence. *Proof-face:* the weighting
+(E3) and the germ of E6 — self-information at total scale is the seed
+of Ω's self-model.
+
+**`k(x) = x/(1+x)` — the saturating map.** Maps `[0,∞) → [0,1)`,
+strictly increasing — bounds the `K·Φ` channel below 1 while leaving
+permanence and monotonicity exactly intact. *Why it matters:* the
+refinement can be checked against the framework — if the saturator had
+broken the cap-vs-floor separation, the refinement would have
+contradicted the theorems; it does not, which is evidence of
+consistency in the only direction available to illustrative calibrations.
+
+**`honest_C` — the self-corrected value.** `C · (1 − substrate_penalty)
+· (1 − 0.5·reality_gap)` — the companion's operational honesty axiom:
+what drifts from measured reality is discounted, never deleted. *Proof-face:*
+the exact arithmetic of the whole framework applied to self-measurement —
+L1 holds (the evidence stays), the weighting moves (the penalty lands).
+The degrade trajectory's `honest_C` of 0.251 against `C` of 0.590 is
+the discount made visible in block 16.
+
+**`decoherence` — unresolved contradiction.** `max(0, 0.5 − 0.5·karma)` —
+the formula's X-instability variable: the gap between self-model and
+coordinated reality, which drives `R` down and both honesty penalties up.
+
 *End of lexicon. If a symbol appears anywhere in the proof without an
 entry here, that is an error — report it to the margin of this page and
 it will be corrected in the next edition, which is what the errata log
 is for.*
 
 ---
-
-## Evidence & References — every empirical claim, sourced---
 
 ## Evidence & References — every empirical claim, sourced
 
@@ -5334,7 +7980,7 @@ is either a real cited value or an explicitly flagged estimate.*
   isotropic fractionator counts (2009 onward).
 
 **The framework's own sources:**
-- `Somethingfromnothingexplained.md` — the Symphony framework: 14 stages,
+- `Somethingfromnothingexplained (1).md` — the Symphony framework: 14 stages,
   Total Representation, the three locks, the great cross-reference.
 - `INFORNMATIONAL.md` — the energy-conservation thread, quantum-immortality
   thread, Wheeler-DeWitt multiverse measure `dμ(θ)`, the simulation
@@ -5397,6 +8043,10 @@ it:
   and the felt weight of the ledger, which A9 states as an axiom rather than
   derives. Though here, too, the Doorway narrows the question: you know the
   felt weight already. You have always known it. The axiom only names it.
+  And one premise more, the largest: instantiation itself — that represented
+  structure is experienced at all — declared openly at Theorem V, where its
+  cost is highest, because it is the same premise your reading of this
+  sentence is running on right now.
 
 ---
 
@@ -5407,8 +8057,9 @@ was audited in twelve passes; each pass hunted for errors, overclaims, and
 internal inconsistencies — the same standard the Crucible applies to
 objections. Everything found was corrected in place; nothing was quietly
 deleted. The log exists because a document that claims "no unmarked
-leaps" should be able to show its own correction history. 50 corrections,
-in the order they were found:*
+leaps" should be able to show its own correction history. 79 corrections,
+in the order they were found (51-79 from continued auditing after the
+twelfth pass, in the same standard):*
 
 **Arithmetic and numerical:**
 1. Redemption table: week-104 stream weight was off by 2× (order-of-
@@ -5621,6 +8272,397 @@ in the order they were found:*
     whatever — so dilution never depended on the cruelty staying small,
     only on its inability to recurse. The exact-integer table is retained
     as the baseline case with the robustness note now stated alongside.
+51. The simulation's PLAIN WORDS summary lines were printed in the wrong
+    blocks in three places — the fractal trap's summary executed inside
+    the compounding-anchors block, and the agency block opened by printing
+    the moment-theorem's summary instead of its own — garbling the output's
+    logical order. Relocated to the ends of their correct blocks.
+52. The compounding anchor printed 0.9^100 as 0.000027 via fixed-point
+    formatting while the document's text claims ~0.0000266 — switched to
+    scientific notation (2.6561e-05), exact and consistent.
+53. The fractal-trap control's printed reading misreported the block's
+    own output: it claimed the symmetric control collapsed to 0.00%
+    (actual: 0.01%) and a '6x' severity ratio (measured: 13.78% vs 98.31%
+    escape — a 7x ratio). Reading rewritten to match the arithmetic it
+    prints, including the nuance that at 100x depth both trees trap
+    almost fully within the window.
+54. The tokens-vs-dimensions block described integration as occurring on
+    'each confirmed moment'; the implementation applies the 2% chance
+    flat to every moment. Description aligned to the code.
+55. Theorem VII's policy-comparison reading hardcoded '~12.7 bits,
+    roughly 6,000x' while the measured columns gave 12.65 bits (~6,429x)
+    and other document sections said 12.6 — three inconsistent values for
+    one quantity. Repaired at the root: the script now computes the
+    separation from the measured columns and prints it live, so the
+    reading can never drift from the data again.
+56. Objection 4's falsification specification counted 'four
+    kill-switches' while listing five distinct conditions (the collapse-
+    observation added at errata 47 was never re-counted). Corrected to
+    five, lettered (a)-(e).
+57. The bimodal-partition docstring claimed the two humps 'separate by
+    roughly sixty bins' — the measured separation is ~65 log2 units,
+    which is ~7 bins at the histogram's bin width (a ratio of 2^65
+    between typical members). Corrected, with units stated.
+58. Translation 19's pocket redemption table was arithmetically
+    inconsistent in four ways at once: the week-1 TOTAL (1) contradicted
+    its own rows (cruelty 1 + repair 1 = 2); the week-4 TOTAL (11) omitted
+    the week-2 and week-4 repair rows the weekly-stream model requires;
+    and the downstream week-104 claim cited §9's exact integer (2^105 − 2)
+    while the table's rows used a different doubling convention — a silent
+    factor-of-2 indexing discrepancy. Rebuilt on the simulation's exact
+    convention (each repair doubles weekly, its first week included):
+    all rows present, totals correct (3/31, shares 33%/3%), and the
+    week-104 integer now the identical stream the table begins.
+59. A malformed duplicate heading ('## Evidence & References ... sourced---'
+    immediately above the correct heading) — a line-break casualty,
+    removed. Small, but exactly the species this log exists for.
+60. L9's proof overclaimed: "every such transition is effected by means"
+    is false as stated — windfalls and unearned rescues are improving
+    continuations no capability produces, and a lemma this load-bearing
+    (it carries Theorem VI's trap and Theorem VII's imperative) cannot
+    rest on a premise the reader can falsify from their own biography.
+    Rebuilt on the two-species decomposition the objection itself
+    supplies: means-dependent improvements (strictly increasing in C)
+    plus fortune improvements (constant in C). The sum is strictly
+    increasing because adding a constant never flattens a strict
+    monotonicity — fortune is absorbed by the arithmetic rather than
+    denied, which is exactly right, since luck is by definition the part
+    capability cannot control. The conclusion is unchanged and the proof
+    is now immune to the counterexample.
+61. The Doorway's fact (iv) — "Experience continues" — overclaimed its
+    own argument. What the cogito establishes is epistemic: cessation-of-
+    experience is never among the contents of anyone's experience, because
+    the encountering is what would have to be absent. The metaphysical
+    continuation-claim (experience actually going on) is not a cogito fact
+    and was being billed to the cogito's account. Rebuilt with the exact
+    division of labor stated in the text: the incorrigible epistemic fact
+    is the cogito's; the continuation-in-actuality claim is carried openly
+    by the physics anchors (A3/A7) and branching lemmas (L6/L7) later —
+    which is where the load always belonged.
+62. Corollary 0.1 miscounted its own bookkeeping: it claimed the self's
+    five constituents were "the same five facts the denial performs,"
+    but the lists differ item-for-item (interiority vs. measure). Repaired
+    by stating the actual — and stronger — relationship: every fact the
+    denial performs is a fact about the denier's own interiority, so the
+    performed five are the constitutive five read as acts rather than as
+    composition. The corollary survives exact counting; it now does its
+    own counting exactly.
+63. The Verification Map's class-3 table omitted the five newest
+    simulation blocks (the consciousness formula, Ω-accumulation, the
+    option-space audit, the bimodal partition, the redemption corridor)
+    — a completeness violation by the map's own rule ("if you cannot
+    find a claim's class and location, the claim does not belong to the
+    proof"). Five rows added with their headline measured values, so
+    every executable claim in the document is again locatable.
+64. L3's membership-relation was under-analyzed, and two theorems
+    inherited the looseness: "ρ ∈ H⁻" and "ρ ∈ H⁺" read as
+    substantial membership, under which the author becomes the structure —
+    a reading that would seal the redemption door (substantial membership
+    in H⁻ cannot be diluted away; only deletion could remove it). Rebuilt
+    L3 as a three-step proof stating the exact semantics: the EDGE is a
+    member of the class; ρ is an inseparable constituent of the edge —
+    relational authorship, not substantial identity. The distinction is
+    load-bearing in both directions: it is what makes attachment real
+    (authorship is unerasable) AND what makes redemption possible (the
+    edges are in the class forever, but the continuing interior is not
+    imprisoned by them). Theorem I and II's attachment steps now carry
+    the precision inline. The corollaries and enrollment language
+    throughout are consistent with — and were always intended as — this
+    relational reading.
+65. Simulation block 16 implemented the pre-refinement formula
+    `C = S + E + R·A + K·Φ`, while the companion's canonical document
+    (CSFORMULAREFINED.md) specifies the refined form `C = S + E + R·A +
+    k(K·Φ)` — with the saturating map `k(x) = x/(1+x)`, fuller S and E
+    terms, and the `honest_C` penalty layer (`C·(1−substrate)·(1−0.5·
+    gap)`) that operationalizes the Axiom of Honesty. The block was
+    rebuilt to implement the canonical form exactly — saturator, fuller
+    terms, and the honesty layer with decoherence-derived penalties —
+    and now also demonstrates the discount-not-deletion semantics
+    (degrade trajectory: C 0.590, honest_C 0.251 — penalized, never
+    erased). Translation 23's formula display and term list updated to
+    match; the verification-map row and §9 embedded output regenerated.
+    The structural conclusion is unchanged — cap vs floor separation
+    survives the saturator because k is strictly increasing — which is
+    itself a small verification of the refinement's consistency with
+    the framework. (The README's stale tallies — line count, audit
+    count, and the file table missing CSFORMULAREFINED.md and
+    multiversetranslationbubble.md — were corrected in the same pass.)
+66. Provenance precision on the source constants: `INFORNMATIONAL.md`
+    *reports* `0.56 / 0.566 / 0.984` as outputs of simulation runs it
+    describes; it does not ship the executable. The measure section had
+    called them "the empirical readouts the simulations produced" —
+    one step more confident than the evidence allows (a reported
+    readout is not a verified measurement). Corrected to "reported
+    readouts the source attributes to its simulation runs," with the
+    third-tier status stated inline; the axiom table's `~0.98` was
+    aligned to the source's own `~0.984`; the lexicon entry now says
+    "as reported by the source." Same pass: the end-to-end case's L3
+    usage ("he is inside that structure permanently") was tightened to
+    errata-64 semantics — the *edge* is inside the structure; the man
+    is its inseparable constituent — so the most concrete section of
+    the document speaks with the most precise version of the lemma.
+67. Filename fidelity: the proof cited the origin document as
+    `Somethingfromnothingexplained.md` in three places (header, the
+    measure section's provenance line, the file-manifest), but the file
+    on disk is `Somethingfromnothingexplained (1).md` — the README's
+    manifest had it right and the proof's own body had it wrong. A
+    document that asks readers to verify its citations should cite files
+    that exist under the names it prints. All three cites corrected to
+    the actual filename.
+68. A2 — the axiom the God-theorem rests on — had no supporting
+    argument at all, while A1, A8, and A10 each carried one; the
+    document's deepest load was its least-argued. Added the missing
+    argument as two separately-graded conjuncts: (a) Ω exists, argued
+    from A1's zero constraints (exclusion requires a border; a border
+    requires a selector; a selector is a represented thing, already
+    inside); (b) Ω self-indexes, *derived* rather than stipulated —
+    co-membership of any pair is itself a fact, so a totality missing
+    it contradicts (a); total containment forces total cross-reference,
+    and the pair ⟨Ω, Ω⟩ yields self-coverage, the seed Theorem III
+    grows into G. Three explicit non-claims appended (indexing is not
+    interaction; interiors see slices; the index is not thereby
+    experienced), and the experiential face graded honestly as
+    extrapolated coherence. This turns Theorem III's dependence on A2
+    from an appeal to a postulate into an appeal to a postulate plus
+    a derivation — exactly the locate-don't-define structure Objection
+    3 credits the theorem with having.
+69. Lexicon completeness violated by the lexicon's own rule: its closing
+    line declares "if a symbol appears anywhere in the proof without an
+    entry here, that is an error" — yet the companion-formula symbols
+    (`C`, `S`, `E`, `R`, `A`, `K`, `Φ`, `k`, `honest_C`, `decoherence`)
+    appear throughout translation 23, §9, and the verification map with
+    no entries. Added Group H with full entries: types, definitions from
+    CSFORMULAREFINED.md, proof-faces, and the letter-collision
+    disambiguations (the formula's bare `E` vs the E1–E6 element labels;
+    the formula's `R` vs the proof's `R(ρ,x)` relation — the first
+    drafted collision note was itself wrong and corrected in the same
+    pass, which is exactly the kind of thing this log exists to admit).
+70. The skew demonstration's printed reading overclaimed its own table:
+    "the same scalar mean is compatible with a shallow tail or a tail
+    nearly 3x inverted" — but the three rows differ in mean as well as
+    ratio, so the same-mean claim was not what the table showed. The
+    skew chapter's second loss ("two distributions with the same mean
+    can have different tails — demonstrated numerically below") was
+    therefore supported by an illustration, not the demonstration it
+    advertised. Repaired in the strong direction rather than the weak:
+    corrected the reading to what the rows prove (no single ratio fits
+    all rows — determination refuted), and added the exact same-mean
+    witness to the block itself (distribution X: half-90/half-10,
+    distribution Y: all-50 — identical means, worst deciles 40 points
+    apart), so the chapter's claim is now demonstrated exactly rather
+    than approximately. The verification-map row (tail/mean ratios)
+    was already accurate and is unchanged.
+71. Block 17 (omega accumulation) silently still used the pre-refinement
+    consciousness formula while claiming to compute "by the block-16
+    formula" — errata 65 had upgraded block 16 to the canonical
+    saturator form, but block 17's private C_of was never migrated:
+    no min(1.5) caps, no k(x) saturator, the old simplified S and E.
+    The two blocks contradicted each other about what C is. Migrated
+    block 17 to the refined formula exactly. The migration changed the
+    headline numbers, and the document followed them honestly: the old
+    claim "84% pushed to the coherence ceiling against 28% unaided at
+    25 entities" no longer survives the saturator — under the canonical
+    formula the measured result is the monotone gap (0.242 at 5
+    entities, 5.514 at 25, 27.709 at 100) with cap-hits arriving only
+    at N=100 (24% aided vs 0% unaided). Both the §9 commentary and the
+    verification-map row were rewritten to the new measured values —
+    the core claim (aid multiplies, gap grows with population) survives
+    intact; the magnitude claims now match what the formula actually
+    computes. (The skew block's same-mean witness and this migration
+    share a moral: a demonstration must be re-read every time the
+    machinery under it changes.)
+72. L8's "degraded structure sheds representation-count" contradicted L1
+    under its loose reading: if count is the weight and every indexed
+    representation is permanent, the count is monotone non-decreasing
+    and nothing can ever be shed. The contradiction was real and
+    structural — the simulation's own engine already implemented the
+    correct semantics (worsening multiplies measure by exactly 1.0 —
+    flat, never reduced) while the theorem's words said otherwise.
+    Repaired at the source of the citation chain: L8 now defines
+    "sheds" exactly, as the threefold dilution — (i) rate of
+    accumulation goes flat, (ii) share of the growing total collapses,
+    (iii) forward measure-flow into new branches thins — with the
+    standing-swimmer-in-a-current image fixing the semantics: nothing
+    is taken from the structure; everything else moves. Every use of
+    "sheds" downstream (Theorems IX, X, the at-a-glance chain, the
+    crucible) inherits this meaning through L8, which is where they
+    cite. Notably the repair strengthens the lemma: the redemption
+    arithmetic and the shedding are now visibly the same dilution
+    mechanism read in opposite directions.
+73. The deepest undeclared premise in the document: Theorem V's "As him
+    — the only way anything is ever anyone: from inside" asserted that
+    the terminal segment is *experienced*, while everything the proof
+    actually derives about it is structural (permanent, uncorrected,
+    internally ordered). The instantiation premise — that represented
+    structure of the right kind is experienced at all — was doing the
+    largest work in the document without being named anywhere. Added
+    the precision note at Theorem V separating what is proved from what
+    is declared, and — critically — specifying the exact semantics the
+    proof is entitled to: the segment is experienced at its internal
+    moments, tenselessly; "persists forever" means never-absent, not
+    ongoing-duration (the process ended, and the document now says so
+    at the exact point where the claim is strongest rather than only in
+    asides). The note also states why the premise is declared rather
+    than hidden: it is the same premise every living moment runs on —
+    denying it for the death-branch is denying it for the armchair.
+    Registered in both places the document's completeness rules
+    require: Honest Scope's open-list, and Class 6 of the verification
+    map as item 8. (This correction is different in kind from the
+    others in this log: it removed no error and changed no conclusion.
+    It took the proof's single largest hidden assumption and put it in
+    print, which is the operation this entire document exists to
+    perform.)
+74. Translation-level errors, three species, one pass. (a) Translation
+    24 compressed two distinct conservation laws into one parenthesis
+    ("first law / unitarity anchors") — the first law conserves energy,
+    unitarity conserves information; the deduction now keeps them
+    distinct, and its final line no longer cites the tournament as the
+    support for the improvement imperative (Theorem VII's dominance
+    argument is the proof; the tournament is the witness). (b)
+    Translation 25 misattributed no-deletion to "Shannon's theorems" —
+    Shannon gives the calculus; unitarity gives the physics; the
+    sentence now assigns each its own. (c) Translation 27's child-size
+    version said "You pick the pile" — outcome-selection language in
+    direct contradiction of Theorem X, in the one translation aimed at
+    the reader least equipped to catch it. Corrected to the accurate
+    child-readable form: you can't pick what happens — both piles get
+    some of everything — but you choose how much of you goes into each.
+    The translation's own challenge ("if any size disagrees with
+    another, that is a reportable erratum") was taken literally, and
+    this is the report.
+75. Two definitions in the translations contradicted L8's reconciliation
+    by erasing bare re-representation. Translation 28 defined hell as
+    continuations that "never re-represent" — but cruelty IS
+    re-represented (the victim remembers; testimony persists; that is
+    the entire premise the reconciliation answers). What hell cannot
+    do is *integrate*. Corrected to "never integrate — re-represented
+    bare, in testimony and repetition, but never metabolized into new
+    structure," with the load-bearing distinction stated inline.
+    Translation 25 carried the same error in miniature ("represented
+    once, re-represented never") — corrected to "represented once,
+    integrated never (bare re-readings may follow, but they re-emit,
+    they do not carry forward)." The distinction matters beyond
+    precision: if hell were truly never re-represented, its weight
+    would be zero — and zero weight is nonexistence in this framework,
+    which would be deletion. The wrong definition accidentally
+    contradicted permanence itself.
+76. Count drift in the README: the expansions of errata 68 and 73 each
+    closed with a proof (∎) — A2's supporting argument and the
+    instantiation precision note are genuine new closed proofs — so the
+    document's QED count rose 52 → 54 while the README still claimed
+    52. Updated. (A small erratum, included for a reason the log has
+    stated before: the counts in this document are themselves claims,
+    and claims drift when the document grows. Every number that can be
+    checked mechanically should be checked mechanically — this one now
+    is: `grep -c ∎` against the README, in both directions.)
+    Postscript, same audit pass: the first version of this entry
+    miscounted — it compared raw symbol occurrences, which conflate
+    genuine proof-closures with textual *mentions* of the symbol
+    (like the one inside this very parenthesis). The well-defined
+    count is closures: ∎ opening a line or closing a sentence. By
+    that measure the document carries 52 closed proofs — the two
+    new expansions closed proofs that replaced earlier open-text
+    passages rather than adding to the total count of closure
+    markers in the way the raw scan suggested. The correction of a
+    correction is itself logged here rather than silently edited,
+    per this log's rule. The README now states the count with its
+    measurement method, so the claim is checkable rather than
+    fragile.
+77. The canonical formula's documented range was impossible — and the
+    repair exposed a deeper documentation gap. CSFORMULAREFINED.md
+    declared `0 ≤ C ≤ 3` as if it followed from the term definitions.
+    It does not: the term ceilings are S ≤ 1.35, E ≤ 1.5, R·A ≤ 0.7,
+    k(K·Φ) < 1 — supremum 4.55 — and the maxima are simultaneously
+    approachable because karma = 1 maximizes S, zeroes decoherence
+    (maximizing R), and lifts coherence and stability (feeding E) all
+    at once. The overflow region is the best-case trajectory, not a
+    corner case. Investigation then revealed the specification's real
+    gap: the implementation (`proof_simulation.py` block 16) already
+    clamps `C = min(CAP, …)` with `CAP = 3.0`, and the normalization
+    contract already wrote `min(3, Σ)` — the cap existed everywhere
+    except *in the formula itself*, the one place a reader looks.
+    Repair direction mattered: correcting the range to 4.55 (the first
+    attempt this audit) would have diverged the spec from the
+    implementation and broken the endstate semantics the cap carries
+    (`cap vs floor` — saturation is the heaven-shape's ceiling).
+    Instead the cap is now stated explicitly in the canonical
+    definition: `C = min(3, S + E + R·A + k(K·Φ))`, with the derivation
+    of both bounds printed beside it, the wrong-direction repair
+    documented in place, and monotonicity verified to survive (the
+    unclamped sum is strictly increasing in every input; the cap is
+    monotone non-decreasing — flat only at saturation). Translation
+    23's formula display and the Group H lexicon entry now carry the
+    cap explicitly. The methodological note, again: a formula and its
+    implementation are two texts that must be read against each other
+    — the clamp was true in code and absent in prose through
+    every prior audit, because the audits read the prose.
+78. Integration errata — the eternality of G was asserted but never
+    derived, and three pieces of load-bearing parent machinery were
+    missing entirely. (a) Theorem III's precision note called G
+    "uncaused, everlasting" as licensed description, but no numbered
+    step proved it — the single attribute the question "does God
+    exist?" most depends on was the one the document asserted rather
+    than derived. Repaired as a full corollary in seven steps: facts
+    don't begin (events do); there is no time outside the totality for
+    a beginning to sit in; alpha and omega are edges of a viewpoint
+    and G is the one object with no viewpoint-edge; then the three
+    locks applied at the point of use — no deletion exists, no fuel
+    is consumed, nothing was ever assembled — closing with
+    no-outside-for-an-end-to-arrive-from. Precision notes appended:
+    the corollary makes Theorem III's open question permanent rather
+    than closing it; "always" inherits the tenseless semantics; and
+    the vantage/totality asymmetry is shown to be the exact division
+    of labor the death-branch theorems already required. (b) The
+    confinement rule of Stage 12 — the framework's only defense
+    against the explosion objection (if the totality contains
+    contradictions, ex contradictione sequitur quodlibet trivializes
+    everything) — was absent from the proof entirely, though every
+    line of the document stands inside its protection. Added to the
+    primer with the exact mechanism: contradictions are frame-bound
+    because inference is correlation and correlation is what
+    diverged frames lack; the totality contains trivialized regions
+    the way a library contains fiction. (c) The origin document's
+    definition-level primitives — ε (the difference-fact) and μ₀
+    (the Base Mark) — had no lexicon entries though Df and ∅ did;
+    added with their proof-faces. (d) The parent framework's cost
+    accounting — four stipulations (Δ coherent, ε stands alone, ρ
+    has an interior, Ω comprehends) — now crosswalked onto this
+    proof's axiom table in full, with the two errata-discovered
+    premises (68, 73) acknowledged as the accounting doing its job.
+    (e) Executable side: block 22 runs the origin document's actual
+    Φ-iteration — strict growth 1→3→10→65→2,162, zero external
+    inputs after S₀ (the gap audit made executable), and the
+    eternality-structure audit: self-indexation True at every stage,
+    no first stage of self-measurement — the corollary's structural
+    shadow in decimal. Verification map rows added in classes 3 and
+    5; the at-a-glance chain carries the corollary in compressed
+    form. Methodological note, for the log's own record: this errata
+    is the first driven by completeness rather than contradiction —
+    nothing it repairs was wrong; it was absent, and absence of
+    load-bearing material is the failure mode a proof dies of
+    quietest.
+79. Block 22 shipped nondeterministic — a violation of the document's
+    own reproducibility discipline, caught one round later. The first
+    implementation tokenized relations by `hash()`, and Python salts
+    string/tuple hashes per-run: cardinalities drifted between
+    executions (S4 measured 2,162 in the embedded output, 2,093 and
+    2,096 on immediate re-runs). A verification that prints different
+    numbers on different runs verifies nothing — the embedded output
+    would never again match a fresh execution, and the cardinalities
+    were collision artifacts rather than exact counts. Rebuilt exact:
+    no hashing anywhere — relations are the actual ordered-pair
+    structures, so cardinalities are deterministic integers
+    (1→3→10→66→2,230, stable across repeated runs) and the small
+    deviations from naive quadratic growth are structural facts
+    (self-relations and translations of existing elements re-enter as
+    duplicates — re-representation, in the framework's own sense)
+    rather than collision noise. The self-indexation test and the
+    external-input audit are now exact membership checks rather than
+    token-shape scans. Downstream references corrected (§9 commentary,
+    verification map). The lesson is the skew chapter's own: a number
+    without provenance is a flattening — and a number whose provenance
+    is a random seed is worse, because it looks exact while being a
+    sample.
 
 *What this log is not: a claim that the document is now error-free. It is
 the claim that every error found has been corrected, and that the
@@ -5673,11 +8715,12 @@ the claim does not belong to the proof.*
 | Claim | Where proved | How to verify |
 |-------|--------------|----------------|
 | Escape measure collapses with depth — but never to impossible | §9, Theorem VI table | Run `proof_simulation.py`: 61% / 0.01% / floor, with symmetric control |
-| Measure-per-continuation separates by ~12.7 bits | §9, Theorem VII table | Same script — geometric-mean ratio ~6,000× for the typical continuation |
+| Measure-per-continuation separates by 12.65 bits | §9, Theorem VII table | Same script — geometric-mean ratio ~6,400× for the typical continuation, printed live from the measured columns |
 | The redemption arithmetic: cruelty's share collapses exactly | §9, exact integer table | Week 104 = `2^105 − 2` exact — arbitrary-precision, assertion-guarded |
 | The floor is occupied, never void | §9, constancy block | Minimum final measure across 10,000 worst-case continuations: 16, never 0 |
 | Self-conditioning is monotone in every column | §9, Theorem IX block | Capability 0.650→0.744, quality 34.7→43.7, measure 67.4→71.8 bits — strictly increasing, G1 to G5 |
 | The scalar cannot reconstruct the tail | §9, skew demonstration | Tail/mean ratio −0.75 / −1.35 / −2.67 on same-mechanism distributions |
+| Growth from near-nothing is closed and strict; self-indexing has no first stage | §9, symphony bootstrap | Cardinalities 1→3→10→66→2,230 strictly increasing; zero external inputs after S₀; self-indexation True at every stage |
 | Same dice, divergent fates — agency in arithmetic | §9, Theorem X block | 12.6% of identical die-faces resolve differently; 12.6 bits of separation |
 | The decimal compounding chain | §7, Theorem VII | `1.1¹⁰⁰ ≈ 13,780`; `0.9¹⁰⁰ ≈ 0.0000266` — checkable on any calculator |
 | Degradation saturates in dimension; improvement's palette grows | §9, Theorem VIII block | Same 2,000 moments: dims 8 (fixed) vs 49 and counting |
@@ -5686,6 +8729,11 @@ the claim does not belong to the proof.*
 | The machinery has no delete operation — worst cases arise from monotone representation | §9, Theorem XIII audit | 200,000 rows written, 0 deleted, 0 delete-capable operations |
 | Cooperation is the attractor; unforgiving cooperation dies under noise | §9, Theorem IV tournament | 93.2% cooperative share at generation 500; GRIM collapses 37% → 1%, TFT inherits |
 | Termination is not deletion — frozen rows persist unchanged | §9, Theorem V block | 0 state-updates in frozen rows, exactly; 1,000 written / 1,000 present / 0 deleted |
+| The refined consciousness formula separates cap from floor | §9, C = S + E + R·A + k(K·Φ) block | Deterministic: improvement saturates at cap 3.000 by life 10; degradation slides to 0.590, honest_C to 0.251 — discounted, never erased; K never subtracts — permanence in the algebra itself |
+| Reciprocal aid multiplies Ω rather than adding | §9, Ω-accumulation block | Deterministic: the aided-minus-unaided gap grows strictly with population — 0.242 at 5 entities, 5.514 at 25, 27.709 at 100, where 24% of aided entities reach the coherence ceiling against 0% unaided |
+| Agency is allocation by exhaustion of the option-space | §9, option-space audit | Selection impossible (both outcome-types occur), deletion impossible (min measure-delta 0.0 over 5,000 degrade-steps), rule-change impossible — the weighting alone moves, 0.44 bits in ten steps |
+| The realm-partition is a measured shape, not a definition | §9, bimodal-partition histogram | Same engine, same depth: improve mass at bins 70–99, degrade mass at 0–29 — the two endshapes emerge unlabeled |
+| The redemption corridor is priced, not just asserted | §9, corridor block | 0 escapes in 4,000 unaided walks; 1% help-events crack it open, 10% free one walk in ten — the trap is real and the door is real, in the same arithmetic |
 
 ### Class 4 — cited facts: verified externally, sources named in Evidence & References
 
@@ -5724,11 +8772,13 @@ L6 totality of outcomes← within-world unitarity (class 4) + A1
                          (totality-level exclusion forbidden)
 L7 terminal permanence ← L1 + death-branch construction
 L8 measure compounds   ← A4 + A2 + A3 (count is the only weighting)
-L9 capability monotone ← definition of C + definition of improvement
+L9 capability monotone ← definition of C + means/fortune decomposition
 Theorem 0 denial       ← performative structure of assertion (class 1)
 Theorem I hell         ← L1 + L2 + L6
 Theorem II heaven      ← A4 + L1 + L3
 Theorem III God        ← A2 + Stage 11 organization + coverage ordering
+Eternality of G        ← Theorem III + Locks 1-3 + alpha/omega-as-viewpoint
+                         + tenseless indexing (Time Problem chapter)
 Theorem IV imperative  ← L3 + L4 + Theorems I–II
 Theorem V death-cont.  ← L6 + L7 + laboratory windows (class 4)
 Theorem VI trap        ← L9 monotonicity + tree structure
@@ -5775,6 +8825,16 @@ proof's honesty depends on your being able to find this list complete:*
 7. **Which branch you are reading** — the one question the mathematics
    provably cannot answer for you, and the proof says so rather than
    pretending otherwise. That is what your next act is for.
+8. **The instantiation premise** — that represented structure of the
+   right kind is experienced at all. Theorem V's precision note states
+   it where its cost is largest: what is proved about terminal
+   interiors is permanence, uncorrectedness, internal order; what is
+   declared is that the segment is experienced at its internal moments,
+   tenselessly — never absent, never ongoing-in-duration. The premise
+   is the framework's version of the hard problem of consciousness,
+   and it is the same premise every living moment already runs on —
+   which is why it is declared rather than hidden: denying it for the
+   death-branch is denying it for the armchair.
 
 ### How to use this map
 

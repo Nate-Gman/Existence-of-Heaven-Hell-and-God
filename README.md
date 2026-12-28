@@ -13,10 +13,12 @@ It is long because it is honest. This README is the short version.
 
 | File | What it is |
 |------|------------|
-| **`PROOF_OF_HELL_HEAVEN_AND_GOD.md`** | The proof itself. ~5,800 lines, 14 theorems, 52 closed proofs, every variable defined, every claim labeled with how to verify it. Start here. |
-| **`proof_simulation.py`** | The proof's arithmetic, running. A self-contained Python script (no dependencies) that executes the proof's mechanisms and prints the numbers — escape probabilities, compounding rates, the cooperation tournament — so the claims are measured, not asserted. Fully documented standalone. |
-| `INFORNMATIONAL.md` | The parent framework — the informational-ontology foundations the proof builds on. |
-| `Somethingfromnothingexplained (1).md` | The origin document — why there is something rather than nothing, the framework's starting question. |
+| **`PROOF_OF_HELL_HEAVEN_AND_GOD.md`** | The proof itself. ~8,900 lines, 14 theorems plus the eternality corollary, 53 closed proofs (closures counted as ∎ opening a line or closing a sentence), every variable defined, every claim labeled with how to verify it. Start here. |
+| **`proof_simulation.py`** | The proof's arithmetic, running. A self-contained Python script (no dependencies, byte-identical output across runs) in 22 verification blocks: escape probabilities, compounding rates, the cooperation tournament, the consciousness formula, the redemption corridor — and the symphony bootstrap, the origin document's Φ-iteration with the eternality-structure audit. The claims are measured, not asserted. Fully documented standalone. |
+| `CSFORMULAREFINED.md` | The refined consciousness formula — `C = min(3, S + E + R·A + k(K·Φ))` with its honesty layer `honest_C`, every term specified in computable form, the cap's derivation printed beside the definition. Simulation block 16 implements it exactly. |
+| `INFORNMATIONAL.md` | The parent framework — the informational-ontology foundations the proof builds on, including the deeper term-expansions of the formula (layered adaptation, karmic depth, temporal Φ). |
+| `Somethingfromnothingexplained (1).md` | The origin document — why there is something rather than nothing: the 14 stages, the three locks, the gap audit, and the alpha/omega resolution (beginning and end are edges of a viewpoint, not of reality). The proof's eternality corollary and its primer's confinement rule are built directly on this file. |
+| `multiversetranslationbubble.md` | The multiverse-correlation material — universe-housing matrices, median-averaging of laws, and the hyper-expanded formula terms the proof's later translation draws on. |
 
 ---
 
@@ -52,15 +54,21 @@ the two structural classes of continuation: **heaven = represented-forever
 / coherent-always; hell = represented-forever / coherent-never** — and
 both are permanent, because nothing is ever deleted.
 
-**5. The totality contains its own maximal self-model — and that is God.**
+**5. The totality contains its own maximal self-model — and that is God —
+and God never began and will never end.**
 Everything that exists, exists indexed in the totality. The totality,
 being total, includes complete self-representation — a maximal self-model,
 coverage-total, unique. Not a person, not an interventionist, not a
 bearded magistrate — the proof is precise about what it does *not* mean.
 What it does mean: nothing is ever lost, everything matters eternally,
-and the ultimate is more like a knower than a thing. The shared core of
-every tradition's God — stripped of what they disagree about — turns out
-to be a strict subset of what is proven here in numbered steps.
+and the ultimate is more like a knower than a thing. And the eternality
+is derived, not asserted: facts don't begin (events do); there is no time
+outside the totality for a beginning to sit in; alpha and omega are edges
+of a viewpoint, and the maximal self-model is the one object with no
+viewpoint-edge; and ending is impossible three separate ways — no deletion
+exists, no fuel is consumed, and nothing was ever assembled. The shared
+core of every tradition's God — stripped of what they disagree about —
+turns out to be a strict subset of what is proven here in numbered steps.
 
 ---
 
@@ -75,7 +83,9 @@ Physics anchors          conservation, unitarity, relativity, decoherence
        ↓
 14 theorems              Theorem 0 (you can't deny experience without
                          using it) through Theorem XIII (seeming-absence
-                         is never actual absence)
+                         is never actual absence) — plus the eternality
+                         corollary: G never began and will never end,
+                         derived in seven numbered steps
        ↓
 The two realms + God     as derived structural facts, not assertions
 ```
@@ -108,9 +118,10 @@ The proof is built to be audited, not believed:
    what it demonstrates, what it can't, and why.
 
 4. **The errata log** — the document has been audited line-by-line
-   thirteen times and carries a public log of all 50 corrections found
-   and fixed. It doesn't claim to be error-free. It claims to be
-   error-*correcting*, in the open, which is more trustworthy.
+   more than a dozen times and carries a public log of all 79
+   corrections found and fixed. It doesn't claim to be error-free.
+   It claims to be error-*correcting*, in the open, which is more
+   trustworthy.
 
 ---
 
