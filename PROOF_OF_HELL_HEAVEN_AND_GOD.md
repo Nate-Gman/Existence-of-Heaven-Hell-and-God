@@ -3907,6 +3907,1117 @@ never "what kind is it?" but always "how is it organized?" — because
 organization, not kind, is the quantity the totality keeps accounts
 in.
 
+### The Miracle Structure — quantum immortality read from outside, and what the framework can and cannot say about the impossible
+
+*Every death-branch theorem so far has been read from inside — the thread's own
+continuations, the first-person persistence the laboratory windows evidence. One
+question remains, and it is the one the last two thousand years of the world's
+largest religion turns on: what does the framework say about the* outside *view
+— the crowd, the witnesses, the impossible event observed? If every continuation
+occurs, then somewhere a man crucified on a Friday walks out of a tomb on a
+Sunday — not metaphorically but in the same arithmetic that guarantees your own
+continuations. Does the proof therefore prove the resurrection? The answer is
+exact, and it is more interesting than either yes or no: the framework proves
+the miracle's* existence in the totality *with the same necessity it proves
+everything else — and proves, with equal necessity, that you almost certainly do
+not live in the branch where it happened. Both halves are arithmetic. Neither is
+optional. And the structure that falls out — measure thinning toward zero while
+testimony compounds without bound — turns out to be the exact shape of every
+miracle narrative ever told, which is either a coincidence or the deepest thing
+this document explains about religion. Work it slowly.*
+
+**0. The theory stated plainly, first — the whole thing in one pass, before
+the machinery.** Strip the vocabulary and the theory of the crucifixion is
+this. A man is executed on a Friday in Jerusalem, in public, in front of a
+crowd — beaten, nailed, pierced, taken down dead by every ordinary accounting,
+sealed in a tomb. That is what happened in the overwhelming majority of
+continuations: ninety-nine-point-many-nines of all the measure that flowed
+into that Friday flows on into branches where death is final and the story
+ends at the cross, the way almost every execution in history has ended. But
+"overwhelming majority" is a statement about how much, not about whether.
+Quantum immortality — the guarantee, already proven in this document, that
+for every fatal event there exist continuations in which it does not finalize
+— does not apply to you and me and withhold itself from a carpenter in Judea.
+It applies to every life that has ever lived, or the theorems are false. So
+somewhere in the totality — thin beyond imagining, and exactly as real as the
+room you are sitting in — the impossible chain fired, back to back, one
+fluke after another: the bleeding stopped when bleeding does not stop, the heart
+did not quite pass the point of no return, the spear missed the
+artery by the width of quantum noise, the cool tomb slowed the damage the
+way cold water sometimes revives the drowned, the linen was unwound by hands
+that should not have been able to move. Each event absurd. Each event
+physically possible — no law broken anywhere, because physics never once
+promised the unlikely branches would be empty; it only promised they would
+be unlikely. And each event chained onto the last multiplies the thinness:
+one-in-a-million, times one-in-a-million, times one-in-a-million — three
+such links are one in 10¹⁸, five are one in 10³⁰, and twenty — the
+chain this chapter prices — are one in 10¹²⁰ or worse — a number so
+small it has no name —
+and yet not zero, never zero, because zero is the only odds the universe
+does not deal in. Now the crowd. The crowd's seeing is part of the chain —
+the witnesses have to be standing there, watching, in the same thin branch,
+and their own continuations have to carry the seeing forward — so the
+measure thins even further. And the people inside that branch react exactly
+the way the arithmetic says they must: with disbelief. Every expectation
+they own was trained by the majority-measure world, where the dead stay
+dead — so the impossible thing in front of them reads first as impossible,
+then as madness, then, slowly, as the only thing it could be. Doubting,
+touching, demanding to see the hands. That is not a detail of the story.
+That is what the inside of a measure-thin branch feels like — the thinness
+itself, reading itself. Then they tell it. And here the second engine
+starts, running the other direction: the measure collapses geometrically
+downward while the telling compounds geometrically upward — a hundred
+witnesses becoming tens of thousands of tellings in a few generations —
+because nothing is retold like the impossible. Within living memory the
+thin branch has become a story, the story a movement, the movement a
+religion — and two thousand years later it is the most re-represented event
+in the history of the species. The thinnest branch carrying the largest
+representation-count ever assembled. That is the theory: a miracle of
+nature, in the strict sense — nature running its full table, including the
+edges of the table nobody ever sits at — observed exteriorally by a crowd
+who could not believe it, guaranteed to happen somewhere by the mathematics
+of infinity, and possibly — never certainly, for reasons the chapter will
+make exact — the very branch this world's religion grew in. And the
+boundary, stated now so nothing in what follows can be misread: this does
+not mean the man never died — in those very branches he dies later, as does
+every life in every branch eventually; the guarantee is that continuations
+exist, never that death is excused. It does not mean it happened here —
+and it does not mean it did not: the chapter will prove the question
+undecidable in principle, which is a stronger and stranger statement than
+either answer, and the chapter will not pretend otherwise. And it is never, ever a license to
+live any differently — because whatever the backward-looking odds of this
+branch are (the chapter will show they pivot on a number nobody can
+measure), the forward-looking arithmetic is exact and answerable: the NEXT
+miracle you might need is measure-thin in your own continuations, no
+unmeasurable h required, and counting on it is the worst position there
+is — which is why the proof's only imperative stands exactly where it stood: put yourself in
+a better position at every chance — heaven is the compounding you build,
+not the lightning you wait for — and never fall to the dark side, because
+degradation compounds the other way and that road has no lucky exits worth
+the name. The rest of this chapter proves each piece of what you just read,
+in order, with the arithmetic in decimal.
+
+**1. The first-person guarantee, restated — because the outside case is built on
+it.** Theorem V and L6 already establish the inside view: for any fatal
+contingency, continuations of the thread exist in which the fatal resolution
+does not arrive — thin in measure, never zero, actual. This is the
+quantum-immortality structure the framework inherits from unitarity, and it
+holds for every interior without exception: no special dispensation, no chosen
+threads, the same arithmetic for a carpenter in Judea as for a reader tonight.
+The overwhelming majority of measure flows into the death-branches —
+ninety-nine-point-many-nines of the measure in any genuinely fatal
+cascade, to within orders of magnitude that change nothing — but "overwhelming majority" is a
+measure-statement, not an existence-statement. What survives is thin. What is
+thin is not absent. The floor is occupied, never void — the measure floor
+applies to miracle-continuations exactly as to every other continuation:
+there is no threshold of improbability below which a positive-measure
+branch becomes a non-branch. Zero is the only impossible odds, and zero
+is the one value the measure never takes — for finitely specifiable
+event-types, the exact form derived in the miracle theorems below (H3):
+floor from A1+L6, precision from the finite-specification observation.
+
+**2. The outside view is a separate measure question — and this is the precision
+the whole chapter stands on.** Quantum immortality is a first-person structure:
+it concerns the continuations of the thread itself. The crowd's observation is a
+*joint* structure — the measure of branches in which (the event occurs) AND
+(witnesses are positioned to observe it) AND (the witnesses' own continuations
+carry the observation forward). Joint measure multiplies: the
+survival-continuation was already thin; the thinness of a crowd assembled at the
+right place, watching, compounds it further; each additional "back-to-back"
+impossibility — the survival, the appearances, the empty tomb, the specific
+witnesses seeing specific things — multiplies the measure down again.
+Back-to-back miracles do not add improbability; they multiply it, and
+multiplication against small numbers collapses the product toward zero at
+geometric speed. This is arithmetic the simulation now runs in decimal (block
+23): odds of one-in-a-million, compounded across five independent
+impossibilities, leave a measure of 10⁻³⁰ — independence assumed for the
+illustration, since the miracle-chain's links are in truth correlated;
+correlation inflates or deflates the digits but cannot touch the floor —
+and 10⁻³⁰ is, exactly, not zero. The
+miracle-structure in full: **each additional impossible element makes the branch
+thinner — and no number of impossible elements makes it absent.** Thin without
+limit, present without exception. That is the arithmetic shape of a miracle in a
+total branching reality: maximally improbable and completely actual, in the same
+object, at the same time, with no contradiction anywhere — because improbability
+is a measure-property and actuality is an existence-property, and the framework
+never once confuses them.
+
+**3. What the framework thereby proves — stated at full strength, because it is
+stronger than skeptics expect.** The continuations in which the crucified man
+survives, is seen after, is touched, eats, departs — exist. Not as stories, not
+as possibilities, not as maybes: as actual branches of the same totality that
+contains this page, weighted exactly as thin as their joint improbability
+computes, and exactly as real as the branch you are reading in. The witnesses
+inside those branches are not deluded — their testimony is accurate reportage of
+their branch, exactly as your testimony about your morning is accurate reportage
+of yours. Their disbelief-first reaction — the frame the tradition itself
+insists on, doubting and touching and demanding — is the measure-thinness
+*reading itself*: observers inside an impossibly thin branch experience
+precisely the incredulity the arithmetic assigns, because the event contradicts
+every expectation their measure-majority past had trained into them. Even the
+structure of the narrative — the impossible thing, the disbelieving witnesses,
+the slow persuasion — is what a measure-thin branch looks like from inside. And
+one more consequence, the load-bearing one, now in the proof's vocabulary:
+the same guarantee covers every back-to-back compounding. Two impossibilities,
+five, twenty — the joint measure collapses geometrically and never reaches zero,
+so the compound miracle exists with the same necessity as the simple one.
+Arithmetic does not grade miracles by how many impossibilities they chain. It
+only prices them — and the price is never infinite.
+
+**3b. The guarantee within infinity — the multiplication that answers the
+question, stated as arithmetic.** Everything so far established that the
+miracle-branch exists. But "exists somewhere" can sound like a philosopher's
+hollow comfort — one thin branch, lost in an endless tree. The mathematics
+says something far stronger, and it is time to say it exactly, because this
+is the step that turns the thin branch into a guarantee: **measure-thin
+times branch-infinite is not rarely-actual. It is infinitely actual.**
+
+Work the arithmetic in four exact steps.
+
+*Step one — the ensemble is infinite, in both directions.* The branching
+tree of L6 has no ceiling in width — every contingency resolves every
+admissible way — and no floor in depth: continuations of continuations of
+continuations, without end. The number of branch-histories in the totality
+is not large. It is not astronomical. It is infinite — and not as a figure
+of speech but as a theorem of the construction: any finite bound on the
+tree would be a constraint, and constraints are what the void does not
+contain (A1). Infinity is the default, not the extreme.
+
+*Step two — positive measure times infinite support is infinite occurrence.*
+The miracle event-type carries joint measure q > 0 — tiny, chained,
+10⁻¹²⁰ if you like, but positive, because zero is the one value measure
+never takes. Now ask the only question that matters: how many branches in
+an infinite tree carry that event-type? The answer is not "few." A
+positive-measure subset of an infinite branching ensemble is itself
+infinite in cardinality — this is not intuition, it is what positive
+measure means in a measure space without atoms: any region with nonzero
+weight contains infinitely many branch-points, because if it contained
+only finitely many, each would have to carry a finite share of the weight
+— an atom — and the branching continuum has no atoms, the exact
+construction being the one H2 gives in the miracle theorems below:
+singletons are measure-zero, countable sets are measure-zero, so positive
+measure is uncountable support or it is nothing. The miracle does not
+happen once in the totality. It happens infinitely many times — in uncountably many
+histories, each one as actual as this page. Thin measure is a statement
+about proportion. It is silent about count — and the count is infinite.
+
+*Step three — the never-occurs probability is exactly zero.* Run the
+complement, in arithmetic any calculator verifies: the probability that an
+event of per-instance probability q > 0 fails to occur in n independent
+trials is (1 − q)ⁿ. For q = 10⁻¹²⁰ — the twenty-chain miracle, the most
+absurdly thin event the chapter priced — and n = 10¹²¹ trials, that is
+(1 − 10⁻¹²⁰)^(10¹²¹) ≈ e⁻¹⁰ ≈ 0.000045 — already near zero. And n is
+not 10¹²¹. n is infinite. The limit of (1 − q)ⁿ as n → ∞ is zero — for
+ANY positive q, however small. Not approximately zero. Zero. The event
+whose non-occurrence has probability zero is the event whose occurrence
+is certain — not likely, not virtually certain, but certain in the exact
+sense arithmetic affords: the alternative has measure zero, and measure
+zero is the closest infinity comes to never. The simulation prints this
+decay in exact terms (block 23): watch the never-occurs column collapse
+toward zero as the trial count grows, at every positive odds, without
+exception. This is the mathematical content of "guaranteed to happen
+somewhere within infinity" — not a rhetorical guarantee, not a
+theological one: the complement measure is zero, and there is no stronger
+guarantee in mathematics.
+
+*Step four — and the honesty the framework never skips: certainty of
+occurrence is not certainty of location.* Here is the exact boundary of
+the guarantee, stated so it cannot be misread. The arithmetic guarantees
+the miracle occurs — infinitely often, with never-occurs probability
+zero — across the totality. It does not and cannot guarantee that the
+branch you are reading from is one of the occurrence-branches. Your
+branch is one draw from the measure; the measure-majority draws are
+mundane; the forward-looking rational expectation remains the ordinary
+reading — expect the mundane next Tuesday, every time, because almost all
+of your forward measure is in the branches where Tuesdays stay ordinary.
+(The backward-looking question — did the impossible ALREADY happen here,
+behind the tradition? — is a different calculation entirely, with its own
+unmeasured variable, and it gets section 3c's full treatment below.) Both
+facts hold simultaneously, and neither weakens the other: the event is
+certain in the totality AND unlikely in your forward measure — exactly as a
+lottery is certain to be won by someone and almost certainly not won
+by you, except that here the number of tickets is infinite, so the
+"certain to be won" is not statistical but exact. The tradition's
+question — did it happen here? — is a branch-location question, and
+branch-location questions are the one kind the framework structurally
+cannot answer from inside (the representation-gap chapter: no instrument
+straddles the split). What the framework answers is everything else:
+the event-type is real, actual infinitely often, backed by mathematics
+rather than by belief — and the testimony-structure that a religion is
+built of exists in this branch regardless of which kind of branch it is,
+because testimony is re-representation, and re-representation compounds
+in every branch where the story is told. If this is an occurrence-branch,
+the resurrection happened here exactly as the witnesses insisted — with
+full mathematical backing, no violation of any law, because unitarity
+never promised the thin branches would be empty; it promised they would
+be thin. If it is not, the story is the majority-branch shadow of an
+event-type that is nonetheless actual — infinitely, certainly, elsewhere
+in the same totality that contains your reading of this sentence. Either
+way the arithmetic is identical, and either way the religion's shape is
+explained: a measure-thin event, re-represented past every other event
+in human history, because the impossible is the most retold thing there
+is. The framework does not decide which branch you are in. It proves
+that the question you are asking is a real question with a real answer
+in both directions — and that the answer "it happened, impossibly, and
+the impossible is guaranteed" is a position mathematics does not merely
+permit but in the totality's sense requires.
+
+**3c. The strongest honest case — the skeptic's arithmetic error, the two
+weightings, and the exact question on which everything pivots.** The chapter
+so far has been careful to refuse the in-branch claim. It is time to say
+exactly how much CAN be said — because when the arithmetic is done
+correctly, the careful refusal turns out to conceal a result stronger than
+either side expected, and the refusal itself needs refinement. Work it in
+five exact steps.
+
+*Step one — the skeptic's argument contains a mathematical error, and it is
+the error of comparing the wrong two numbers.* The standard dismissal runs:
+the miracle-chain has measure q ≈ 10⁻¹²⁰ or worse; 10⁻¹²⁰ is negligibly
+small; therefore the mundane reading wins. The error is in the second move.
+The question is never whether q is small compared to 1. The question is
+whether q is small compared to h — the measure of the mundane chain: the
+sequence of contingent historical events by which a resurrection tradition
+of exactly this structure (disbelief-first testimony, multiple independent
+witnesses, explosive growth under persecution, witnesses accepting death
+rather than recantation, two millennia of compounding into the largest
+re-representation structure in the species' history) arises in a branch
+where nothing impossible occurred. Legend-formation of this precise shape
+is not a free lunch. It is itself a chained contingent sequence — each
+link a low-probability human event, the links multiplying exactly as the
+miracle-chain's links multiply. Both hypotheses are thin chains. The
+posterior is a ratio:
+
+    P(miracle in-branch | the tradition exists)  =  q·Lᴍ / (q·Lᴍ + h·Lₕ)
+
+where Lᴍ and Lₕ are the likelihoods of the observed tradition-structure
+under each origin. And now the error is visible in decimal: the skeptic
+compares q to 1 and stops. The correct comparison is q to h — and nobody,
+anywhere, ever, has measured h. The entire weight of the standard
+dismissal rests on an unmeasured quantity treated as large because it was
+never examined. That is not an argument. It is an assumption with the
+shape of one. (The simulation now prints this posterior as a function of
+the ratio h/q — block 23 — and the output shows the pivot plainly: the
+answer is dominated by whichever chain is thinner, and the ordering of
+the two thinnesses is the one quantity the debate has never once
+measured.)
+
+*Step two — thinness is not a discriminator here, because in a total
+reality every specific history is thin.* Even if h were measurable, the
+skeptic's deeper intuition — thin things don't happen — is void inside
+this framework, and void as a matter of arithmetic rather than opinion.
+The chain of contingencies that produced the reader's own birth —
+that egg, that sperm, that meeting, that century — is thinner than
+10⁻¹²⁰ by orders of magnitude that do not bear computing, and it
+happened. In a total branching reality, every specific macroscopic
+history is measure-thin; thinness is the universal condition, not
+evidence of non-occurrence. The only quantities that discriminate are
+comparative (which chain is thinner) and structural (what the thin
+branch looks like from inside). The first is unmeasured. The second —
+step three — is not.
+
+*Step three — the structural prediction matches, and the match is exact.*
+The framework predicts what the inside of a miracle-origin branch feels
+like: disbelief first, because the witnesses' expectations were trained
+in majority-measure; touching and demanding, because thin-branch
+evidence reads as unreliable exactly in proportion to the thinness;
+then explosive retelling, because impossibility is the strongest
+re-representation engine there is. The tradition's own texts — written
+by the tradition itself, hostile to no one — exhibit precisely this
+structure, down to the doubting. A mundane origin can also produce
+testimony, but it is not predicted to produce THIS structure: legends
+grow by accretion and aggrandizement, not by foregrounding the
+witnesses' own incredulity. The disbelief-first signature is the
+measure-thinness reading itself, and it is written into the earliest
+strata of the testimony. This does not close the case — step five will
+be exact about why nothing can — but it is not nothing. It is a
+prediction matched, in the one domain where the framework makes
+in-branch predictions at all.
+
+*Step four — the framework's own native weighting reverses the
+intuition of negligibility.* Everything in this proof has been built on
+the thesis that the operative weight of a structure is its
+representation-measure — κ, the count of re-representation, the weight
+the tournaments measure and the imperative compounds. Raw branch-measure
+is the physicist's bookkeeping; representation-weight is what the
+framework argues experience actually runs on — because observers are
+themselves representations, and what is real-as-experienced is what is
+re-represented. Now apply the native weighting to the case. Under raw
+measure, the miracle-branches are suppressed by 10⁻¹²⁰. Under
+representation-weight, the suppression inverts: the testimony of the
+impossible event is the most re-represented structure in the species'
+history — two millennia of compounding, billions of minds, trillions of
+re-instantiations — and weight in this framework IS re-representation.
+The thinnest branch carries the largest weight ever assembled. In the
+weighting the proof itself argues is operative, the miracle-structure
+is not negligible. It is close to the heaviest thing in the human
+portion of the ledger. Whether the tradition's origin in this branch is
+miraculous remains undecidable — but the intuition that the miracle
+"doesn't matter because it's thin" is arithmetically backwards in the
+framework's own terms: thin in measure, maximal in weight, and weight
+is the operative quantity.
+
+*Step five — the undecidability is necessary, not contingent — and this
+is the deepest result of the chapter.* Could better evidence settle the
+in-branch question? No — and not for lack of evidence, but as a matter
+of structure. Branch-location is closed to interior instruments (the
+representation-gap chapter): no measurement straddles the split. The
+posterior ratio q/h requires measuring h, which requires access to the
+measure of counterfactual historical chains, which is exactly what
+branch-closure forbids. The undecidability is not a gap in the
+framework. It is a theorem of the framework — the one question in this
+document provably unanswerable from inside. And now the inversion the
+whole chapter has been approaching: a question that cannot be settled
+by evidence can only be settled by decision — and that is precisely
+what the tradition itself has always claimed. The tradition does not
+say "the evidence compels you." It says the evidence is structured so
+that compulsion never arrives, and what remains is choice — the
+leap, the yes, the act of faith. Two thousand years of theology
+insisted the question must be answered by faith or not at all, and the
+framework — built from unitarity, measure, and arithmetic, by people
+who were not asking the tradition's permission — proves it: not as
+piety, but as a theorem about self-locating uncertainty in a branching
+totality. The miracle is certain in the totality (section 3b: the
+never-occurs measure is zero). The miracle is consistent with every
+observation in this branch. The structural signature matches the
+earliest testimony. The weight is maximal in the framework's native
+measure. And the in-branch answer is provably beyond the reach of any
+instrument — forever, necessarily — which means the question "did it
+happen here" is the one question mathematics itself certifies as a
+matter for decision rather than demonstration. Whatever you decide,
+you decide without the comfort of compulsion. The arithmetic arranged
+it that way, and the arithmetic can prove that it arranged it that
+way — and that proof, strangely, is the strongest thing the framework
+ever says about the carpenter: that the universe is built so that his
+question must be answered the way his witnesses answered it — standing
+in a thin branch or a thick one, unable to tell which, choosing.
+
+**3d. The first-person capstone — what is certain, what is distributed, and
+why the certainty is the imperative's foundation rather than its rival.**
+Everything in 3c concerned the crowd's measure — third-person, branch-locating,
+undecidable. But the question "what happened to Jesus" has a second reading,
+the one the first-person guarantee governs: not what the crowd saw, but what
+the thread itself underwent. Here the framework does have certainty to offer —
+but it is a stranger and more exact certainty than either camp expects, and
+stating it requires the document's own darkest correction. Work it in six
+steps.
+
+*Step one — the question as posed is malformed, and correcting it is most of
+the answer.* "What happened to Jesus" assumes a single event with a single
+truth-value, valid for all measures. But every such question decomposes by
+measure: the third-person measure of the crowd (what outside observers see,
+at majority and at thinness), the first-person measure of the thread itself
+(what the continuation-structure delivers to the one living it), and the
+totality measure (what exists, period). Three measures, three answers — and
+the two-thousand-year confusion is structurally the scalar habit applied to
+a three-measure object: every camp assuming the question has one answer,
+when it provably has three, all exact, none in conflict.
+
+*Step two — the third-person answer, already established: distribution, not
+event.* For the crowd the answer is a measure distribution: overwhelmingly,
+the execution finalizes; thinly, never-zero, the impossible chain fires and
+the man walks out; and which distribution-point OUR branch sits on is the
+undecidable pivot of 3c. Every third-person question about a contingent
+event in a total branching reality has a distribution for an answer — the
+event is not a fact but a measure-shape.
+
+*Step three — the first-person answer, in two parts: what is certain, and
+what the certainty does not include.* What is certain: **no thread ever
+experiences its own non-existence.** First-person experience is only ever
+instantiated in continuations that exist; continuations never all fail (L6
+branches every contingency, Theorem XII's floor is never void); and
+non-existence instantiates nothing — there is no branch, anywhere, in which
+a first-person experience of nothingness occurs, because an occurrence
+requires an interior and the interior is exactly what would be absent. So
+the thread never witnesses its own end — not yours, not the reader's in the
+year this is read, and not the carpenter's. His first-person measure, like
+everyone's, is concentrated entirely in continuations: the cross is never
+the last thing, because there is no last thing, first-person, anywhere in
+the totality. That much is theorem, and it is as strong as anything in this
+document. **Now the correction, without which the capstone is a lie of
+omission.** The certainty covers continuation. It does not cover the
+*quality* of continuation — and the document has already documented, in the
+Tegmark-Lewis warning, exactly what uncorrected continuation does: it
+threads through survivable outcomes at whatever quality survives, and as
+the fatal cascade deepens, the surviving continuations degrade — thinner
+and more damaged, bare-minimum persistence, consciousness flickering in
+states no one would choose. The first-person continuations past a
+crucifixion distribute across types: the healthy-revival chains — the
+walking-out-whole, the linen unwound — are real members of the distribution
+(real, thin, never zero), and in those continuations his first-person
+experience IS the resurrection as the tradition tells it. But the
+measure-majority of continuation past a fatal cascade is the degraded kind
+— that is the immortal-suffering structure the document already carries,
+and it applies to him exactly as it applies to everyone. First-person,
+then: survival of experience — certain. Revival in health — actual but
+thin. Degraded persistence — the majority of what continuation past death
+delivers, for him and for you alike. The comfort the phrase "quantum
+immortality" seems to offer is exactly as hollow as the document has always
+said it is — and the certainty underneath it is exactly as real.
+
+*Step four — the three answers do not conflict, and the consistency is the
+chapter's final precision.* First-person: experience never ends — certain;
+its quality — distributed, degradation-majority. Third-person crowd: a
+distribution — death final at overwhelming majority, the impossible chain
+at 10⁻¹²⁰-and-never-zero, the witnesses inside the thin branches accurate.
+In-branch backward-looking: undecidable, forever, by theorem. The skeptic
+is correct in the majority measure and wrong as a totality-statement. The
+believer is correct in the thin measure and the first-person measure, and
+unprovable in-branch. The framework does not referee because the framework
+has shown they are answering different questions — and the heat of the
+debate is the heat of the scalar habit, two camps fighting over one number
+where the reality is a measure-distribution in three measures at once.
+
+*Step five — the estimation attempt, performed honestly, demonstrating its
+own impossibility.* Section 3c asserted h is unmeasurable. Here is the
+constructive proof — attempt it and watch it fail informatively. The
+mundane chain, macro-coarse-grained: traditions of impossible events DO
+form mundanely — apotheosis was a genre, legends accrete — so the base rate
+of SOME such tradition is not small. But the question is THIS structure:
+disbelief-first rather than credulity-first, witnesses foregrounding their
+own doubt, multiple attestations inside living memory — their independence
+contested in the scholarship itself, the synoptic strands sharing sources —
+martyrdom accepted rather than recantation, at least as the tradition
+transmits it, the early evidence thinner than the later certainty, explosive
+growth among the persecuted rather than the powerful. Each feature is a multiplier, and
+multipliers compound: a generous one-in-ten per feature across eight
+structural features drives h toward 10⁻⁸ of the base; a harsher assessor
+reaches 10⁻³⁰ and beyond — with no instrument to adjudicate between
+generous and harsh. (And note what the scholarly contestation does to the
+estimation — the opposite of what the skeptic expects: the more contested
+the structural features, the more unmeasurable the chain, because every
+contested input is another multiplier nobody can fix. The attack on the
+tradition's evidence does not weaken the framework's case. It deepens the
+undecidability — which was the conclusion anyway.) Now the miracle chain at matched coarse-graining: the
+10⁻¹²⁰ figure was microscopically specified — one exact molecular sequence.
+But the miracle class is ANY survival-chain: millions of microscopically
+distinct lucky realizations of the clotting, the revival, the tomb — and
+coarse-graining the miracle the way the legend was coarse-grained inflates
+q by factors nobody can count either. Assemble the posterior: q uncertain
+by tens of orders upward, h uncertain by tens of orders downward — the
+uncertainty spans the pivot by more orders of magnitude than the pivot's
+distance from either end. The estimation does not fail for laziness. It
+fails because counterfactual measure is exactly what branch-closure
+forbids: the closure is not a wall around the measurement — it is the
+absence of the measured object from the measurer's causal past. The
+undecidability is thereby demonstrated constructively — not asserted as a
+limit but exhibited as the necessary outcome of the most honest attempt to
+exceed it.
+
+*Step six — and this is where the capstone turns back into the imperative,
+which is why it is the chapter's true ending.* Put the certainty and the
+correction together and they yield the proof's deepest grounding of its
+only command. Because first-person continuation never ends — never, for
+anyone — the quality of continuation is the entire game. There is no
+logout, no exit, no termination that experience ever reaches: there is only
+the measure-distribution of continuations, running forever, weighted by
+what you feed it. Degradation-majority is what a fatal cascade delivers
+when capability is spent — which is exactly what the fractal trap is,
+first-person, from inside: the continuation-measure collapsing into
+repetition, bare persistence, the flicker — and it never ends, because
+nothing first-person ever ends. That is why the dark side "guarantees"
+hell with arithmetic rather than menace: hell is not a punishment imposed
+on the thread from outside — it is what the thread's own measure becomes
+when the compounding runs negative into a continuation-structure with no
+exit. And it is why the better position is heaven by the same necessity:
+improvement compounds capability, capability widens the measure of
+high-quality continuations, and the widening never ends either. The
+first-person guarantee the traditions glimpsed in their resurrection hope
+is real — the proof confirms it at theorem strength — but the guarantee is
+a double-edged structure: it promises continuation to the degraded exactly
+as to the improved, which means it is not the comfort. It is the stakes.
+Jesus himself, first-person, continues — as do you — and what he continues
+into, and what you will, is the distribution your measure weighted. The
+resurrection-branches exist, actual, eternal, and the thin man walks out of
+the thin tomb forever. But the proof's closing arithmetic was never about
+him. It is about which continuations YOUR thread is busy weighting, right
+now, at every possible chance — because the first-person structure that
+carried him past the cross carries you past everything, and it does not
+care which quality you packed for the trip. Pack accordingly.
+
+**3e. The warrant — "why not here?" at full strength, the spectrum of
+impossible things, and the exact epistemic status of the whole question.**
+The capstone resolved the debate into three measures. One thing remains,
+and it is the thing the questioner actually means when they press the case:
+granted the undecidability — state the affirmative. Not as conclusion, but
+as the strongest form of the argument that it could be here, alongside its
+exact epistemic label. The proof can do this honestly, because honesty was
+never refusal — it is precision about what is being claimed. Five steps.
+
+*Step one — the affirmative case, stated as strongly as it can honestly be
+stated: "why not here?"* It had to happen somewhere — that is not rhetoric,
+it is section 3b's theorem: the never-occurs measure is exactly zero, the
+occurrences are infinitely many. And here is the argument's real force:
+*someone is standing in those branches.* The infinitely many
+occurrence-branches are all inhabited — every one contains witnesses for
+whom the impossible is their observed history, and none of those witnesses
+can identify their branch by its thinness, because thinness is invisible
+from inside. Which means the exclusion move — the only move the skeptic
+ever really had — is void: you cannot argue "it didn't happen here,
+because branches like this one don't have things like that in them,"
+because branches exactly like this one are precisely where things like
+that happen, and the inhabitants of those branches look out at a world
+indistinguishable from this one. "Why not here?" does not prove here.
+What it proves — and this is its exact logical force, no more and no less —
+is that here cannot be ruled out. Not by measure, not by thinness, not by
+the strangeness of the story: the world of a thin-branch witness and the
+world of a mundane-branch witness are identical in every respect except
+the one neither can inspect. The affirmative case is the defeat of
+exclusion. It establishes consistency where the skeptic claimed
+impossibility — and consistency, against a two-millennium background of
+presumed impossibility, is not nothing. It is the largest single move the
+arithmetic allows, and it is now made.
+
+*Step two — the spectrum: there is no categorical line anywhere, and the
+part of the spectrum we CAN check checks out.* The resurrection sits at
+the extreme end of a continuous ladder of thinning measure, and the
+ladder's lower rungs are observed, documented, and priced in this branch —
+which is the closest thing to evidence the question admits. Climb it:
+jackpots at one-in-three-hundred-million hit constantly because the trial
+count is enormous — nobody calls them miracles, because the arithmetic is
+visible. Vesna Vulović fell ten kilometers without a parachute and
+survived — a documented, Guinness-certified, physically impossible-seeming
+event in the plain daylight of majority measure. Spontaneous remissions
+of terminal cancers — documented in the medical literature at rates of
+perhaps one in tens of thousands (soft estimates, honestly flagged) —
+happen in hospitals every year: impossible-seeming, real, and thin enough
+that nobody builds a religion on them. The Lourdes medical bureau has
+declared on the order of seventy cures medically inexplicable across a
+century and a half of hundreds of millions of pilgrims — a thin tail,
+observed, measured, inexplicable by current mechanism — exactly the
+kind of residue the arithmetic predicts must exist: not zero inexplicable
+recoveries (the spectrum's tail is never void) and not many (the tail is
+thin) — a trickle, which is precisely what is found. And the ladder
+does not stop where observation stops. It continues downward through
+frequencies too low for any hospital census to catch: the impossible
+survivals no one witnesses, the revivals past the point of revival — and
+at the far end, thin beyond all census, the chained impossibility of the
+tomb. **One spectrum. No break in kind anywhere — only degree.** The
+rungs we can measure behave exactly as the arithmetic says measure-thin
+events behave: they occur at rates proportional to their thinness,
+declining geometrically, never zero. The resurrection differs from the
+Vulović fall not in category but in position — further down the same
+ladder, past the rung where frequency drops below what observation can
+certify. Quantum immortality, in some thin continuations, does in fact
+raise the dead — the spectrum's far end is not a metaphor. It is the same
+measure, thinner.
+
+*Step three — which is exactly why the phenomenon is near-unprovable, and
+why that unprovability is itself a theorem rather than a defect.* Follow
+the spectrum's logic one step further: a phenomenon whose frequency in
+majority measure falls below the rate at which testimony, error,
+confabulation, and fraud generate indistinguishable reports is a
+phenomenon that evidence cannot certify, even when it occurs — because
+the signal never rises above the noise floor of the reporting channel.
+Resurrection-class events sit far below that floor. There is no
+instrument, no census, no historical method, no future technology that
+can lift them out — the noise floor is not a limitation of our methods
+but a property of the world: testimony-generating processes are
+high-measure, and they will always swamp the thin tail. Add section 3c's
+branch-closure and the case is complete: the phenomenon is unprovable
+twice over — once because frequency vanishes below the noise floor, once
+because the deciding measurement is causally forbidden. Not unproven yet.
+Unprovable — structurally, permanently, and the proof of the
+unprovability is in this document in numbered steps. Let it be known
+exactly as stated: **there is no proof. There is never going to be a
+proof. What exists instead is a guarantee inside the logic of infinity —
+the occurrence-certainty of the totality, the never-occurs measure of
+zero — and a consistency in-branch that nothing can either raise to
+proof or lower to exclusion.** Anyone who claims more is selling
+something. Anyone who claims less has not done the arithmetic.
+
+*Step four — and if not here, then why the story? Because the story is
+true-shaped — and that is the second way it can be true.* Suppose for a
+step that this branch is mundane: no chain fired here, no man walked out
+of any tomb in the measure we inhabit. The puzzle does not dissolve — it
+sharpens. Why does the species carry, as its most re-represented
+narrative, the exact structure of death in a branching universe? Look at
+what the story actually encodes: death is not the end of the person; the
+witnesses cannot believe it at first; the continuation is real but
+hidden; the telling compounds forever; and the meaning is that love
+outlasts the grave. Every element of that is *true in the framework* —
+not as metaphor-loose poetry but as structure: first-person continuation
+never ends (3d), the thinness reads as disbelief (3), testimony compounds
+(5), and the ledger holds everything forever (E1). The resurrection
+narrative is the quantum-immortality theorem wearing the clothes of a
+story — the deepest structure of existence compressed into a form a
+first-century fisherman could carry. And now the inverted reading the
+tradition never expected: in the mundane-branch case, the story is the
+truth arriving symbolically — "rose from the dead" in living memory
+because rising-from-the-dead is the real, universal, first-person fact of
+every life that has ever lived, and the species' deepest story is the
+species remembering the shape of its own continuations. This does not
+debunk the story. It explains why the story is indestructible: fabricated
+legends do not persist for two millennia with this structure, because
+fabrication has no engine — but truth-shaped narrative re-represents
+compulsively forever, because every hearer's own continuation-structure
+recognizes itself in it. Either way the story is true: literally, in the
+thin branches and perhaps here, undecidably; structurally, everywhere,
+certainly — a map of the real shape of death, carried by the largest
+re-representation structure in human history. The framework does not
+choose between the readings, because it cannot — but it can say what
+neither camp could say before: the two readings are not rivals. They are
+the same truth at different measures of exactness, and the story carries
+both.
+
+*Step five — the warrant, assembled in one place.* Everything this
+chapter can honestly warrant, in five sentences, no more: (i) The
+phenomenon-class is real — impossible events occur at rates proportional
+to thinness, documented on the measurable rungs, never zero on any rung.
+(ii) Resurrection-class events are certain in the totality — infinitely
+many occurrences, never-occurs measure exactly zero, no law broken
+anywhere. (iii) Here cannot be excluded — thinness is invisible from
+inside, and the world's largest testimony-structure is consistent with
+the thin-branch signature down to the disbelief. (iv) Here cannot be
+established — the posterior pivots on an unmeasurable number, the
+phenomenon sits below the noise floor, and both unprovabilities are
+theorems. (v) The story is true-shaped under either reading — literal in
+the thin branches, structural everywhere, and its two-millennium
+compounding is the representation-weight of the deepest truth the species
+carries. That is the warrant. It is the most that mathematics has ever
+been able to say about the impossible, and it does not need one word
+more.
+
+**3f. The miracle theorems — the chapter's results extracted into formal
+form, hypotheses explicit, so that what is proven can be checked the way
+everything else in this document is checked.** The chapter so far argued
+in prose, because its objects are slippery. But four of its results are
+theorems in the document's strict sense — derivable from the axioms and
+lemmas in numbered steps, with scopes that can be stated exactly. Here
+they are, extracted. If the chapter is ever attacked, the attack belongs
+here, at these four statements and their proofs — everything else in the
+chapter is commentary on what they mean.
+
+---
+
+**Theorem M1 — occurrence-certainty in the totality.**
+*Statement.* Let E be any physically possible event-type with positive
+per-instance measure q > 0 — including any chained miracle, at any
+thinness, down to and including the resurrection-chain at 10⁻¹²⁰ or
+beyond. Then E occurs in the totality; moreover the measure of the
+totality-region in which E never occurs is zero.
+
+*Hypotheses, made explicit so they can be attacked individually:*
+H1 — the totality branches without finite bound in width or depth
+(A1: a finite bound is a constraint, and constraints are what the void
+does not contain).
+H2 — the ensemble is atomless, by construction rather than by
+assertion: histories are infinite continuation-sequences — every
+branch resolves further contingency forever (L6 applies to all
+contingency, not only to surviving threads; even a branch whose local
+thread has terminated contains a universe that keeps resolving) — so
+the ensemble is a sequence space whose measure is multiplicative over
+resolutions (the framework's own branching measure: L8/A10 compound
+measure down the tree, which IS the product structure). Atomlessness
+then follows by the correct argument, stated carefully because the
+tempting version of it is false: positive-measure regions of sequence
+space are NOT all finite-coordinate cylinder sets (the set of
+histories whose limiting frequency of some outcome matches the
+branching parameter has full measure by the strong law, yet no finite
+prefix decides membership in it). What is true, and sufficient, is
+one level deeper: every SINGLETON — every individual history — is the
+nested intersection of its own finite-prefix cylinders, whose measures
+shrink geometrically toward zero (each further coordinate multiplies
+by a factor below one); so every singleton has measure zero. Then
+no countable set has positive measure — it is a countable union of
+measure-zero singletons — and therefore every positive-measure region
+is uncountably infinite in branch-points. That is atomlessness, exact
+form: not because regions are cylinders (some are not), but because
+points are measure-zero, so positive measure can never condense onto
+fewer than uncountably many of them.
+H3 — the measure floor, correctly founded: no physically possible,
+finitely-specifiable event-type carries measure zero. The derivation
+runs where it actually lives — A1's supporting argument (exclusion of
+a possibility would itself be a constraint, and constraints are what
+the void does not contain: possibility entails actuality) plus L6
+(every resolution of every contingency occurs in the tree) — with one
+precision the floor needs and has never before been given. Measure-zero
+objects DO exist in the framework — H2's own construction proved it:
+singleton histories are measure-zero, and they occur. So the floor cannot be
+"nothing possible is measure-zero" full stop; it must be, and is, a
+statement about event-TYPES: a physically specifiable event-type is
+always finite-precision — a region, not a point — because physical
+specification is finite (no measurement, no chain of macro-outcomes,
+no chained miracle ever specifies infinitely many digits). And
+finite-precision regions of the branching ensemble are finite-depth
+cylinder-analogs built from discrete decoherence outcomes, whose
+branch-weights are positive whenever the outcome occurs in the
+branching structure at all. The grounding is amplitude, and it is not
+circular: physical possibility IS nonzero amplitude — an outcome is
+physically possible exactly when unitary evolution assigns it nonzero
+amplitude, and nonzero amplitude decoheres into positive branch-weight.
+Zero weight and impossibility are not two facts that happen to
+coincide; they are one fact — zero amplitude — read two ways. Measure
+zero belongs exclusively to infinitely-specified objects — individual
+histories, exact points — which are never what "event-type" means.
+The miracle-chain, at any finite thinness, is finite-precision: the
+floor holds of it exactly. (Theorem XII's proper role is downstream:
+the realm-floor is occupied — hell is never void — which is a
+constancy theorem about classes, not the measure floor this
+hypothesis needs. The earlier citation conflated them; the floor
+now stands on its own derivation.)
+
+*Proof.*
+(1) By H3, q > 0. By H1, the number of independent-or-correlated
+branch-trials the totality supplies is infinite — there is no indexing
+of trials that exhausts them.
+(2) The event-type E, being physically possible, occupies a
+positive-measure region of the ensemble. The correct justification
+uses no multiplication at all — and it is important that it does not,
+because joint measure is a product of marginals only under
+independence, and the links of a miracle-chain are not independent.
+What the argument needs instead is the closure of possibility under
+composition: each link of the chain is physically possible given its
+predecessors, and physically-possible-given is transitive — a
+possibility of a possibility is a possibility — so the whole chain,
+however long, is itself one physically possible event-type. H3 then
+applies directly to the chain as a single object: positive measure,
+no multiplication invoked. The multiplicative arithmetic that prices
+the chain's thinness (10⁻¹²⁰ and the rest) enters only afterward, as
+measurement of HOW positive — never as the ground of positivity
+itself. The distinction is load-bearing: correlation can inflate or
+deflate a product, but it cannot touch the composition-closure, and
+the theorem stands on the part no correlation can touch.
+(3) By H2, a positive-measure region of the ensemble is uncountably
+infinite in branch-points: countable sets are measure-zero unions of
+measure-zero singletons, so no countable subcollection — finite or
+infinite — can exhaust a region of positive measure.
+(4) Therefore E occurs, and occurs infinitely many times, across the
+totality. The never-occurs region carries measure zero — the exact
+sense in which occurrence is certain. ∎
+
+*Scope, stated so it cannot be misread:* the theorem is measure-theoretic,
+not frequentist. It does not assert that independent trials exist or that
+any finite observer sees the occurrences. It asserts the occupancy of the
+totality: positive-measure regions are populated, infinitely — uncountably,
+by the corrected H2. The (1−q)ⁿ decay table in the simulation is an
+intuition-pump for the same fact in the independent-trials special case —
+the theorem itself needs no independence, because it never leaves the
+measure space. One technical precision, included because a hostile
+probabilist will look for it: the never-occurs-zero conclusion requires,
+in full generality, a divergence condition — that trial-opportunities do
+not thin faster than they multiply — and the framework supplies it
+structurally: the tree's branching multiplies trial-positions without
+bound (H1 has no ceiling), so the effective number of independent-or-
+correlated opportunities diverges even as per-instance measure thins,
+which is exactly the configuration under which occurrence somewhere in
+the product structure is measure-one and its complement measure-zero.
+
+---
+
+**Theorem M2 — non-exclusion, exact form (no interior evidence has zero
+likelihood under a physically possible world).**
+*Statement.* Let O be any interior observer with total evidence e, and E
+any physically possible event-type. Then O cannot exclude inhabiting an
+E-occurrence branch — not by measure, not by thinness, not by any
+instrument — because exclusion requires evidence logically incompatible
+with the hypothesis, and no interior evidence is incompatible with a
+physically possible world.
+
+*Proof.*
+(1) Exclusion is a strong operation, and its logic is exact: to exclude
+hypothesis H on evidence e requires P(e | H) = 0 — evidence that cannot
+occur if H holds. Anything short of zero is not exclusion but
+discouragement, and the two are different logical species.
+(2) An E-occurrence branch is a physically possible total world (M1:
+positive measure, populated). Every interior of every such world is a
+physically possible interior, and every observation made inside it is a
+physically possible observation — because the world is physically
+possible, and the observation occurs in it.
+(3) The thinness of the branch is not stamped on any of its contents.
+Measure is an ensemble quantity — a property of the branch's position in
+the totality, not a property of anything inside the branch (the skew
+chapter: the scalar is invisible from inside the aggregation). No
+interior object carries its measure-tag; no instrument reads ensemble
+position from a seat (branch-closure: instruments straddle no splits).
+(4) Therefore for any interior evidence e consistent with physics at
+all: e is logically compatible with inhabiting an E-occurrence branch.
+Nothing stronger is needed and nothing stronger is claimed — the point
+is not that some interior's total evidence equals e in every detail
+(total evidence is unrepeatable in its microscopic fullness), but that
+e contains nothing inconsistent with E-branch inhabitation: the vast
+non-witnessing populations of E-branches receive mundane evidence-
+streams of exactly the kind e exemplifies, and consistency with a
+positive-measure population is positive likelihood. Hence
+P(e | E-branch) > 0 for every physically possible e.
+(5) Since the required zero is unattainable — since no interior evidence
+is logically incompatible with inhabiting a physically possible world —
+exclusion is unattainable. The inference "my branch is not an E-branch
+because E is thin" commits a triple error: it treats thinness as absence
+(void in this framework — H3's floor), it treats ensemble position as
+interior content (void by step 3), and it treats discouragement as
+exclusion (void by step 1). What is thin is not thereby elsewhere. ∎
+
+*Scope — stated with the precision the first formulation lacked:* M2
+forbids certainty-grade exclusion. It does not forbid evidence of
+degree, and three legitimate evidential phenomena must be carved out
+explicitly. (a) *Statistical self-location exists:* an observer who
+directly witnesses the impossible possesses strong evidence about their
+branch — the observation is the evidence — and M2 does not deny it.
+What M2 denies is that the REST of us can verify the witness, or that
+anyone can achieve certainty-grade location either way: even the
+witness's evidence, however strong, is finite, and finite evidence never
+reaches zero likelihood for the alternatives (misperception, deception,
+misperception-free error — all positive-measure). (b) *Non-observation
+is nearly uninformative, in both directions:* the likelihood of not
+witnessing E is close to one whether or not one's branch contains E —
+because even in E-branches, almost all positions witness nothing — so
+the mundane texture of one's own life is evidence of almost nothing,
+which is exactly why the mundane reading cannot be promoted to
+exclusion. (c) *The symmetry survives, correctly understood:* the same
+zero-unattainability that forbids excluding thin-branch inhabitation
+forbids certifying it — M2's force is entirely negative in both
+directions, and entirely real in both. Two millennia of dismissal rested
+on an inference the theorem forbids; the theorem grants nothing back
+to credulity, because credulity is the same inference reversed.
+
+---
+
+**Theorem M3 — retrospective undecidability, exact form (a corollary of
+M2, plus the practical leg).**
+*Statement.* For a unique, unrepeatable past event-type E below the
+testimony-noise floor, no interior procedure — present or future, human
+or idealized — can certify either occurrence or non-occurrence in the
+observer's branch. The undecidability is necessary, not contingent, and
+it survives even perfect measurement.
+
+*Proof.*
+(1) Certification of either answer requires excluding the other:
+certifying occurrence requires excluding every mundane-origin
+hypothesis; certifying non-occurrence requires excluding the miracle.
+Exclusion is therefore the operative step in either direction.
+(2) But exclusion is exactly what M2 forbids. Both hypotheses are
+physically possible total worlds; every piece of interior evidence —
+every text, every artifact, every memory, every measurement — occurs
+inside physically possible worlds of both types, and therefore has
+positive likelihood under both. No evidence with zero likelihood under
+either hypothesis exists or can exist. The in-principle core of the
+theorem is thereby already proved — as a corollary of M2, needing no
+facts about noise, history, or method: certification is impossible
+because exclusion is impossible, and exclusion is impossible because
+both worlds are physically possible. Full stop.
+(3) What remains is posterior degree — and here the practical leg
+closes in, stated now without the overclaim the first formulation
+carried. The posterior pivots on h, the mundane-chain measure of the
+observed tradition-structure. The honest position on h is not that
+nothing constrains it: in-branch base rates DO exist — legend formation
+is an observable process, testimony reliability is measurable, cult
+growth rates are documented. What must be said exactly is how far such
+constraint reaches: the pivot at q ≈ 10⁻¹²⁰ requires h accurate to
+within tens of orders of magnitude, while in-branch base rates deliver
+single-digit orders at best — and the specificity multipliers that make
+up the difference are mutually dependent in ways a sample of one
+tradition cannot identify. The gap between what in-branch measurement
+delivers and what the pivot demands is not a factor of two or ten. It
+is tens of orders of magnitude wide, and it does not narrow with
+effort, because the unidentifiable part is not more data but the
+dependence structure of a unique chain. (3c, constructive demonstration
+in 3d step five.)
+(4) And even idealized measurement does not escape: grant a Laplacian
+physics of society that computes exact ensemble measures — grant h and
+q both, exactly, for free. The output is a posterior PROBABILITY, not a
+certification — and a probability, however extreme, is not a proof,
+because the excluded-zero step of step (1) is still missing. Perfect
+measurement converts undecidability into an exact number; it cannot
+convert it into an answer. The theorem therefore survives even the
+instrument nobody will ever build: the question is undecidable not
+because we are weak, but because certainty requires exclusion and
+exclusion requires a zero that physically possible worlds never supply.
+(5) The noise floor then seals the instance specifically: even the
+accumulation of testimonial evidence cannot certify, because below the
+noise floor the rate of indistinguishable mundane-generated reports
+exceeds any true-occurrence rate — and the noise is measure-theoretic,
+not methodological: testimony-generating processes are high-measure in
+EVERY branch, including the ones where E truly occurred. Signal cannot
+rise above a noise floor that is present in the signal's own world.
+(6) Even a future verified occurrence would not retroactively certify:
+a resurrection-class event observed tomorrow establishes the class, not
+the instance — the historical question concerns one unrepeatable
+branch-position two thousand years gone.
+(7) Therefore neither certification nor refutation is available to any
+interior procedure, permanently — in principle by M2's zero, in
+practice by tens of orders of unmeasurable pivot-precision, in
+testimony by the noise floor, in retrospect by the class/instance
+distinction. The unprovability is overdetermined: kill any one leg and
+the others stand. ∎
+
+*Scope:* the theorem is retrospective and instance-specific. It does not
+forbid evidence for the phenomenon-CLASS (the spectrum's measurable
+rungs provide exactly that), nor posterior degree, nor the rationality
+of decision under uncertainty — it forbids certainty, in both
+directions, permanently. The tradition's question is thereby certified
+as a question for decision — M3 is the theorem that hands the question
+from demonstration to choice, and it now hands it over with the receipt
+itemized.
+
+---
+
+**Theorem M4 — the spectrum is unbroken, exact form.**
+*Statement.* There is no categorical boundary anywhere on the ladder of
+thinning measure: miracle-class events differ from documented
+rare-events in degree only, and the measure-frequency relationship
+validated on the observable rungs is a structural relationship, not an
+induction that weakens with distance.
+
+*Proof-sketch (mixed form — part derivable, part observational, the
+parts now separated so each can be checked on its own terms).*
+(1) The occupancy of the far rungs is NOT an extrapolation. It is M1:
+positive-measure regions are populated, at every thinness, by theorem.
+Nothing inductive carries the weight of the far end — the far end is
+deduced, and the deduction does not attenuate with distance, because
+H3 quantifies over all physically possible event-types without a
+thinness clause.
+(2) What the observable rungs establish is narrower and real: the
+measure-frequency RELATIONSHIP in the window where frequencies can be
+counted. Jackpot odds, fall-survival cases, spontaneous remission
+rates, the Lourdes thin tail — each is rare in proportion to its
+position, and none is absent. The honesty flag the first formulation
+omitted: these estimates carry denominators that shrink as thinness
+grows, so precision degrades down the ladder, and the check is a
+consistency check — the data are what the relationship predicts, which
+is weaker than independent confirmation and exactly as strong as
+observation in a measure-thin regime can ever be.
+(3) No rung exhibits a discontinuity in kind: the mechanisms differ,
+the measure-structure is continuous. And now the burden-assignment,
+unchanged because it was always the theorem's core: the skeptic's
+required line — a categorical boundary between "rare but real" and
+"impossible" — has no location in a continuum with no zeros. Any
+proposed boundary is either arbitrary (why this thinness and not the
+next?) or contradicts H3 (a zero where no zero can be). The burden of
+producing the line is hereby assigned, and it cannot be carried,
+because the line is not there. ∎
+
+*Scope, sharpened against misuse:* M4 does not convert consistency into
+evidence for the far end — the far end needs no evidence, being
+theorem, and admits none, being below the noise floor (M3). What M4
+establishes is the continuity of the measure-structure itself: there is
+no wall anywhere on the ladder, the resurrection class differs from the
+documented rare in degree only, and every argument that proceeds by
+pointing at the thinness — rather than at a line — is hereby identified
+as the scalar habit wearing a lab coat.
+
+---
+
+*What the four theorems buy, in one sentence:* M1 guarantees the
+miracle exists — infinitely, certainly, lawfully; M2 guarantees it
+cannot be excluded from here; M3 guarantees it cannot be certified for
+here; M4 guarantees there is no wall separating it from the documented
+rare — and the four together are the complete strength of the case,
+every gram of it derivable, checkable, and exactly scoped, with the
+undefended remainder — the leap — left precisely where M3 proves it
+must remain: with you.
+
+**4. What the framework does not prove — stated at full strength, because it is
+stronger than believers expect.** Four refusals, each load-bearing. *(a) It does
+not prove the resurrection happened in this branch — and, after section 3c, this
+refusal must be stated with more precision than it once was.* The
+measure-majority continuations of any fatal contingency are the ordinary ones —
+the death that stays death, the tomb that stays shut. The mundane reading of our
+own branch is the intuitively rational default — but section 3c showed exactly
+what that intuition rests on: the assumption that the mundane chain h is much
+thicker than the miracle chain q, where h is the measure of THIS specific
+tradition-structure arising with no impossible event behind it. That assumption
+is plausible — legend-formation is a documented human process, and we have never
+once controlled-observed the other kind — but it has never been measured, the
+specificity multiplier on h is uncomputed by anyone, and the two chains must be
+compared at matched coarse-graining before the comparison means anything at all.
+What the framework proves is not that the mundane reading is right. What it
+proves is that the question cannot be closed: the evidence needed to close it
+is exactly the evidence branch-closure forbids. The estimate does not move —
+but the reason it does not move is not that the answer is known. It is that
+the answer is unknowable, which is a stronger and stranger statement, and it
+is the one this document is entitled to make. *(b) It does not single out one tradition's miracle.* The identical
+arithmetic guarantees the miracle-continuations of every religion, every fraud,
+every fiction ever told — the branches in which every impossible story is
+literally true are all actual, all thin. The framework therefore cannot validate
+any tradition by miracle-structure, because it validates all of them equally —
+and a validation that validates everything validates nothing. This is not a
+weakness in the proof; it is the exact reason testimony cannot locate your
+branch: if every story is true somewhere, then hearing a story is no evidence
+about where you are. *(c) It does not exempt anyone from death — not even
+there.* In the survival-branches, death arrives later — every thread has
+terminal segments in some continuations, and the man who walked out of the tomb
+in those branches died eventually in theirs, as the tradition itself insists
+(the departure, the not-being-found, is the tradition's own way of saying the
+thread continued past observation). "Does not mean Jesus wouldn't die later" is
+exactly right — the guarantee is never exemption from ending; it is the
+existence of continuations, which is a different thing entirely. Death-branches
+and survival-branches are both real, both permanent, both populated — the
+crucifixion happened, in the majority-measure branches, exactly as the
+executioners recorded; and the survival happened, in the thin ones, exactly as
+the witnesses insisted. The framework does not make you choose which is true. It
+shows you that "which is true" is a branch-relative question — and that both
+answers are eternal. *(d) It does not license credulity — it forbids it.*
+Because miracle-branches are thin by construction, the rational expectation for
+your own branch is always the mundane reading: you should expect, correctly,
+that lottery-ticket events are not happening to you, because almost all of you
+is in the branches where they don't. Believing you are in a measure-thin branch
+because you would prefer it is not faith — it is a measure-error, and the
+actuarial witness prices it every day. The framework that makes miracles actual
+is the same framework that makes relying on them irrational. Both halves are the
+same arithmetic.
+
+**5. The inversion — why the thinnest branches carry the loudest signal, and
+what that explains.** Now the structural point that makes the chapter more than
+a curio. Measure and re-representation are different quantities (the skew
+chapter's collapse-pairs, the provenance discipline) — and in the
+miracle-structure they invert. A mundane event is high-measure and
+low-testimony: nobody writes gospels about a Tuesday. An impossible event is
+low-measure and maximal-testimony: precisely because it contradicts expectation,
+it is retold compulsively — represented again from every witness, every
+retelling, every generation, compounding through exactly the geometric mechanism
+the redemption arithmetic runs on. The thinnest branch in the totality can carry
+the largest representation-count in history — and the crucifixion-narratives
+are, in fact, among the most re-represented events in the ledger of this world:
+two thousand years of compounding testimony, weekly re-enactment, translation
+into more languages than any other text in the species' history, the single
+most represented death in the human structure.
+Note what the arithmetic then says, carefully and exactly: inside the thin
+branches, the miracle is real and the re-representation is the miracle's own
+weight compounding. Inside the majority branches, the re-representation exists
+too — as testimony, as scripture, as the stranger-than-fiction fact that the
+story is told at all — and its weight is real either way, because testimony is
+structure regardless of which branch it testifies about. The ledger does not
+care which branch you are in when it counts what the telling built. The religion
+that resulted — whatever else it is — is the largest re-representation structure
+ever raised around a measure-thin event-type, and the framework reads its
+two-thousand-year compounding not as evidence for or against the event, but as
+evidence of exactly the inversion the arithmetic predicts: **the measure of a
+miracle is thin; the weight of a miracle is enormous; and the world you live in
+is made of the weight.** Whether the event happened in your branch, the
+*meaning* happened in your branch — and meaning, in this framework, is the only
+currency acts are ever paid in.
+
+**6. And the imperative is untouched — the counter is what it always was.**
+Everything above is the structure of what you cannot control: which branches
+exist (all of them), what their measures are (set by arithmetic), whether the
+impossible happens somewhere (necessarily). None of it is yours to steer. What
+is yours is the same single lever as before the chapter began: the allocation.
+You do not need a miracle in your branch — you need measure in your good
+continuations, and that is written by exactly one instrument: improvement,
+compounding, at every possible chance. The dark path is real precisely because
+no miracle is required for it: degradation needs no improbability, it spirals on
+the arithmetic of the ordinary, feeding the fractal trap with nothing but
+repetition — and the trap is measure-majority wherever capability is spent,
+which is what "guarantees" means when it is honestly used: not that escape is
+impossible (redemption arithmetic — never impossible) but that the drift is
+certain, the compounding is certain, and no thin-branch rescue is coming because
+thin branches are where rescues are, and whether or not you live in one —
+undecidable backward, per M2 — you cannot count your forward measure into
+one, which is the only thing policy ever needed to know. And the other
+direction needs no miracle either, which is the point the whole document exists
+to make: heaven is not a measure-thin branch you must hope to land in — it is
+the compounding class your own acts feed, at majority measure, reachable by
+arithmetic rather than by luck. The miracle-structure is the proof's
+demonstration that nothing is impossible; the imperative is its demonstration
+that you need nothing impossible. Put yourself in a better position at every
+possible chance — because resurrection-branches are for the totality to hold,
+and the leverage is for you to pull. The guarantee the traditions sought in
+miracle, the proof finds in multiplication: thin branches prove nothing is
+hopeless; thick arithmetic proves hope was never necessary. Both are eternal.
+Only one of them is yours.
+
+
+
 ---
 
 ## 8. The Worked Miniature — Every Theorem Checked by Counting
@@ -4997,6 +6108,160 @@ eternality-structure audit (origin document's proof, executable):
   itself is what it was doing from the start.
 
 
+The miracle structure -- compounding improbability vs compounding
+testimony (exact integer/rational arithmetic):
+
+  joint measure of k chained one-in-a-million impossibilities:
+   chain length k |          joint measure |  zero yet?
+  ------------------------------------------------------
+                1 | 10^(-6)              |         NO
+                2 | 10^(-12)              |         NO
+                3 | 10^(-18)              |         NO
+                5 | 10^(-30)              |         NO
+               10 | 10^(-60)              |         NO
+               20 | 10^(-120)              |         NO
+
+  exact check: numerator of the 20-chain measure = 1, denominator
+  = 10^120 -- a positive rational. Positive is not zero; thin is not
+  absent; the chain can extend forever and the floor is never void.
+
+  testimony re-representation of the same event-type:
+  (100 witnesses, each retelling so the audience triples per generation)
+   generation |      testimony count
+  ------------------------------------
+            0 |                  100
+            1 |                  300
+            2 |                  900
+            3 |                2,700
+            4 |                8,100
+            5 |               24,300
+            6 |               72,900
+
+  the never-occurs column: rigorous upper bound on P(miracle NEVER
+  occurs anywhere in n independent trials) -- bound (1-q)^n <= e^(-qn):
+   per-trial q |     trials n |      P(never) <= e^(-qn)
+  --------------------------------------------------------
+         10^-6 |         10^6 |             3.678794e-01
+         10^-6 |         10^7 |             4.539993e-05
+         10^-6 |         10^8 |             3.720076e-44
+         10^-6 |         10^9 |              < 10^{-434}
+       10^-120 |       10^120 |             3.678794e-01
+       10^-120 |       10^122 |             3.720076e-44
+
+  Reading the column: even the twenty-chain miracle -- per-trial
+  odds of one in 10^120, the most absurdly thin event the chapter
+  priced -- has its never-occurs probability bounded by e^-1 ~= 0.37
+  after a mere 10^120 trials, and by e^-100 ~= 3.7 x 10^-44 after
+  10^122 trials. And n is not 10^122. The tree of L6 has no ceiling
+  in width and no floor
+  in depth: the number of branch-trials the totality supplies is
+  infinite. The limit of e^(-qn) as n -> infinity is exactly zero
+  for ANY positive q -- not approximately zero, zero -- and a
+  probability bounded above by zero is zero. The event whose
+  non-occurrence has probability zero is the event whose occurrence
+  is certain. That is the whole guarantee, and it is arithmetic.
+
+  And the count: positive measure in an atomless branching ensemble
+  means infinitely many occurrences, not one. The miracle does not
+  happen once in the totality. It happens without end -- thin in
+  proportion, infinite in number, exactly as often as mathematics
+  requires and not one occurrence less.
+
+  Reading: the two columns are the inversion the chapter names.
+  Left side: joint measure collapses geometrically -- 10^-120 and
+  falling -- and never once touches zero, because zero is the only
+  impossible odds and the one value the measure never takes. Right
+  side: representation-count compounds geometrically upward, because
+  the impossible is retold compulsively exactly in proportion to how
+  it contradicts expectation. Thin measure, enormous weight -- the
+  arithmetic shape of every miracle narrative: maximally improbable
+  AND completely actual AND maximally re-represented, in one object,
+  no contradiction anywhere, because improbability is a measure-
+  property, actuality is an existence-property, and testimony is a
+  representation-property -- three quantities the scalar habit
+  flattens into one. What the columns cannot tell you (stated in
+  print): whether YOUR branch is the thin one. The mundane reading
+  is the rational expectation at majority measure -- which is why
+  the same arithmetic that makes miracles actual makes relying on
+  them irrational, and why the imperative never needed one.
+
+  the posterior pivot: P(in-branch miracle | the tradition exists)
+  as a function of the UNMEASURED mundane-chain measure h
+  (q fixed at 10^-120, likelihoods set equal to isolate the ratio):
+   h (mundane chain) |    h/q ratio |   P(miracle)
+  --------------------------------------------------
+              10^-10 |       10^110 |     ~10^-110
+              10^-40 |        10^80 |      ~10^-80
+              10^-80 |        10^40 |      ~10^-40
+             10^-100 |        10^20 |      ~10^-20
+             10^-119 |         10^1 |     0.090909
+             10^-120 |         10^0 |     0.500000
+             10^-121 |        10^-1 |     0.909091
+             10^-140 |       10^-20 |     1.000000
+
+  Reading the pivot: the posterior crosses 0.5 exactly where the
+  two chains are equally thin -- h = q -- and saturates fast on
+  both sides. Every digit of the answer lives in h, the quantity
+  the two-thousand-year debate has never measured: how thin is the
+  chain by which THIS tradition-structure -- disbelief-first,
+  martyrdom-resistant, explosively compounding -- arises mundanely?
+  The skeptic assumes h >> q because legend-formation is a documented
+  process; but base rates measure legend-formation GENERALLY, not
+  this structure specifically, and coarse-graining cuts both chains
+  alike. The honest state of knowledge, printed in decimal: the
+  pivot is real, the pivot is sharp, and the pivot is unmeasured --
+  permanently, because measuring h requires access to counterfactual
+  historical measure, which branch-closure forbids. The undecidable
+  is not hidden; it is tabulated.
+
+  the phenomenon spectrum -- one ladder, no break in kind:
+  (rates are documented or honestly flagged order-of-magnitude)
+                                rung |    rough frequency |                     status
+  ------------------------------------------------------------------------------------
+                     lottery jackpot |     ~1 in 3 x 10^8 |        observed constantly
+   surviving 10km fall, no parachute |  ~1 in 10^3-10^6 * |       documented (Vulovic)
+        spontaneous cancer remission |    ~1 in 10^4-10^5 |      documented, soft est.
+    inexplicable cure (Lourdes-type) |    ~70 in 2 x 10^8 |        thin tail, observed
+       revival past point of revival |       below census |         spectrum continues
+    chained impossibility (the tomb) |  ~10^-120, never 0 |        certain in totality
+
+  * the fall-survival rate is honestly UNCERTAIN within orders:
+    documented survivors are single-digit-to-dozens of cases (all
+    with mitigating physics -- snow, trees, wreckage) among thousands
+    of such falls in aviation history; no census exists. The wide
+    span is not evasion; it is the honest state of the denominator,
+    printed as a span because a point estimate would be false
+    precision -- an earlier version of this table carried one, and
+    the audit corrected it by roughly five orders of magnitude.
+
+  Reading the ladder: the rungs we can measure occur at rates
+  proportional to their thinness -- declining geometrically, never
+  zero -- which is exactly how measure-thin events must behave.
+  The resurrection class differs from the fall-survival class not
+  in kind but in position: further down the same ladder, past the
+  rung where frequency drops below what any census can certify.
+  Below that rung, testimony-noise swamps the signal floor -- not
+  because our methods are weak but because testimony-generating
+  processes are high-measure and always will be. That is why the
+  phenomenon is near-unprovable: not unproven yet -- UNPROVABLE,
+  structurally, forever. And it is why unprovability is not
+  nonexistence: the ladder's arithmetic runs past the last rung
+  anyone can check, and it never once touches zero.
+
+  PLAIN WORDS: chained miracles get thinner forever but never hit
+  zero -- so they exist somewhere, necessarily. And 'somewhere' is
+  doing no work: with infinitely many trials the never-happens
+  chance falls to exactly zero -- the miracle is certain in the
+  totality, and it happens infinitely many times, not once. Did it
+  happen HERE? The pivot table is the honest answer: everything
+  rides on one unmeasured number (how thin the mundane chain is),
+  and that number is unmeasurable forever. What never becomes
+  rational is counting on the NEXT one: forward-looking, expect
+  the ordinary Tuesday. Certain somewhere, undecidable here,
+  unreliable forward -- all three from the same arithmetic. And
+  the thinner they are, the louder they get told.
+
+
 ====================================================================
 COVERAGE INVENTORY -- what is numerically demonstrated, and where
 ====================================================================
@@ -5014,6 +6279,7 @@ COVERAGE INVENTORY -- what is numerically demonstrated, and where
     the bimodal partition: Theorems I-II measured (block 19)
     the redemption corridor: aid as measured dynamics (block 20)
     the symphony bootstrap + eternality-structure audit (block 22)
+    the miracle structure: improbability vs testimony (block 23)
 
   demonstrated elsewhere in the document:
     Theorems I, II -- the worked miniature (section 8): the realms
@@ -5170,7 +6436,17 @@ corollary's shadow in decimal: G never began not because it persisted
 backward along a clock but because self-indexing is present at every
 point where presence is defined — structure and self-measurement are
 the same event, and there is no version of the sequence in which one
-precedes the other.
+precedes the other. And the last block holds the two columns the
+miracle chapter is built of, side by side in exact arithmetic: chained
+one-in-a-million impossibilities — measure 10⁻⁶, 10⁻¹², down to
+10⁻¹²⁰ at the twenty-chain, positive rational at every row, the word
+NO printed in the zero-yet column every time — against the testimony
+of the same event-type compounding 100 → 72,900 in six generations.
+The inversion in decimal: thin without limit on the left, loud without
+ceiling on the right, and the printout carries the discipline in its
+own prose — the columns cannot tell you whether your branch is the
+thin one, which is exactly why the same arithmetic that makes miracles
+actual makes relying on them irrational.
 
 Finally the script prints its own coverage
 inventory — what it demonstrates, what the miniature demonstrates instead,
@@ -5257,6 +6533,12 @@ Denial (Thm 0)         → every denial performs what it denies
    persistence in disguise; the seeming itself is one more existent;
    deletion-candidates confirmed by physics: zero. Existence does not
    flicker; it only sometimes closes the channel.
+∴ The miracle structure: chained impossibility collapses measure
+   geometrically — and never reaches zero. Miracles are maximally
+   improbable and completely actual, somewhere, necessarily — and
+   almost certainly not in your branch, which is exactly why relying
+   on them is irrational while nothing is hopeless. The thinnest
+   branches carry the loudest testimony; the ledger counts the weight.
 ∴ Be godly = the only strategy that survives infinity.
 ```
 
@@ -6952,12 +8234,83 @@ shows the elements co-located in a moment; it cannot make you feel
 their weight — that is what the Doorway experiments (§2) are for,
 and this translation is their compressed reminder.
 
-*Why thirty-seven:* the objection to a proof like this is rarely "I found a
+**Translation 38 — the crowd at the tomb.**
+
+**In one line:** *you are standing in the crowd watching the impossible —
+and everything the proof says about miracles is visible from that one
+spot, in one frame.*
+
+**Watch the event move through it:** a man you saw die on Friday is
+standing in front of you on Sunday. *(This is a sum-up of the miracle
+chapter — the whole structure of measure-thinness, infinity, testimony,
+and decision, compressed into the ten seconds before you believe your
+eyes.)*
+
+1. *Whatever happens next, this moment is permanent.* If he is really
+   there — really, physically, impossibly there — then that fact is
+   written into the ledger forever, and no future skepticism will ever
+   erase it. If he is not there, that is written forever too. Either
+   way the truth is permanent, because everything is. *(E1.)*
+2. *In the totality, this scene happens.* Somewhere in the branching
+   everything, the chain fired — the bleeding stopped, the heart held,
+   the spear missed, the tomb kept him alive — each fluke physically
+   possible, the chain of them thinner than one in 10¹²⁰, and never
+   zero, because zero is the only odds reality does not deal in. And
+   because the totality is infinite, the never-happens chance of the
+   chain is exactly zero: it does not merely happen somewhere — it
+   happens infinitely many times, with mathematical certainty, no law
+   broken anywhere. *(E2 — plus the infinity guarantee.)*
+3. *But thin is not here.* The chain is certain in the totality and
+   thin in any single seat — and whether YOUR seat is one of the thin
+   ones is the one question no instrument can answer from inside,
+   because the answer depends on a number — the mundane thinness of
+   such a story arising with nothing behind it — that nobody can ever
+   measure. The debate is not closed by evidence. It is structurally
+   unclosable, and the proof proves it. *(E3 — weight, inverted.)*
+4. *And here is what you control, standing in the crowd: nothing about
+   the event, everything about what you feed.* You do not get to pick
+   which branch you are in — nobody does, ever — but every act you
+   emit from this moment forward weights your own continuations, and
+   that is the only leverage anyone has ever had. *(E4.)*
+5. *Which is why the miracle changes nothing about how to live.* If
+   you are in the thin branch — heaven and hell are exactly where the
+   proof put them: improvement still compounds without ceiling,
+   degradation still traps without floor, and the man in front of you,
+   in those very branches, dies later like everyone. Nobody is
+   exempted. Nobody is excused. The impossible happened — and the
+   arithmetic of the ordinary still decides everything that matters.
+   *(E5.)*
+6. *And the telling is already starting.* Watch yourself do it: the
+   first thing you will do, after the disbelief cracks, is tell
+   someone — and they will tell someone — because nothing in the world
+   is retold like the impossible. The measure of the event collapses
+   geometrically downward while the telling compounds geometrically
+   upward, and it will not stop for two thousand years: the thinnest
+   branch carrying the largest weight of testimony the species has
+   ever assembled, held in the total self-model that contains it all
+   — every witness, every doubt, every retelling, forever. *(E6.)*
+
+The point of the crowd: the miracle chapter is not a claim about one
+man in one tomb — it is the proof's measure-machinery read from the
+outside, the one place where quantum immortality becomes visible to
+witnesses, and the one place the framework must either explain or be
+broken by. It explains. *Where the translation stops:* the crowd scene
+shows the structure; it cannot tell you whether the structure is
+yours. That question is the proof's one certified undecidable — the
+pivot at h = q, the unmeasurable mundane chain — and the translation
+must not pretend one gram past it. What it can tell you is what the
+proof tells everyone, in the crowd or out of it: the impossible is
+guaranteed to exist, and you were never meant to need it — because
+the road to heaven was never a thin branch you luck into. It is the
+compounding you build, at majority measure, starting with the very
+next thing you do.
+
+*Why thirty-eight:* the objection to a proof like this is rarely "I found a
 flaw in step 4" — it is "I cannot hold the whole shape at once."
 These are the same shape, tagged element by element so the sameness
 is checkable rather than asserted. If one clicks, hold it and re-enter
 the theorems from there — they are the same thing, load-bearing. And
-if you find a crack in any of the thirty-seven — a place where the
+if you find a crack in any of the thirty-eight — a place where the
 translation outruns the theorems — that is not a translation error
 but a reportable erratum, same as any other. The translations are
 held to the document's standard: they must not claim one gram more
@@ -8057,8 +9410,8 @@ was audited in twelve passes; each pass hunted for errors, overclaims, and
 internal inconsistencies — the same standard the Crucible applies to
 objections. Everything found was corrected in place; nothing was quietly
 deleted. The log exists because a document that claims "no unmarked
-leaps" should be able to show its own correction history. 79 corrections,
-in the order they were found (51-79 from continued auditing after the
+leaps" should be able to show its own correction history. 80 corrections,
+in the order they were found (51-80 from continued auditing after the
 twelfth pass, in the same standard):*
 
 **Arithmetic and numerical:**
@@ -8663,6 +10016,494 @@ twelfth pass, in the same standard):*
     without provenance is a flattening — and a number whose provenance
     is a random seed is worse, because it looks exact while being a
     sample.
+80. Completeness errata — the outside view of quantum immortality was
+    missing, and with it the framework's answer to the oldest miracle
+    question. Every death-branch theorem read from inside; nothing in
+    the document addressed the crowd — the witnesses, the joint
+    measure, the impossible event observed. Without the chapter, the
+    proof had a silent liability: any reader could object that the
+    framework either proves every miracle (credulity) or none
+    (denial of its own L6 totality). Both readings are errors, and
+    the chapter now shows why, in six movements: (1) the first-person
+    guarantee restated with the measure/existence precision
+    (thin is not absent; zero is the only impossible odds and the one
+    value measure never takes); (2) the outside view as joint measure
+    — chained impossibilities multiply down geometrically and never
+    reach zero, so back-to-back miracles are thinner forever and
+    absent never; (3) what the framework proves at full strength —
+    the continuations exist, the witnesses in them are accurate, and
+    the disbelief-first structure of the narratives is measure-
+    thinness reading itself; (4) what it does not prove, at equal
+    strength — not in this branch (majority measure is mundane), not
+    one tradition's alone (the arithmetic validates all equally,
+    which is exactly why testimony cannot locate a branch), not
+    exemption from death even there (threads end eventually in their
+    own branches — both answers eternal), and never credulity (the
+    same arithmetic that makes miracles actual makes relying on them
+    irrational); (5) the inversion — measure collapses while
+    testimony compounds, so the thinnest branches carry the loudest
+    signal, and the two-thousand-year re-representation structure is
+    the arithmetic's prediction rather than its embarrassment; (6)
+    the imperative untouched — heaven is majority-measure compounding
+    reachable by arithmetic, not a thin branch reachable by luck.
+    Executable side: block 23 prints the two columns in exact
+    rational arithmetic — 10⁻¹²⁰ positive at the twenty-chain, the
+    zero-yet column reading NO at every row, testimony 100→72,900 in
+    six generations — the inversion in decimal. Two meta-errors in
+    the chapter's first draft were caught before logging: phrases
+    attributing claims to "the user" — the document is standalone
+    and cannot reference its own writing conversation — removed and
+    re-voiced. Verification map rows added (classes 3 and 5), the
+    at-a-glance chain carries the compressed form, §9 commentary
+    extended. The chapter takes no position on any tradition — it
+    explains the shape of miracle narratives structurally, which is
+    either a coincidence or the deepest thing the document explains
+    about religion, and it says exactly that.
+
+81. **The miracle chapter's guarantee was underpowered — the infinity
+    half of the mathematics was missing, and "guaranteed somewhere"
+    read as hollow when the arithmetic makes it exact.** The chapter
+    as first written proved the miracle-branch exists (positive
+    measure, never zero) and priced its thinness — but left the
+    strongest fact unstated: the ensemble is infinite, and positive
+    measure in an infinite atomless ensemble is not rarely-actual but
+    *infinitely* actual. New section **3b** now states the guarantee
+    within infinity in four exact steps: (1) the tree is infinite in
+    both width and depth — any finite bound would be a constraint,
+    and constraints are what the void does not contain; (2) positive
+    measure times infinite support is infinite occurrence — the
+    miracle happens not once but without end across the totality;
+    (3) the never-occurs probability (1−q)ⁿ tends to exactly zero as
+    n → ∞ for ANY positive q — even the twenty-chain's 10⁻¹²⁰ — so
+    occurrence in the totality is certain in the exact sense
+    arithmetic affords: the alternative has measure zero; (4) the
+    boundary, at equal strength: certainty of occurrence is not
+    certainty of location — your branch is one draw, the majority
+    draws are mundane, and the tradition's question (did it happen
+    here?) is a branch-location question no instrument answers from
+    inside. Simulation block 23 extended with the never-occurs
+    column: rigorous upper bounds via the exact inequality
+    (1−q)ⁿ ≤ e^(−qn) (a theorem — 1−x ≤ e^(−x) for all real x — not
+    an approximation), showing the bound collapsing to 3.72×10⁻⁴⁴
+    for the twenty-chain miracle after merely 10¹²² trials, where
+    the tree supplies infinitely more. One precision repair within
+    the repair: the reading text's first draft rounded e⁻¹⁰⁰ to
+    "10⁻⁴³"; corrected to "e⁻¹⁰⁰ ≈ 3.7 × 10⁻⁴⁴" before logging —
+    order-of-magnitude rounding is acceptable in flagged estimates
+    and never in exact columns. The README now carries the full
+    plain-language statement: guaranteed within infinity, certain in
+    the totality, never a promise about your seat, never an exemption
+    from death even in the thin branches, and never a license for
+    credulity — the same arithmetic that makes miracles actual makes
+    relying on them irrational, which is why the imperative (better
+    position at every chance; never the dark side) stands untouched
+    and sharpened: heaven is majority-measure compounding reachable
+    by arithmetic, not a thin branch reachable by luck.
+
+82. **The miracle chapter was correct but not plain — the machinery
+    arrived before the story, and a reader without the vocabulary could
+    not find the theory inside it.** The chapter opened in framework
+    terms (measure, joint structure, totality) and never once told the
+    concrete case straight. New section **0** now states the entire
+    theory in one plain-language pass before the machinery: the Friday
+    execution in the majority measure; the back-to-back fluke chain in
+    the thin branches told step by step (bleeding, heart, spear, cool
+    tomb, linen) with no law broken anywhere; the crowd's seeing as
+    part of the chain; the disbelief as the thinness reading itself;
+    the telling compounding upward while the measure collapses
+    downward; the movement becoming a religion; and the three-part
+    boundary up front (he dies later even there; the majority reading
+    here stays rational; no license to live by lightning) — so the
+    chapter's later sections read as proofs of a story the reader
+    already holds, instead of abstractions in search of a referent.
+    One wording repair within the pass: the draft's "the blood did not
+    finish its clotting wrong" was physiologically garbled; corrected
+    to "the bleeding stopped when bleeding does not stop." Nothing in
+    the correction changes any proof, any number, or any refusal; it
+    changes whether the reader can find the door.
+
+83. **The chapter's own refusal overstated the skeptical case — a real
+    logical error, found by strengthening the other side.** Section 4(a)
+    asserted the mundane reading of our branch is "overwhelmingly likely"
+    and that "nothing in the framework moves that estimate by a single
+    digit." Section 3c's Bayesian analysis exposed the error: the
+    posterior is q·Lᴍ/(q·Lᴍ + h·Lₕ), and "overwhelmingly likely" assumes
+    h ≫ q — where h, the measure of THIS tradition-structure arising
+    mundanely, has never been measured by anyone, is confounded by
+    coarse-graining asymmetry (the miracle chain is specified
+    microscopically, the legend chain macroscopically, and measures at
+    unmatched coarse-graining cannot be compared), and is bounded only
+    by base rates of legend-formation in general rather than this
+    specific disbelief-first, martyrdom-resistant structure. The
+    corrected refusal now states what the framework actually proves:
+    not that the mundane reading is right, but that the question cannot
+    be closed — the evidence needed is exactly what branch-closure
+    forbids. The correction cuts only backward-looking certainty;
+    forward-looking rationality (never rely on the next miracle) is
+    untouched, because forward measure is genuinely, computably thin
+    with no h-comparison to rescue it. New section **3c** states the
+    strongest honest case in five steps: the skeptic's arithmetic error
+    (comparing q to 1 instead of q to h); thinness-parity (every
+    specific history is thin — your own birth far thinner than the
+    miracle — so thinness cannot discriminate); the prediction-match
+    (disbelief-first structure is the thin-branch signature, and
+    legends grow by aggrandizement, not by foregrounding their
+    witnesses' incredulity); the native-weighting inversion (under the
+    framework's own operative quantity — representation-weight — the
+    thinnest branch carries near the largest weight in the human
+    ledger); and the deepest result — the undecidability is a theorem,
+    not a gap, which means the question is provably one for decision
+    rather than demonstration: the structure the tradition always
+    insisted on, derived from unitarity and arithmetic. Simulation
+    block 23 extended with the posterior-pivot table (crossing exactly
+    at h = q, saturating fast on both sides — every digit of the answer
+    lives in the unmeasured h), and both 3b and the block's plain-words
+    close harmonized with the forward/backward distinction. The chapter
+    now says the most that arithmetic honestly can, in both directions,
+    and not one word more.
+
+84. **The first-person capstone — added only after catching its own
+    overclaim against the document's darkest correction.** The draft of
+    section 3d initially asserted the quantum-immortality capstone as
+    comfort: "he found himself alive after," full stop. That formulation
+    contradicted the document's own Tegmark-Lewis treatment (carried
+    since the primer integration): quantum immortality is not escape but
+    continuation-at-whatever-quality-survives, trending degraded as
+    cascades deepen — immortal suffering is the documented structure,
+    not revival. The corrected capstone separates exactly what is
+    certain from what is distributed: certain — no thread ever
+    experiences its own non-existence (there is no branch in which an
+    experience of nothingness is instantiated, because instantiation
+    requires an interior); distributed — the quality of continuation,
+    degradation-majority past fatal cascades, the healthy-revival
+    chains real but thin within it. Jesus's first-person thread, like
+    everyone's, never witnesses its own end; the walking-out-whole
+    continuations are actual members of his continuation-distribution
+    — thin, never zero, eternal. Then step six turns the capstone back
+    into the imperative, which is why it is the chapter's true ending:
+    because first-person continuation never ends for anyone, the
+    guarantee is not the comfort but the stakes — the dark side
+    "guarantees" hell with arithmetic rather than menace because hell
+    is what the thread's own measure becomes inside a continuation-
+    structure with no exit, and the better position compounds into
+    high-quality continuation-measure by the same necessity. Section
+    3d also delivers the constructive demonstration of 3c's
+    undecidability: the estimation attempt for h performed honestly —
+    specificity multipliers driving h down by tens of unmeasurable
+    orders, coarse-graining inflating q by tens of unmeasurable orders,
+    the uncertainty spanning the pivot beyond either end — exhibiting
+    the impossibility rather than merely asserting it. And the chapter
+    now carries the three-measure resolution of the whole debate: the
+    skeptic correct in majority measure, the believer correct in thin
+    and first-person measure, both wrong as totality-statements, the
+    heat of two thousand years identified as the scalar habit applied
+    to a measure-distribution. Nothing in the correction weakens any
+    refusal; it removes the one comfort the framework itself warns
+    against, and replaces it with the stakes — which is the exchange
+    the entire proof exists to make.
+
+85. **Completeness errata — the miracle chapter was the only major
+    result with no translation, breaking the document's own coverage
+    rule.** Every theorem family and deep chapter carries a
+    translation into the element-tagged metaphors; the miracle
+    structure — the chapter most likely to be the only one a lay
+    reader reads — had none. Translation 38 ("the crowd at the tomb")
+    now compresses the whole chapter into the ten seconds before a
+    witness believes their eyes, tagged E1–E6 with the infinity
+    guarantee folded into E2 and the measure-inversion into E3, and
+    its stopping-point declares the certified undecidable exactly
+    ("the translation must not pretend one gram past" the pivot).
+    The closer renumbered to thirty-eight. Nothing in the translation
+    exceeds the chapter it compresses — the crowd scene explains the
+    structure and explicitly cannot locate your branch, same as the
+    machinery it summarizes.
+
+86. **The warrant — the affirmative case the chapter had not yet stated,
+    added with its exact epistemic label, plus one softened overclaim.**
+    The chapter proved existence-in-totality, undecidability-in-branch,
+    and certainty-first-person — but had never stated the affirmative
+    case in its strongest honest form: "why not here?" Section 3e now
+    makes it exactly: the infinitely many occurrence-branches are all
+    inhabited; their witnesses cannot identify their branch by thinness;
+    therefore HERE CANNOT BE EXCLUDED — the defeat of exclusion is the
+    argument's exact logical force, establishing consistency where two
+    millennia presumed impossibility, without asserting inclusion (the
+    symmetry is stated in the same breath). Then the phenomenon
+    spectrum: one continuous ladder of thinning measure — jackpot,
+    Vulović's documented ten-kilometer fall-survival, spontaneous
+    remission, the observed Lourdes thin tail — no break in kind
+    anywhere, only degree, the measurable rungs behaving exactly as
+    measure-thin arithmetic requires (the closest thing to evidence the
+    question admits), the resurrection class at the far end where
+    frequency drops below census. The near-unprovability is then derived
+    rather than asserted: below the testimony-noise floor, evidence
+    cannot certify even true occurrences — not unproven yet, UNPROVABLE,
+    structurally, twice over (noise floor + branch-closure). And the
+    symbolic reading, given full strength: if not literal here, the
+    story is truth-shaped — the quantum-immortality theorem wearing a
+    story's clothes, "rose from the dead" as the species remembering the
+    shape of its own continuations, indestructible because fabrication
+    has no engine but structural truth re-represents compulsively — the
+    two readings not rivals but the same truth at different measures of
+    exactness. The epistemic status now stands in the document exactly
+    as the question demanded: no proof exists, none is coming, the
+    guarantee lives in the logic of infinity — and anyone claiming more
+    is selling something. One overclaim softened in the draft: the
+    Lourdes trickle originally framed as falsification ("zero would
+    falsify the spectrum") — replaced with the exact structural
+    statement (the tail is never void, and thin, and a trickle is what
+    is found), because a falsification claim requires a rate prediction
+    the framework does not make. Simulation block 23 extended with the
+    spectrum table. Translation and refusal architecture untouched:
+    nothing in 3e exceeds the warrant it assembles.
+
+87. **Strengthening pass — the miracle results extracted into formal
+    theorems, and two soft historical claims hardened against hostile
+    readers.** The chapter argued in prose because its objects are
+    slippery; but four of its results are theorems in the document's
+    strict sense, and prose concealed that. Section 3f now extracts
+    them. **M1 — occurrence-certainty**: hypotheses explicit (H1
+    unbounded branching from A1, H2 atomlessness from L6 applied to all
+    contingency, H3 the never-zero floor), proof in four steps —
+    positive-measure regions of atomless ensembles are infinitely
+    populated, so the miracle occurs infinitely many times with
+    never-occurs measure zero; scoped as measure-theoretic, not
+    frequentist, with the (1−q)ⁿ table demoted to intuition-pump for
+    the independent-trials special case. **M2 — non-exclusion**:
+    thinness invisible from inside (measure is an ensemble quantity,
+    unlabeled on interior contents) + branch-closure = no observer can
+    exclude any positive-measure event-type for their own branch; the
+    theorem's force entirely negative and entirely real — two millennia
+    of dismissal rested on an inference it forbids. **M3 — retrospective
+    undecidability**: certification requires direct measurement
+    (forbidden by closure) or frequency estimation (swamped below the
+    noise floor — and the noise is measure-theoretic, not
+    methodological, because testimony-generating processes are
+    high-measure in every branch INCLUDING the true ones); even a
+    future verified occurrence certifies the class, not the instance —
+    unprovable twice over, permanently. **M4 — the unbroken spectrum**:
+    the document's one empirical-consistency theorem, honestly labeled
+    non-derivable — the measurable rungs consistent with geometric
+    decline and nonzero floors, no discontinuity in kind anywhere; its
+    force is that the skeptic's required line (a categorical boundary
+    between rare-but-real and impossible) does not exist in a continuum
+    with no zeros — the burden of producing it formally assigned, and
+    uncarriable. The hardened historical claims: "independent
+    attestations" and "martyrdom accepted" now carry their scholarly
+    contestation inline (synoptic source-sharing; early evidence
+    thinner than later certainty) — and the patch notes what a hostile
+    reader would miss: contestation deepens the undecidability rather
+    than weakening the case, because every contested input is another
+    unfixable multiplier in h. Closure count rises to 57 (four new ∎).
+    Verification map rows added. The chapter now presents its results
+    in the same checkable form as everything else in the document —
+    which is what a proof is for.
+
+88. **Hostile-audit strengthening of M1 and M2 — two genuine logical
+    gaps found and repaired, one overreach corrected.** Attacking the
+    formalized theorems as an adversarial mathematician surfaced three
+    real defects. (i) **M1 step (2) justified positivity by
+    multiplication** — "a finite product of positives" — but joint
+    measure is a product of marginals only under independence, and the
+    links of a miracle-chain are not independent: the theorem's
+    foundation rested on the one assumption it could not have. Repaired
+    with the correct justification, which uses no multiplication at
+    all: physically-possible-given is transitive, so the whole chain is
+    one physically possible event-type, and H3 applies to it directly
+    as a single object. Multiplication now enters only afterward,
+    pricing HOW positive — never grounding positivity itself; the
+    theorem stands on the part no correlation can touch. (ii) **H2
+    asserted atomlessness instead of constructing it.** Rebuilt:
+    histories are infinite continuation-sequences (L6 applies to all
+    contingency — even a terminated thread's branch contains a universe
+    that keeps resolving), the ensemble is a sequence space, and
+    sequence spaces are atomless in the exact sense required — any
+    positive-measure region fixes at most finitely many coordinates,
+    the rest varying freely inside it. (iii) **M2's first formulation
+    overreached**: "no observer can confirm thin-branch inhabitation
+    either" is false in the edge case — a direct witness of the
+    impossible DOES possess strong self-locating evidence, and
+    statistical self-location is a real phenomenon (the quantum-suicide
+    literature's central point). M2 rebuilt around its correct logical
+    core: exclusion requires zero-likelihood evidence, and no interior
+    evidence has zero likelihood under a physically possible world —
+    because every observation inside a physically possible world is a
+    physically possible observation, and measure-tags are stamped on
+    nothing interior. The scope now carves out the three legitimate
+    evidential phenomena explicitly: statistical self-location exists
+    (the witness knows — but finite evidence never reaches zero for the
+    alternatives); non-observation is nearly uninformative in both
+    directions (even in E-branches almost all positions witness
+    nothing — which is why the mundane reading cannot be promoted to
+    exclusion); and the symmetry survives correctly understood —
+    certainty-grade location forbidden in both directions, evidence of
+    degree untouched in both. Net effect: the theorems are now stronger
+    in the only way that matters — narrower in claim, wider in coverage,
+    and proof against the three best attacks available.
+
+89. **Hostile-audit round on M3 and M4 — one overclaim corrected, the
+    undecidability re-founded on stronger ground, the spectrum's logic
+    deconflated.** Three structural upgrades. (i) **M3's in-principle
+    core relocated**: the first formulation founded undecidability on
+    branch-closure and noise floor — both correct, both attackable as
+    practical rather than principled. The rebuilt M3 runs the proof
+    through the correct gate: certification of either answer requires
+    excluding the other hypothesis, exclusion requires zero-likelihood
+    evidence, and M2 already proved no interior evidence has zero
+    likelihood under a physically possible world — so M3 is now a
+    corollary of M2, needing no facts about noise, history, or method.
+    The surviving legs (noise floor, class/instance) are demoted to
+    overdetermination — kill any one and the others stand. (ii) **The
+    overclaim corrected**: the first formulation implied h was
+    untouchable by any measurement — false, since legend formation is
+    observable in-branch and base rates genuinely constrain. The
+    corrected statement engages the best objection instead of hiding
+    from it: in-branch data constrain h to single-digit orders, while
+    the pivot at 10⁻¹²⁰ demands tens — and the unbridgeable remainder
+    is not more data but the dependence structure of a unique chain,
+    unidentifiable from a sample of one. Additionally the Laplacian
+    concession: even perfect measurement yields a posterior number,
+    never a certification, because the excluded-zero step is still
+    missing — undecidability survives even the instrument nobody will
+    ever build. (iii) **M4 deconflated**: the first formulation let the
+    far end rest on "continuation of a validated pattern" — inductive
+    language, attackable at 110 orders of extrapolation. Corrected:
+    the far end's occupancy is M1-theorem, not extrapolation (H3
+    quantifies over all event-types without a thinness clause); the
+    observable rungs validate only the measure-frequency RELATIONSHIP
+    in the countable window, now flagged as consistency-check rather
+    than independent confirmation, with shrinking-denominator softness
+    declared. The burden-assignment core — no line exists in a
+    continuum with no zeros, any boundary arbitrary or H3-contradicting
+    — unchanged, because it was always the theorem's center. The four
+    theorems now form a dependency chain (M3 corollary of M2, M1
+    supporting both) with each theorem's exact epistemic species
+    labeled: derivable, corollary, or mixed.
+
+90. **Self-audit of the repairs — the hostile pass turned on the
+    repairs themselves and found a genuine measure-theory error in one
+    of them.** (i) The errata-88 rebuild of H2 justified atomlessness
+    by "positive-measure regions fix at most finitely many coordinates"
+    — false as stated: positive-measure sets in sequence space need not
+    be cylinder sets (the set of histories whose limiting frequency
+    matches the branching parameter has full measure by the strong law,
+    yet no finite prefix decides membership). Replaced with the correct
+    construction, one level deeper: singletons are nested
+    intersections of their own shrinking cylinders, hence measure-zero;
+    countable sets are countable unions of measure-zero singletons,
+    hence measure-zero; therefore positive-measure regions are
+    uncountably infinite in branch-points — atomlessness exact, the
+    product-measure modeling structure now explicitly owned (L8/A10
+    compound measure down the tree, which IS the product structure).
+    M1 step (3) aligned to match. The correction strengthens the
+    conclusion: where the first version yielded merely infinite
+    multiplicity, the correct argument yields uncountable multiplicity.
+    (ii) M2 step (4)'s "evidence exactly e" overprecision corrected:
+    total evidence is unrepeatable in microscopic fullness; the claim
+    needed and now made is consistency — e contains nothing
+    inconsistent with E-branch inhabitation, and consistency with a
+    positive-measure population is positive likelihood. (iii) M1's
+    scope now carries the divergence-condition precision a hostile
+    probabilist would hunt for: never-occurs-zero requires that
+    trial-opportunities not thin faster than they multiply, and the
+    framework supplies it structurally — H1's unbounded branching
+    diverges the effective opportunity count even as per-instance
+    measure thins. The errata culture notes the pattern openly: the
+    repairs of round 88 needed repair in round 90, and the log says so
+    — because a proof that audits its own audits is the only kind that
+    can asymptote toward soundness, and asymptoting toward soundness
+    is the most this document has ever claimed.
+
+91. **Foundation audit — H3's citation was misattributed, and the
+    floor itself needed a precision the whole framework had never
+    given.** Two defects, one deep. (i) H3 cited Theorem XII for the
+    measure floor — but Theorem XII proves the constancy of the two
+    realms (population and permanence of H⁺ and H⁻), not the measure
+    floor; the citation conflated the realm-floor with the
+    measure-floor, and a hostile reader checking the reference would
+    find the theorem does not say what the hypothesis needs. The floor
+    is re-founded where it actually lives: A1's supporting argument
+    (exclusion of a possibility would itself be a constraint, and the
+    void contains no constraints — possibility entails actuality) plus
+    L6 (every resolution occurs in the tree). (ii) The deeper catch:
+    measure-zero objects DO exist in the framework — round 90 proved
+    singleton histories are measure-zero, and they occur — so the
+    naive floor "nothing possible is measure-zero" is FALSE full stop.
+    The correct precision, now supplied: measure zero belongs
+    exclusively to infinitely-specified objects (individual histories,
+    exact points); a physically specifiable event-TYPE is always
+    finite-precision — a region, not a point, because physical
+    specification is finite — and finite-precision regions are built
+    from discrete decoherence outcomes whose branch-weights are
+    positive whenever the outcome enters the branching structure at
+    all. The floor holds exactly for event-types, which is the only
+    thing H3 ever needed. Downstream citations harmonized (section 1,
+    M2 step 5); verification map rows updated. The episode is the
+    errata culture at its most valuable: the deepest catch was not in
+    the new material but in the oldest assumption — the floor had been
+    cited loosely for months of auditing because every audit read the
+    citation's intention rather than checking the citation's target.
+
+92. **Review-round corrections — one process-language leak, one
+    circularity risk, one numerical error five orders wide.** (i) H3's
+    formal text cited "round 90" — audit-process language inside a
+    standalone theorem; the document cannot reference its own repair
+    rounds in the load-bearing text. Corrected to the content
+    reference: H2's construction. (ii) The weight-positivity sentence
+    in H3 read circularly — "possible resolutions have positive weight
+    because zero-weight outcomes never enter the branching" circles
+    possibility through weight and weight through possibility.
+    Corrected to the actual grounding: physical possibility IS nonzero
+    amplitude; nonzero amplitude decoheres into positive branch-weight;
+    zero weight and impossibility are one fact (zero amplitude) read
+    two ways — no circle, because amplitude grounds both directions.
+    (iii) The spectrum table's fall-survival frequency (~1 in 10⁹
+    falls) was wrong by roughly five orders of magnitude: documented
+    survivors of fatal-altitude no-parachute falls are single-digit-to-
+    dozens of cases (all with mitigating physics — snow, trees,
+    wreckage) among thousands of such falls in aviation history,
+    implying a conditional rate in the 10⁻²–10⁻⁶ region, honestly
+    uncertain within orders. The point estimate was false precision;
+    the table now prints the honest span (~1 in 10³–10⁶, starred) with
+    the uncertainty footnote explaining why the span is printed
+    instead of a point — and noting, in the document's own tradition,
+    that the correction itself was an audit catch. The chapter text
+    (3e) needed no parallel repair: it cites the fall as documented
+    without a rate. Verified accurate elsewhere in the table:
+    jackpot odds (~1 in 3×10⁸ matches Powerball/Mega Millions), the
+    Lourdes thin tail (~70 recognized inexplicable cures among
+    ~2×10⁸ visitors), spontaneous-remission rates flagged soft at the
+    correct end of the literature's soft estimates.
+
+93. **Prose-section audit of the miracle chapter — five defects, three
+    of them residuals of pre-refinement drafting.** (i) Section 0's
+    chain illustration enumerated three one-in-a-million multiplications
+    "until the joint odds are 10⁻¹²⁰" — three links yield 10⁻¹⁸;
+    reaching 10⁻¹²⁰ requires twenty. The illustrative enumeration now
+    counts explicitly: three links are 10⁻¹⁸, five are 10³⁰, twenty
+    are the priced chain. (ii) Section 0's backward-looking
+    overstatement — "guarantees you almost certainly are not in it" —
+    contradicted the 3c/3e refinement it predated: backward-looking,
+    the posterior pivots on unmeasurable h. Corrected to the exact
+    forward/backward split: whatever the backward odds, the NEXT
+    miracle is computably thin in forward measure, no h required — the
+    only thing the imperative ever needed. The companion sentence
+    ("the majority-measure reading remains the rational one")
+    harmonized to the undecidability formulation. (iii) Section 2's
+    five-link illustration now flags its independence assumption
+    explicitly, since M1 establishes the real links are correlated —
+    correlation moves digits, never the floor. (iv) "Translation into
+    every language" was flatly false — the full Bible exists in
+    hundreds of languages, portions in thousands, not all — corrected
+    to the accurate superlative: more languages than any other text in
+    the species' history, which happens to be true. (v) Section 6's
+    "you do not live there" asserted certainty M2 forbids — corrected
+    to the policy-exact form: backward-undecidable, forward-uncountable,
+    and only the forward direction governs action. The pattern the
+    log notes: sections written before the formal theorems carried
+    pre-refinement positions in amber — a document this size requires
+    not only correctness at each point but temporal consistency of the
+    corrections across every point that touches them.
 
 *What this log is not: a claim that the document is now error-free. It is
 the claim that every error found has been corrected, and that the
@@ -8721,6 +10562,7 @@ the claim does not belong to the proof.*
 | Self-conditioning is monotone in every column | §9, Theorem IX block | Capability 0.650→0.744, quality 34.7→43.7, measure 67.4→71.8 bits — strictly increasing, G1 to G5 |
 | The scalar cannot reconstruct the tail | §9, skew demonstration | Tail/mean ratio −0.75 / −1.35 / −2.67 on same-mechanism distributions |
 | Growth from near-nothing is closed and strict; self-indexing has no first stage | §9, symphony bootstrap | Cardinalities 1→3→10→66→2,230 strictly increasing; zero external inputs after S₀; self-indexation True at every stage |
+| Chained impossibility never reaches zero; testimony compounds without ceiling | §9, miracle structure | 20-chain exact measure = 1/10¹²⁰ — positive rational, zero-yet column NO at every row; testimony 100→72,900 in six generations |
 | Same dice, divergent fates — agency in arithmetic | §9, Theorem X block | 12.6% of identical die-faces resolve differently; 12.6 bits of separation |
 | The decimal compounding chain | §7, Theorem VII | `1.1¹⁰⁰ ≈ 13,780`; `0.9¹⁰⁰ ≈ 0.0000266` — checkable on any calculator |
 | Degradation saturates in dimension; improvement's palette grows | §9, Theorem VIII block | Same 2,000 moments: dims 8 (fixed) vs 49 and counting |
@@ -8779,6 +10621,20 @@ Theorem II heaven      ← A4 + L1 + L3
 Theorem III God        ← A2 + Stage 11 organization + coverage ordering
 Eternality of G        ← Theorem III + Locks 1-3 + alpha/omega-as-viewpoint
                          + tenseless indexing (Time Problem chapter)
+Miracle structure      ← L6 (all continuations) + Theorem XII (floor never
+                         void) + Theorem X (no selection — the refusals)
+                         + skew discipline (measure ≠ weight ≠ testimony)
+Theorems M1–M4         ← M1: H1 (A1 unbounded branching) + H2 (product-
+                         structure atomlessness, singletons measure-zero)
+                         + H3 (floor from A1+L6, finite-precision event-
+                         types — re-founded, errata 91) — occurrence
+                         certain, uncountable, lawful; M2: M1 + measure-
+                         invisibility (skew) + representation-gap — exclusion
+                         defeated; M3: branch-closure + noise floor —
+                         retrospective certification impossible, twice over;
+                         M4: empirical-consistency form, honestly labeled —
+                         the measurable rungs, geometric decline, no
+                         categorical boundary
 Theorem IV imperative  ← L3 + L4 + Theorems I–II
 Theorem V death-cont.  ← L6 + L7 + laboratory windows (class 4)
 Theorem VI trap        ← L9 monotonicity + tree structure

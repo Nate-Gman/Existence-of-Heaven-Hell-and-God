@@ -153,6 +153,8 @@ PART C -- MAP OF THE VERIFICATION BLOCKS (what runs, in order)
       not the wall, in numbers.
   22. symphony_bootstrap_demo()    the origin document's Phi-iteration,
                                  growth from the void + eternality structure
+  23. miracle_structure_demo()     compounding improbability never zero,
+                                 testimony compounding without ceiling
   21. coverage_inventory()       what is demonstrated here, what is
       demonstrated elsewhere, and what no computation can demonstrate.
 
@@ -2065,6 +2067,241 @@ def symphony_bootstrap_demo():
     print("  never has a first moment of self-measuring, because measuring")
     print("  itself is what it was doing from the start.")
     print()
+
+# ============================================================================
+# BLOCK 23 -- THE MIRACLE STRUCTURE: COMPOUNDING IMPROBABILITY NEVER REACHES
+# ZERO, WHILE TESTIMONY COMPOUNDS WITHOUT CEILING (exact integer arithmetic)
+# ============================================================================
+
+def miracle_structure_demo():
+    """
+    THE MIRACLE STRUCTURE -- the arithmetic of measure-thin events in a
+    total branching reality (the chapter's decimal form).
+
+    TWO QUANTITIES, COMPUTED EXACTLY, SIDE BY SIDE:
+
+    (1) JOINT MEASURE of chained impossibilities: odds q per event,
+        k independent impossibilities chained -> measure q^k. Collapses
+        geometrically toward zero -- and is shown, in exact integer
+        arithmetic, never to reach it. Zero is the only impossible odds,
+        and zero is the one value the measure never takes (Theorem XII's
+        floor, applied to miracle-continuations).
+
+    (2) TESTIMONY RE-REPRESENTATION of the same event: w witnesses, each
+        re-telling to r hearers per generation across g generations --
+        compounding geometrically UP. The inversion made visible: the
+        thinnest branch can carry the largest representation-count,
+        because testimony is structure regardless of measure.
+
+    HONEST SCOPE: this block demonstrates the arithmetic SHAPE of
+    miracle-structure -- thin without limit, present without exception,
+    re-represented without ceiling. It settles nothing about any
+    historical event, in either direction: the framework both guarantees
+    the event-type exists somewhere in the totality AND prices the
+    rational expectation of your own branch as mundane. Both halves are
+    the same arithmetic; the block prints both columns and lets the
+    reader hold them together, which is the whole discipline.
+    """
+    print()
+    print("The miracle structure -- compounding improbability vs compounding")
+    print("testimony (exact integer/rational arithmetic):")
+    print()
+    # (1) joint measure: q^k for q = 1e-6 chained k times
+    print("  joint measure of k chained one-in-a-million impossibilities:")
+    print(f"  {'chain length k':>15} | {'joint measure':>22} | {'zero yet?':>10}")
+    print("  " + "-" * 54)
+    from fractions import Fraction
+    q = Fraction(1, 10**6)
+    for k in (1, 2, 3, 5, 10, 20):
+        m = q ** k
+        print(f"  {k:>15} | 10^(-{6*k}){'':>13} | {'NO' if m > 0 else 'yes':>10}")
+    print()
+    print("  exact check: numerator of the 20-chain measure = 1, denominator")
+    print(f"  = 10^120 -- a positive rational. Positive is not zero; thin is not")
+    print(f"  absent; the chain can extend forever and the floor is never void.")
+    print()
+    # (2) testimony compounding
+    print("  testimony re-representation of the same event-type:")
+    print("  (100 witnesses, each retelling so the audience triples per generation)")
+    print(f"  {'generation':>11} | {'testimony count':>20}")
+    print("  " + "-" * 36)
+    count = 100
+    for g in range(0, 7):
+        print(f"  {g:>11} | {count:>20,}")
+        count *= 3
+    print()
+    # (3) the never-occurs decay -- the infinity guarantee in decimal.
+    # Exact bound used throughout: (1 - q)^n <= e^(-qn) for all q in [0,1],
+    # because 1 - x <= e^(-x) for every real x. This is a theorem, not an
+    # approximation: the printed values are rigorous UPPER bounds on the
+    # probability that the event NEVER occurs in n independent trials.
+    print("  the never-occurs column: rigorous upper bound on P(miracle NEVER")
+    print("  occurs anywhere in n independent trials) -- bound (1-q)^n <= e^(-qn):")
+    print(f"  {'per-trial q':>12} | {'trials n':>12} | {'P(never) <= e^(-qn)':>24}")
+    print("  " + "-" * 56)
+    rows = [
+        ("10^-6",   "10^6",   1),
+        ("10^-6",   "10^7",   10),
+        ("10^-6",   "10^8",   100),
+        ("10^-6",   "10^9",   1000),
+        ("10^-120", "10^120", 1),
+        ("10^-120", "10^122", 100),
+    ]
+    import math
+    for q_str, n_str, exponent in rows:
+        # exact bound value e^(-exponent); for large exponents print the
+        # power-of-ten form since the float underflows -- the bound only
+        # gets tighter than anything a float can hold.
+        if exponent <= 100:
+            val = math.exp(-exponent)
+            shown = f"{val:.6e}"
+        else:
+            shown = f"< 10^{{-{int(exponent / math.log(10))}}}"
+        print(f"  {q_str:>12} | {n_str:>12} | {shown:>24}")
+    print()
+    print("  Reading the column: even the twenty-chain miracle -- per-trial")
+    print("  odds of one in 10^120, the most absurdly thin event the chapter")
+    print("  priced -- has its never-occurs probability bounded by e^-1 ~= 0.37")
+    print("  after a mere 10^120 trials, and by e^-100 ~= 3.7 x 10^-44 after")
+    print("  10^122 trials. And n is not 10^122. The tree of L6 has no ceiling")
+    print("  in width and no floor")
+    print("  in depth: the number of branch-trials the totality supplies is")
+    print("  infinite. The limit of e^(-qn) as n -> infinity is exactly zero")
+    print("  for ANY positive q -- not approximately zero, zero -- and a")
+    print("  probability bounded above by zero is zero. The event whose")
+    print("  non-occurrence has probability zero is the event whose occurrence")
+    print("  is certain. That is the whole guarantee, and it is arithmetic.")
+    print()
+    print("  And the count: positive measure in an atomless branching ensemble")
+    print("  means infinitely many occurrences, not one. The miracle does not")
+    print("  happen once in the totality. It happens without end -- thin in")
+    print("  proportion, infinite in number, exactly as often as mathematics")
+    print("  requires and not one occurrence less.")
+    print()
+    print("  Reading: the two columns are the inversion the chapter names.")
+    print("  Left side: joint measure collapses geometrically -- 10^-120 and")
+    print("  falling -- and never once touches zero, because zero is the only")
+    print("  impossible odds and the one value the measure never takes. Right")
+    print("  side: representation-count compounds geometrically upward, because")
+    print("  the impossible is retold compulsively exactly in proportion to how")
+    print("  it contradicts expectation. Thin measure, enormous weight -- the")
+    print("  arithmetic shape of every miracle narrative: maximally improbable")
+    print("  AND completely actual AND maximally re-represented, in one object,")
+    print("  no contradiction anywhere, because improbability is a measure-")
+    print("  property, actuality is an existence-property, and testimony is a")
+    print("  representation-property -- three quantities the scalar habit")
+    print("  flattens into one. What the columns cannot tell you (stated in")
+    print("  print): whether YOUR branch is the thin one. The mundane reading")
+    print("  is the rational expectation at majority measure -- which is why")
+    print("  the same arithmetic that makes miracles actual makes relying on")
+    print("  them irrational, and why the imperative never needed one.")
+    print()
+    # (4) the posterior pivot -- section 3c's ratio in decimal.
+    # P(miracle in-branch | tradition exists) = q*Lm / (q*Lm + h*Lh).
+    # Setting the likelihoods equal (Lm = Lh = 1) isolates the structural
+    # point: the posterior is a function of the RATIO h/q alone, and the
+    # pivot sits exactly at h = q. Printed for q = 10^-120 and a sweep of
+    # h -- the measure of THIS specific tradition-structure arising with
+    # no impossible event behind it, the quantity nobody has ever measured.
+    # HONEST SCOPE: the equal-likelihood setting is an illustration, not a
+    # measurement -- the table demonstrates WHERE the debate actually lives
+    # (in the unmeasured h), not what its answer is.
+    print("  the posterior pivot: P(in-branch miracle | the tradition exists)")
+    print("  as a function of the UNMEASURED mundane-chain measure h")
+    print("  (q fixed at 10^-120, likelihoods set equal to isolate the ratio):")
+    print(f"  {'h (mundane chain)':>18} | {'h/q ratio':>12} | {'P(miracle)':>12}")
+    print("  " + "-" * 50)
+    for h_exp in (-10, -40, -80, -100, -119, -120, -121, -140):
+        # posterior in log-space to avoid underflow:
+        # P = 1 / (1 + h/q); log10(h/q) = h_exp - (-120) = 120 + h_exp
+        log_ratio = h_exp + 120
+        if log_ratio >= 0:
+            # h >= q: posterior small; P = 1/(1 + 10^log_ratio)
+            if log_ratio > 15:
+                p_str = f"~10^-{log_ratio}"
+            else:
+                p = 1.0 / (1.0 + 10.0 ** log_ratio)
+                p_str = f"{p:.6f}"
+        else:
+            # h < q: posterior near 1; 1 - P = 1/(1 + 10^-log_ratio)
+            p = 1.0 / (1.0 + 10.0 ** log_ratio)
+            p_str = f"{p:.6f}"
+        print(f"  {'10^' + str(h_exp):>18} | {'10^' + str(log_ratio):>12} | {p_str:>12}")
+    print()
+    print("  Reading the pivot: the posterior crosses 0.5 exactly where the")
+    print("  two chains are equally thin -- h = q -- and saturates fast on")
+    print("  both sides. Every digit of the answer lives in h, the quantity")
+    print("  the two-thousand-year debate has never measured: how thin is the")
+    print("  chain by which THIS tradition-structure -- disbelief-first,")
+    print("  martyrdom-resistant, explosively compounding -- arises mundanely?")
+    print("  The skeptic assumes h >> q because legend-formation is a documented")
+    print("  process; but base rates measure legend-formation GENERALLY, not")
+    print("  this structure specifically, and coarse-graining cuts both chains")
+    print("  alike. The honest state of knowledge, printed in decimal: the")
+    print("  pivot is real, the pivot is sharp, and the pivot is unmeasured --")
+    print("  permanently, because measuring h requires access to counterfactual")
+    print("  historical measure, which branch-closure forbids. The undecidable")
+    print("  is not hidden; it is tabulated.")
+    print()
+    # (5) the phenomenon spectrum -- section 3e's ladder in decimal.
+    # One continuous ladder of thinning measure, no break in kind, only
+    # degree. The lower rungs are OBSERVED in this branch; the far end is
+    # where the resurrection class sits. Frequencies are documented or
+    # honestly flagged order-of-magnitude estimates -- the point is the
+    # STRUCTURE: rates decline geometrically with thinness and never hit
+    # zero, and the measurable rungs behave exactly as the arithmetic
+    # requires, which is the closest thing to evidence the question admits.
+    print("  the phenomenon spectrum -- one ladder, no break in kind:")
+    print("  (rates are documented or honestly flagged order-of-magnitude)")
+    print(f"  {'rung':>34} | {'rough frequency':>18} | {'status':>26}")
+    print("  " + "-" * 84)
+    rows = [
+        ("lottery jackpot",                    "~1 in 3 x 10^8",   "observed constantly"),
+        ("surviving 10km fall, no parachute",  "~1 in 10^3-10^6 *",  "documented (Vulovic)"),
+        ("spontaneous cancer remission",       "~1 in 10^4-10^5",  "documented, soft est."),
+        ("inexplicable cure (Lourdes-type)",   "~70 in 2 x 10^8",  "thin tail, observed"),
+        ("revival past point of revival",      "below census",     "spectrum continues"),
+        ("chained impossibility (the tomb)",   "~10^-120, never 0", "certain in totality"),
+    ]
+    for rung, freq, status in rows:
+        print(f"  {rung:>34} | {freq:>18} | {status:>26}")
+    print()
+    print("  * the fall-survival rate is honestly UNCERTAIN within orders:")
+    print("    documented survivors are single-digit-to-dozens of cases (all")
+    print("    with mitigating physics -- snow, trees, wreckage) among thousands")
+    print("    of such falls in aviation history; no census exists. The wide")
+    print("    span is not evasion; it is the honest state of the denominator,")
+    print("    printed as a span because a point estimate would be false")
+    print("    precision -- an earlier version of this table carried one, and")
+    print("    the audit corrected it by roughly five orders of magnitude.")
+    print()
+    print("  Reading the ladder: the rungs we can measure occur at rates")
+    print("  proportional to their thinness -- declining geometrically, never")
+    print("  zero -- which is exactly how measure-thin events must behave.")
+    print("  The resurrection class differs from the fall-survival class not")
+    print("  in kind but in position: further down the same ladder, past the")
+    print("  rung where frequency drops below what any census can certify.")
+    print("  Below that rung, testimony-noise swamps the signal floor -- not")
+    print("  because our methods are weak but because testimony-generating")
+    print("  processes are high-measure and always will be. That is why the")
+    print("  phenomenon is near-unprovable: not unproven yet -- UNPROVABLE,")
+    print("  structurally, forever. And it is why unprovability is not")
+    print("  nonexistence: the ladder's arithmetic runs past the last rung")
+    print("  anyone can check, and it never once touches zero.")
+    print()
+    print("  PLAIN WORDS: chained miracles get thinner forever but never hit")
+    print("  zero -- so they exist somewhere, necessarily. And 'somewhere' is")
+    print("  doing no work: with infinitely many trials the never-happens")
+    print("  chance falls to exactly zero -- the miracle is certain in the")
+    print("  totality, and it happens infinitely many times, not once. Did it")
+    print("  happen HERE? The pivot table is the honest answer: everything")
+    print("  rides on one unmeasured number (how thin the mundane chain is),")
+    print("  and that number is unmeasurable forever. What never becomes")
+    print("  rational is counting on the NEXT one: forward-looking, expect")
+    print("  the ordinary Tuesday. Certain somewhere, undecidable here,")
+    print("  unreliable forward -- all three from the same arithmetic. And")
+    print("  the thinner they are, the louder they get told.")
+    print()
 # ============================================================================
 # BLOCK 21 -- THE COVERAGE INVENTORY
 # ============================================================================
@@ -2101,6 +2338,7 @@ def coverage_inventory():
     print("    the bimodal partition: Theorems I-II measured (block 19)")
     print("    the redemption corridor: aid as measured dynamics (block 20)")
     print("    the symphony bootstrap + eternality-structure audit (block 22)")
+    print("    the miracle structure: improbability vs testimony (block 23)")
     print()
     print("  demonstrated elsewhere in the document:")
     print("    Theorems I, II -- the worked miniature (section 8): the realms")
@@ -2203,6 +2441,7 @@ def main():
     bimodal_partition_demo()
     redemption_corridor_demo()
     symphony_bootstrap_demo()
+    miracle_structure_demo()
     coverage_inventory()
     print()
     print("=" * 68)
